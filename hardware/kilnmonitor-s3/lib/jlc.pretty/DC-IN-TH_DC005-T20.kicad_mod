@@ -31,7 +31,7 @@
 	(fp_line (start 4.00 -6.80) (end 4.00 2.10) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 4.00 2.10) (end -10.90 2.10) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -10.90 2.10) (end -10.90 -6.80) (layer F.CrtYd) (width 0.05))
-	(model "lib/jlc.3dshapes/DC-IN-TH_DC005-T20.wrl"
+	(model "${KIPRJMOD}/../lib/jlc.3dshapes/DC-IN-TH_DC005-T20.step"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

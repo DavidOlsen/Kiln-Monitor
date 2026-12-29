@@ -3428,7 +3428,7 @@
 			(uuid "2b070bb0-6a01-43b0-981f-823b3d56fad1")
 		)
 		(embedded_fonts no)
-		(model "lib/jlc.3dshapes/BUZ-SMD_3P-L5.2-W5.2-H2.0-P3.50.wrl"
+		(model "${KIPRJMOD}/../lib/jlc.3dshapes/BUZ-SMD_3P-L5.2-W5.2-H2.0-P3.50.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19963,7 +19963,7 @@
 			(uuid "ea2c507c-5bea-4130-9f8d-417b4d0d4261")
 		)
 		(embedded_fonts no)
-		(model "lib/jlc.3dshapes/DC-IN-TH_DC005-T20.wrl"
+		(model "${KIPRJMOD}/../lib/jlc.3dshapes/DC-IN-TH_DC005-T20.step"
 			(offset
 				(xyz 0 0 0)
 			)

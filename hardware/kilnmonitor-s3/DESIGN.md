@@ -200,6 +200,9 @@ python3 make_bom.py
    10 CTP_SCL, 11 CTP_RST, 12 CTP_SDA, 13 CTP_INT, 14 SD_CS matches J3 pin for pin.
    **Display VCC is 5 V** (R_DVCC5 fitted, R_DVCC3 not fitted), as the module's maker
    recommends; at 3.3 V its backlight is dimmer.
+   **The display connects by cable**, not plugged onto this board, and mounts in the
+   enclosure. J3 stays a 1×14 female socket, so use a 14-wire male-to-female jumper ribbon
+   (module pins → female end). Keep it short (≤ 15 cm) and run SPI at ≤ 27 MHz over it.
 3. **MCP9600 pinout and ADDR resistor values** come from Adafruit's open-source
    breakouts, not the Microchip datasheet (blocked from download here). Check
    against DS20005426, including the exposed-pad size (footprint uses 3.35 mm).
@@ -221,3 +224,5 @@ python3 make_bom.py
 9. **Expansion header J2 is left unpopulated** (user's choice). Its footprint stays on the
    board, so a 1×10 2.54 mm header can be hand-soldered later if the spare GPIO or the
    TXD0 boot log is needed. It has no LCSC part, so it's already in `bom_not_assembled.csv`.
+10. **O2 heater is under 18 W** (user's sensor), so the 3 A fuse, the 3 A JST XH
+   connector and a 12 V 3 A supply are adequate.
