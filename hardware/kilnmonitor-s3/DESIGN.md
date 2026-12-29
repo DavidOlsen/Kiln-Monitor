@@ -232,3 +232,18 @@ python3 make_bom.py
    TXD0 boot log is needed. It has no LCSC part, so it's already in `bom_not_assembled.csv`.
 10. **O2 heater is under 18 W** (user's sensor), so the 3 A fuse, the 3 A JST XH
    connector and a 12 V 3 A supply are adequate.
+
+## Ordering files (JLCPCB)
+
+Generated 2026-12-29 into `fab/`:
+
+- `kilnmonitor-s3-gerbers.zip`: Gerbers (F/B copper, paste, silk, mask, Edge.Cuts) and
+  Excellon drill files (separate PTH/NPTH), from `kicad-cli pcb export gerbers/drill`.
+- `bom_jlcpcb.csv`: copy of `bom_jlcpcb.csv` (108 parts), from `make_bom.py`.
+- `cpl_jlcpcb.csv`: placement file, from `make_cpl.py` (run with KiCad's bundled Python).
+  `cpl_corrections.csv` holds the rotation/origin offset that maps each KiCad footprint onto
+  the EasyEDA footprint JLCPCB places with; every entry was found by matching pads, not guessed.
+
+Order options: 2 layers, 1.6 mm, HASL lead-free or ENIG, top-side Standard PCBA (the barrel jack,
+J3 and J7 are through-hole). In JLCPCB's placement preview, check the polarity of D1–D9, the LED
+D5 and the ICs before confirming.
