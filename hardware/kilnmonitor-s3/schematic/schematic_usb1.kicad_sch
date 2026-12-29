@@ -1543,7 +1543,7 @@
       (embedded_fonts no)))
   (symbol
     (lib_id "Device:C")
-    (at 135.89 60.96 0)
+    (at 135.89 62.23 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -1552,37 +1552,37 @@
     (fields_autoplaced yes)
     (uuid 172e86c6-1098-527c-be4d-0ec7eaa17139)
     (property "Reference" "C13"
-      (at 138.82 60.01 0)
+      (at 138.82 61.28 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "1uF"
-      (at 138.82 61.91 0)
+      (at 138.82 63.18 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-      (at 135.89 60.96 0)
+      (at 135.89 62.23 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 135.89 60.96 0)
+      (at 135.89 62.23 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "Unpolarized capacitor"
-      (at 135.89 60.96 0)
+      (at 135.89 62.23 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "LCSC" "C15849"
-      (at 135.89 66.04 0)
+      (at 135.89 67.31 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1959,39 +1959,39 @@
     (uuid 6cb48840-2906-5c3d-ac39-226cc25df99b))
   (symbol
     (lib_id "power:VBUS")
-    (at 135.89 57.15 0)
+    (at 135.89 58.42 0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid 2b26b4be-b915-58be-9041-0099401156bf)
+    (uuid 0864d27b-bcf1-565c-a4a3-6669c6231644)
     (property "Reference" "#PWR045"
-      (at 135.89 55.879999999999995 0)
+      (at 135.89 57.15 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "VBUS"
-      (at 135.89 53.34 0)
+      (at 135.89 54.61 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 135.89 57.15 0)
+      (at 135.89 58.42 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 135.89 57.15 0)
+      (at 135.89 58.42 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid c3a7b013-ce2c-5fac-b47e-a6bdef0ed037))
+      (uuid 035feca4-ab8a-56c1-a808-f6def5ce7f7d))
     (instances
       (project "schematic"
         (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/a8e84c81-fe9d-57cc-a865-f6786e47559d"
@@ -1999,39 +1999,39 @@
           (unit 1)))))
   (symbol
     (lib_id "power:GND")
-    (at 135.89 64.77 0)
+    (at 135.89 66.04 0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid c9502370-09d0-506b-9143-0b475cc66ae5)
+    (uuid 57db8727-c320-5450-aec9-b1892d86f9d0)
     (property "Reference" "#PWR046"
-      (at 135.89 63.49999999999999 0)
+      (at 135.89 64.77000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "GND"
-      (at 135.89 68.58 0)
+      (at 135.89 69.85 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 135.89 64.77 0)
+      (at 135.89 66.04 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 135.89 64.77 0)
+      (at 135.89 66.04 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid fe5f3b9c-f046-5b2b-b310-462be6e64860))
+      (uuid aa8ac9db-6744-51b9-a51e-dc47ca530ae9))
     (instances
       (project "schematic"
         (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/a8e84c81-fe9d-57cc-a865-f6786e47559d"
@@ -2287,7 +2287,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid 62ad162d-2709-5e02-8886-d0adb7f3b524))
+    (uuid f001dae4-d843-59c4-aaf6-e0508db7df4b))
   (symbol
     (lib_id "power:VBUS")
     (at 170.18 90.17 0)
@@ -2335,10 +2335,10 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid 6eca219d-87b6-5ce5-8139-3fe09427dcd0))
+    (uuid 47dd811e-cab9-5f95-92fe-c98e454b465d))
   (no_connect
     (at 139.7 110.49)
     (uuid 05b40480-a55f-5ed8-9b43-4ae34ea35ad1))
   (no_connect
     (at 139.7 113.03)
-    (uuid 87bd75b5-f9ed-5049-8c5c-bd84b380e1cb)))
+    (uuid ac0db749-24c9-5537-9c3d-3d208f5eb25f)))

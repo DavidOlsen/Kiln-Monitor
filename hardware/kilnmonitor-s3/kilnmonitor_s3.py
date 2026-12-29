@@ -335,7 +335,8 @@ with Group("display"):
         J4[i] += net
 
 # ---------------------------------------------------------------------------
-# Thermocouple channels: 3x MCP9600 (default) or MCP9601 (fit the DNP parts).
+# Thermocouple channels: 3x MCP9600. Pins 6, 7 and 9 are tied to GND, as the
+# MCP9600 datasheet requires (DS20005426F Table 3-1), so MCP9601 can no longer be fitted.
 # Input network copied from Adafruit's MCP9600/MCP9601 breakouts.
 # Address: ADDR=VDD -> 0x67; 10k/47k -> 0x66; 10k/22k -> 0x65.
 # ---------------------------------------------------------------------------
@@ -358,8 +359,10 @@ with Group("thermocouples"):
 
         for a in ("ALRT1", "ALRT2", "ALRT3", "ALRT4"):
             U[a] += NC
-        U["SC_ALRT/GND(9600)"] += NC   # must stay unconnected: GND on MCP9600
-        U["OC_ALRT/GND(9600)"] += NC
+        # MCP9600: pins 6, 7, 9 "must be tied to Ground" (DS20005426F Table 3-1)
+        U["VSENSE/GND(9600)"] += GND
+        U["SC_ALRT/GND(9600)"] += GND
+        U["OC_ALRT/GND(9600)"] += GND
 
         TCP, TCN = Net(f"TC{ch}_P"), Net(f"TC{ch}_N")         # at the jack
         VSN, TMN = Net(f"TC{ch}_PF"), Net(f"TC{ch}_NF")       # after ferrites
@@ -379,8 +382,11 @@ with Group("thermocouples"):
         R("100", TMN, INN)
         C("100nF", INP, INN)
 
-        # MCP9601-only open/short detection network (DNP for MCP9600):
-        R("0", VSN, U["VSENSE/GND(9600)"], dnp=True)
+        # Not fitted. The 0 ohm was the MCP9601 VSENSE link; pin 6 is now GND, so it
+        # must never be fitted (it would short TC+ to ground). It stays only so the
+        # board's reference numbers don't shift. The bias resistors below remain an
+        # optional open-circuit detect network (DS20005426F Figure 6-9).
+        R("0", VSN, GND, dnp=True)
         R("2M", VSN, V3A, dnp=True)
         R("2.49M", VSN, GND, dnp=True)
         R("487k", TMN, GND, dnp=True)

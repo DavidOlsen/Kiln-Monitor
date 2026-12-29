@@ -2,10 +2,47 @@
   (version "D")
   (design
     (source "kilnmonitor_s3.py")
-    (date "12/29/2026 10:01 AM")
+    (date "12/29/2026 10:22 AM")
     (tool "SKiDL (3.1.0)")
     (sheet
       (number 1)
+      (name "/usb1/")
+      (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 2)
       (name "/o2_sensor1/")
       (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/")
       (title_block
@@ -42,118 +79,7 @@
           (number "9")
           (value ""))))
     (sheet
-      (number 2)
-      (name "/mcu1/")
-      (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/")
-      (title_block
-        (title)
-        (company)
-        (rev)
-        (date)
-        (source "kilnmonitor_s3.py")
-        (comment
-          (number "1")
-          (value ""))
-        (comment
-          (number "2")
-          (value ""))
-        (comment
-          (number "3")
-          (value ""))
-        (comment
-          (number "4")
-          (value ""))
-        (comment
-          (number "5")
-          (value ""))
-        (comment
-          (number "6")
-          (value ""))
-        (comment
-          (number "7")
-          (value ""))
-        (comment
-          (number "8")
-          (value ""))
-        (comment
-          (number "9")
-          (value ""))))
-    (sheet
       (number 3)
-      (name "/")
-      (tstamps "/")
-      (title_block
-        (title)
-        (company)
-        (rev)
-        (date)
-        (source "kilnmonitor_s3.py")
-        (comment
-          (number "1")
-          (value ""))
-        (comment
-          (number "2")
-          (value ""))
-        (comment
-          (number "3")
-          (value ""))
-        (comment
-          (number "4")
-          (value ""))
-        (comment
-          (number "5")
-          (value ""))
-        (comment
-          (number "6")
-          (value ""))
-        (comment
-          (number "7")
-          (value ""))
-        (comment
-          (number "8")
-          (value ""))
-        (comment
-          (number "9")
-          (value ""))))
-    (sheet
-      (number 4)
-      (name "/buzzer1/")
-      (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/")
-      (title_block
-        (title)
-        (company)
-        (rev)
-        (date)
-        (source "kilnmonitor_s3.py")
-        (comment
-          (number "1")
-          (value ""))
-        (comment
-          (number "2")
-          (value ""))
-        (comment
-          (number "3")
-          (value ""))
-        (comment
-          (number "4")
-          (value ""))
-        (comment
-          (number "5")
-          (value ""))
-        (comment
-          (number "6")
-          (value ""))
-        (comment
-          (number "7")
-          (value ""))
-        (comment
-          (number "8")
-          (value ""))
-        (comment
-          (number "9")
-          (value ""))))
-    (sheet
-      (number 5)
       (name "/thermocouples1/")
       (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/")
       (title_block
@@ -190,7 +116,7 @@
           (number "9")
           (value ""))))
     (sheet
-      (number 6)
+      (number 4)
       (name "/power1/")
       (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/")
       (title_block
@@ -227,9 +153,9 @@
           (number "9")
           (value ""))))
     (sheet
-      (number 7)
-      (name "/mounting1/")
-      (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/")
+      (number 5)
+      (name "/buzzer1/")
+      (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/")
       (title_block
         (title)
         (company)
@@ -264,7 +190,44 @@
           (number "9")
           (value ""))))
     (sheet
-      (number 8)
+      (number 6)
+      (name "/mcu1/")
+      (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 7)
       (name "/display1/")
       (tstamps "/1cc0e0bf-9968-5bd4-a360-87c1f78a194b/")
       (title_block
@@ -301,9 +264,46 @@
           (number "9")
           (value ""))))
     (sheet
+      (number 8)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
       (number 9)
-      (name "/usb1/")
-      (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/")
+      (name "/mounting1/")
+      (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/")
       (title_block
         (title)
         (company)
@@ -351,7 +351,7 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "uqCLJK_Cwu")
+          (name "SKiDL Tag") "kxXVBGHoOt")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:185"))
       (libsource
@@ -361,7 +361,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "505eb171-e0b8-561f-a529-420576451533"))
+      (tstamps "096f7a8f-e57a-5a23-a658-a82145ec3457"))
     (comp
       (ref "#FLG2")
       (value "PWR_FLAG")
@@ -375,7 +375,7 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "A0SXXv8xRj")
+          (name "SKiDL Tag") "oN2UTScCGy")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:185"))
       (libsource
@@ -385,7 +385,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "25678be5-ee80-5381-890a-a45911de4945"))
+      (tstamps "cf3ddb6b-414b-51b5-86ba-309335f73f5a"))
     (comp
       (ref "#FLG3")
       (value "PWR_FLAG")
@@ -399,7 +399,7 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "nNUQE4Ktfi")
+          (name "SKiDL Tag") "NWkCQ44uxQ")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:185"))
       (libsource
@@ -409,7 +409,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "72ebe326-7bb8-5694-9e05-f55b0e395acd"))
+      (tstamps "820641c2-675f-5c36-a24e-8accf42adb62"))
     (comp
       (ref "#FLG4")
       (value "PWR_FLAG")
@@ -423,7 +423,7 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "Tnz6YtnP5L")
+          (name "SKiDL Tag") "dfmd1fwKrV")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:185"))
       (libsource
@@ -433,7 +433,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "3a8d4a41-fa36-5ccb-b47b-ee92ffda37ee"))
+      (tstamps "02875503-1ef2-556c-ad6d-2ef7614680e3"))
     (comp
       (ref "#FLG5")
       (value "PWR_FLAG")
@@ -447,7 +447,7 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "l7HUXzAi2_")
+          (name "SKiDL Tag") "PPEax0ljAf")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:185"))
       (libsource
@@ -457,7 +457,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "8311ef94-8a55-5fed-b953-fb8394d73291"))
+      (tstamps "07d96952-2cd8-53cf-b621-94ee2f28136c"))
     (comp
       (ref "BUZZER1")
       (value "MLT-5020")
@@ -473,7 +473,7 @@
         (field
           (name "Datasheet") "https://lcsc.com/product-detail/Buzzers_MLT-5020_C94598.html")
         (field
-          (name "SKiDL Tag") "w4k_0FmB1u")
+          (name "SKiDL Tag") "iTVPjv6sKA")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -483,7 +483,7 @@
         (names "/buzzer1/")
         (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/"))
       (component_classes)
-      (tstamps "39722761-e5af-53ac-a1e2-fa7bf69f6d72"))
+      (tstamps "f3cfd7a2-8d99-5e46-b1b9-b2bbfa2b28da"))
     (comp
       (ref "C1")
       (value "22uF/25V")
@@ -499,7 +499,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "8SC4c208Qa")
+          (name "SKiDL Tag") "vXvtfkaAij")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -509,7 +509,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "703753b9-03ad-5870-823f-89318e77c7d6"))
+      (tstamps "8fbc8b4e-4825-5b60-90f7-8026c5ebc38a"))
     (comp
       (ref "C10")
       (value "22uF/25V")
@@ -525,7 +525,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "HtUUNsGlUK")
+          (name "SKiDL Tag") "rmify2FfWx")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -535,7 +535,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "397f8c70-6279-5224-a8e4-b7c9e8369c03"))
+      (tstamps "95ee2846-41a6-553b-970a-361e573b3920"))
     (comp
       (ref "C11")
       (value "10uF")
@@ -551,7 +551,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "B1Zgl4N1Ku")
+          (name "SKiDL Tag") "tZvPS_H020")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -561,7 +561,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "e839e9b6-6266-5472-b19e-f7edab1f24a5"))
+      (tstamps "10a4e9aa-ea8e-5d5d-960f-7c532d0df608"))
     (comp
       (ref "C12")
       (value "100nF")
@@ -577,7 +577,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "2PCiLXLHfu")
+          (name "SKiDL Tag") "rxm6ox5uaG")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -587,7 +587,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "7ebbd51b-75e4-5029-baff-be6fb0b091bd"))
+      (tstamps "b4f2e4ad-e89f-5d59-b839-65ff2909a2be"))
     (comp
       (ref "C13")
       (value "1uF")
@@ -603,7 +603,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "P_ihuBJ80j")
+          (name "SKiDL Tag") "hRLRG1hQTn")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -613,7 +613,7 @@
         (names "/usb1/")
         (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/"))
       (component_classes)
-      (tstamps "6cfa7bb5-6ccc-5f5b-bfe7-00363ab5cc67"))
+      (tstamps "1e0b9d98-4f17-55d9-8c5e-1783600b9e03"))
     (comp
       (ref "C14")
       (value "22uF/25V")
@@ -629,7 +629,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "7ycE4gO04a")
+          (name "SKiDL Tag") "n__tFe0oCA")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -639,7 +639,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "ec05b8f4-bf71-5d36-b27a-7770b0b7446d"))
+      (tstamps "38936281-61c8-5f3a-9298-caf035936fce"))
     (comp
       (ref "C15")
       (value "10uF")
@@ -655,7 +655,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "0ugJ6UhEnZ")
+          (name "SKiDL Tag") "xwtCHrY_jk")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -665,7 +665,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "5c979119-a588-574e-998d-f9a0359c5902"))
+      (tstamps "0158da52-7b87-5d2a-a873-05c8a35e66fb"))
     (comp
       (ref "C16")
       (value "100nF")
@@ -681,7 +681,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "WpZpkxT8fq")
+          (name "SKiDL Tag") "zNAt6zSs0B")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -691,7 +691,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "87a544a7-2bb4-5eb1-ac75-ae69bf54eb92"))
+      (tstamps "5f52b64e-d1c9-5bbe-b02a-3947be3eccc4"))
     (comp
       (ref "C17")
       (value "1uF")
@@ -707,7 +707,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "T6KWFhN9OT")
+          (name "SKiDL Tag") "2NVcCx7dZT")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -717,7 +717,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "4562560c-b2c1-52d7-bdd9-396f5dd518e4"))
+      (tstamps "eb8ccd1e-d3c9-5985-9812-6896059d3549"))
     (comp
       (ref "C18")
       (value "10uF")
@@ -733,7 +733,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "PjflSbqbtx")
+          (name "SKiDL Tag") "aYD5iX09uM")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -743,7 +743,7 @@
         (names "/display1/")
         (tstamps "/1cc0e0bf-9968-5bd4-a360-87c1f78a194b/"))
       (component_classes)
-      (tstamps "14d571d9-4faa-5f74-99f8-045bcc62d6fb"))
+      (tstamps "02933455-683e-57a4-a7c3-7b3f5c99ddb8"))
     (comp
       (ref "C19")
       (value "100nF")
@@ -759,7 +759,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "ypga9ssPig")
+          (name "SKiDL Tag") "ug4pMlW__y")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -769,7 +769,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "1846b78a-9620-5ac1-a57f-92c814ebfb30"))
+      (tstamps "2284c27e-6b2a-54e8-bdf8-edf49a602294"))
     (comp
       (ref "C2")
       (value "22uF/25V")
@@ -785,7 +785,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "CgtKlsrRFc")
+          (name "SKiDL Tag") "fZXzmpSRCy")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -795,7 +795,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "19a8b5a8-35c9-5b82-9937-415b36d36099"))
+      (tstamps "21136247-e7a9-574c-80a7-9f3720fadd97"))
     (comp
       (ref "C20")
       (value "1uF")
@@ -811,7 +811,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "sumWF6rCuT")
+          (name "SKiDL Tag") "kQ3YMci6VX")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -821,7 +821,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "6eb94d29-eb52-57b1-9edb-dc0177ac7e06"))
+      (tstamps "e50b1f8c-1edd-5ce7-804a-7c20ce059fbc"))
     (comp
       (ref "C21")
       (value "100nF")
@@ -837,7 +837,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "hLrwP83wOi")
+          (name "SKiDL Tag") "QbRCZm3BtJ")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -847,7 +847,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "a5c7c39d-7ecb-5304-a8a6-64ce3691fb5b"))
+      (tstamps "431ea966-fca3-521f-8d2b-d7afffa68af9"))
     (comp
       (ref "C22")
       (value "100nF")
@@ -863,7 +863,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "BOokS8Hq3a")
+          (name "SKiDL Tag") "1WggEUrn9p")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -873,7 +873,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "d4840843-1665-50d1-be69-1cc81e263b98"))
+      (tstamps "855883c0-0a13-5ccc-ac2c-ba38515b4d90"))
     (comp
       (ref "C23")
       (value "1uF")
@@ -889,7 +889,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "vEIBTPku3X")
+          (name "SKiDL Tag") "8UozMI4Fl8")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -899,7 +899,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "ece99817-e884-5030-a073-82badc30e861"))
+      (tstamps "fda21566-07d8-58f6-ae10-f4e05931ace9"))
     (comp
       (ref "C24")
       (value "100nF")
@@ -915,7 +915,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "kT2GXFmdoN")
+          (name "SKiDL Tag") "fmBv_WUbcL")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -925,7 +925,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "a454d41a-a47d-5956-b283-bcdba68c0fee"))
+      (tstamps "9a85ec05-3cb4-5ce4-ae34-6b5d8cb0b716"))
     (comp
       (ref "C25")
       (value "100nF")
@@ -941,7 +941,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "MHClGrSm0w")
+          (name "SKiDL Tag") "k9iLMROb8J")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -951,7 +951,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "eebe2d28-6184-55dc-9928-ac0f403441c0"))
+      (tstamps "8570cd45-45c1-55d0-9ad0-9cbfac839931"))
     (comp
       (ref "C26")
       (value "1uF")
@@ -967,7 +967,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "PIm_7E6CIP")
+          (name "SKiDL Tag") "HgJoYjMHfn")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -977,7 +977,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "f3f334cd-912f-5dc2-8c0e-930a9b12a1aa"))
+      (tstamps "d2127914-0694-559f-84cf-76b9b85ab30a"))
     (comp
       (ref "C27")
       (value "100nF")
@@ -993,7 +993,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "L8JeWF_5V9")
+          (name "SKiDL Tag") "Qq5q7JtdaY")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1003,7 +1003,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "7357c388-ab08-556f-a454-9d63e1e2ef8b"))
+      (tstamps "1a358b58-d8a1-5119-8d29-4bd43f3ff2e4"))
     (comp
       (ref "C28")
       (value "100nF")
@@ -1019,7 +1019,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "RtYySwdtP6")
+          (name "SKiDL Tag") "noIOsHxeGB")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1029,7 +1029,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "876d4e4b-75b8-50da-b809-56ab057acf15"))
+      (tstamps "e88bac97-d1f5-545e-92eb-176dfc138179"))
     (comp
       (ref "C29")
       (value "100nF")
@@ -1045,7 +1045,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "Z138TmnBEZ")
+          (name "SKiDL Tag") "8bWJaAyIdF")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1055,7 +1055,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "12e906c1-2993-58fb-8c35-d8f193bc8881"))
+      (tstamps "5832d969-fbea-564d-83f9-054f169bb804"))
     (comp
       (ref "C3")
       (value "10uF/50V")
@@ -1071,7 +1071,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "4Sj0TsctuD")
+          (name "SKiDL Tag") "lRfK6BL3wi")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1081,7 +1081,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "756446ad-6918-5c86-a9e1-8bc520985c03"))
+      (tstamps "318a5349-0f6a-5c82-a8b8-44ebf6f42daf"))
     (comp
       (ref "C30")
       (value "1uF")
@@ -1097,7 +1097,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "U0GnNH7sC_")
+          (name "SKiDL Tag") "eBCz_6V_0X")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1107,7 +1107,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "12e1a39a-fe3c-5254-a9ce-bd26a19f5c26"))
+      (tstamps "58741164-0d32-5e18-be37-2194885f1362"))
     (comp
       (ref "C31")
       (value "100nF")
@@ -1123,7 +1123,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "jsLsW61ML0")
+          (name "SKiDL Tag") "awk73Vyjgk")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1133,7 +1133,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "0e9ea368-108a-53ed-86f5-0bb33959548d"))
+      (tstamps "b3872088-695e-5dcd-9de9-326508285fb7"))
     (comp
       (ref "C32")
       (value "100nF")
@@ -1149,7 +1149,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "eWHAGqvMbR")
+          (name "SKiDL Tag") "NPXFLU9vRc")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1159,7 +1159,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "cf1c9220-b28d-5928-abd5-78c8fad494ff"))
+      (tstamps "a91c5704-5b0f-56f6-a6e2-58a414b9ac99"))
     (comp
       (ref "C33")
       (value "100nF")
@@ -1175,7 +1175,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "PAPUFbOMaT")
+          (name "SKiDL Tag") "a1cinmbXCc")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1185,7 +1185,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "1bfab72e-b080-5441-943f-0bd4e3513996"))
+      (tstamps "f70af5fa-782b-5942-8996-f2424f58b235"))
     (comp
       (ref "C34")
       (value "100nF")
@@ -1201,7 +1201,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "vhJEBzz_MG")
+          (name "SKiDL Tag") "ICHSlgDMaH")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1211,7 +1211,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "c4a8c736-a945-5bfb-87fb-8d25c37ecc0c"))
+      (tstamps "e735b129-020d-5c5d-8a93-e55866aa6411"))
     (comp
       (ref "C35")
       (value "100nF")
@@ -1227,7 +1227,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "UUnKBfnfoA")
+          (name "SKiDL Tag") "_1_LfuvKPE")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1237,7 +1237,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "15c097fe-af17-5c80-9824-cec00437fd8d"))
+      (tstamps "87064c5f-4095-5663-a74d-714b1c70c0b3"))
     (comp
       (ref "C4")
       (value "100nF")
@@ -1253,7 +1253,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "3FP6jNGVUB")
+          (name "SKiDL Tag") "nAfyYyEpqK")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1263,7 +1263,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "ed5f9da5-47ce-5470-86f5-cbfbeccfe8c2"))
+      (tstamps "c671eee4-0620-5e73-b207-7ef37d2934e6"))
     (comp
       (ref "C5")
       (value "100nF")
@@ -1279,7 +1279,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "Q6dSW1_Pw5")
+          (name "SKiDL Tag") "ZQBup0KeUJ")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1289,7 +1289,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "cf6e2553-928b-555d-83f8-935343c92fb4"))
+      (tstamps "427e4bd3-eb0c-5ae6-90bb-60f2c71e6764"))
     (comp
       (ref "C6")
       (value "22uF/25V")
@@ -1305,7 +1305,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "mYU2jySYgh")
+          (name "SKiDL Tag") "96A6I4oE8B")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1315,7 +1315,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "c6babef3-d1bb-5aea-a392-d7ca8a682573"))
+      (tstamps "ad12cef9-2633-576d-9252-f880227ecf63"))
     (comp
       (ref "C7")
       (value "22uF/25V")
@@ -1331,7 +1331,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "c2HghqPvsT")
+          (name "SKiDL Tag") "nkZ38pD7Md")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1341,7 +1341,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "bebbe0cd-4e8d-52ef-969c-445383bb27d8"))
+      (tstamps "ce2c5052-b2c9-5e88-b1b8-7317654459c0"))
     (comp
       (ref "C8")
       (value "10uF")
@@ -1357,7 +1357,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "SHtb0ip0GB")
+          (name "SKiDL Tag") "4KYt3CkE8b")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1367,7 +1367,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "189b7bf3-1fbd-5f0b-8d4b-937c80f9581d"))
+      (tstamps "25f33ed0-a1c3-54e1-bbf1-51ba13220963"))
     (comp
       (ref "C9")
       (value "10uF")
@@ -1383,7 +1383,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "JBgDQpVnUw")
+          (name "SKiDL Tag") "af8y_VheS9")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:69"))
       (libsource
@@ -1393,7 +1393,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "c4d4cfaa-f3b3-5853-af0c-0ed10569fa6a"))
+      (tstamps "ccf02594-7ee2-5a78-9cef-85700362ee8b"))
     (comp
       (ref "D1")
       (value "SMBJ15CA")
@@ -1409,7 +1409,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "D_7GOvoOhK")
+          (name "SKiDL Tag") "NxhPozd0S2")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1419,7 +1419,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "402010ce-8227-5b6d-8322-d1dcdf79c1a7"))
+      (tstamps "d614094a-aba1-5d41-9ec2-5642dced137e"))
     (comp
       (ref "D2")
       (value "SS34")
@@ -1435,7 +1435,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "tOEH6whhFU")
+          (name "SKiDL Tag") "Hc5gv5N45r")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1445,7 +1445,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "3f9d57b5-3c3d-51ef-8c0f-4b67af07e73b"))
+      (tstamps "14747130-a02d-5f6f-8da2-422dc122f1d6"))
     (comp
       (ref "D3")
       (value "SS34")
@@ -1461,7 +1461,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "Dpr9Je68cs")
+          (name "SKiDL Tag") "0pW70HzwA4")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1471,7 +1471,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "2b1dea84-81fe-50fb-8a3e-592ca09541b1"))
+      (tstamps "f0892f9a-dcc0-5b19-a9de-a7471d70458d"))
     (comp
       (ref "D4")
       (value "PWR")
@@ -1487,7 +1487,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "VD1mZ1E9LA")
+          (name "SKiDL Tag") "zNXmHycAV7")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1497,7 +1497,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "15560ea9-4122-5b60-ae15-be0031e7e67a"))
+      (tstamps "9f34fab7-b25d-5861-ae37-7cd2e676097b"))
     (comp
       (ref "D5")
       (value "STATUS")
@@ -1513,7 +1513,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "9DSRZb8kIl")
+          (name "SKiDL Tag") "w2VGfJ2FR8")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1523,7 +1523,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "d818d963-02d5-5a4d-b633-d79bc1ece20a"))
+      (tstamps "29af025a-ba22-538f-8b48-b0b8fe8126d2"))
     (comp
       (ref "D6")
       (value "1N4148W")
@@ -1539,7 +1539,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "GRKfykL2CR")
+          (name "SKiDL Tag") "fdygvPEbZw")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1549,7 +1549,7 @@
         (names "/buzzer1/")
         (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/"))
       (component_classes)
-      (tstamps "0be22154-37aa-5669-aa19-d3024a1124dd"))
+      (tstamps "9e4a8595-c9ca-5fac-8d2f-9404a08a6820"))
     (comp
       (ref "D7")
       (value "PESD5V0S1BA")
@@ -1565,7 +1565,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "uRagkhTkiw")
+          (name "SKiDL Tag") "PRExbweicj")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1575,7 +1575,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "f150533e-1403-5905-adf2-abf3106f8549"))
+      (tstamps "d6431294-83c0-5397-ae7d-89cbe0c422ec"))
     (comp
       (ref "D8")
       (value "PESD5V0S1BA")
@@ -1591,7 +1591,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "45jNle8N94")
+          (name "SKiDL Tag") "uhKDMaFcjn")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1601,7 +1601,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "a442ca3a-c04c-53c4-b228-df0439b294fe"))
+      (tstamps "3698be84-a092-5647-9f74-3f0498a74125"))
     (comp
       (ref "D9")
       (value "SS34")
@@ -1617,7 +1617,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "qyp7aCZ7HQ")
+          (name "SKiDL Tag") "qFlHZgSlTn")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1627,7 +1627,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "da56c59e-7b21-59d2-9558-799e74fb9812"))
+      (tstamps "f5324f95-f92e-5c99-8c87-bd96850aa779"))
     (comp
       (ref "DC1")
       (value "DC005-T20 12V")
@@ -1643,7 +1643,7 @@
         (field
           (name "Datasheet") "https://lcsc.com/product-detail/DC-Connectors_DC005-2-0MM_C111567.html")
         (field
-          (name "SKiDL Tag") "WCLvEPCQ7y")
+          (name "SKiDL Tag") "CpMbR8Kzcb")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1653,7 +1653,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "c900fac1-2cf7-53e2-8dc1-0e828b67a787"))
+      (tstamps "3cff2c69-caaa-52aa-ad7e-978760a347ab"))
     (comp
       (ref "F1")
       (value "3A hold 24V")
@@ -1669,7 +1669,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "DWo2xsDAgv")
+          (name "SKiDL Tag") "NrOR1yBGgf")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1679,7 +1679,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "fb299d3a-e176-5678-b4f4-ffa733a95141"))
+      (tstamps "cffd251d-d10d-5821-8bf7-2c87566622e4"))
     (comp
       (ref "FB1")
       (value "220R@100MHz")
@@ -1695,7 +1695,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "6NAMyGDAx6")
+          (name "SKiDL Tag") "LRaSpqwC7w")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1705,7 +1705,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "6b390c7d-53ce-5d4d-9278-46f09dd817e1"))
+      (tstamps "b669fc39-f7d9-500f-8078-7f2df3c63e70"))
     (comp
       (ref "FB2")
       (value "220R@100MHz")
@@ -1721,7 +1721,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "OEvraHFv6e")
+          (name "SKiDL Tag") "MVena9zl4u")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1731,7 +1731,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "424e8af4-a1e1-52b7-be84-13eb7171e0ad"))
+      (tstamps "3febaeb2-c4b7-5329-9526-d23c16b65c9a"))
     (comp
       (ref "FB3")
       (value "220R@100MHz")
@@ -1747,7 +1747,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "B99em70pOK")
+          (name "SKiDL Tag") "QyQLu6CSqX")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1757,7 +1757,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "4fe4cbbe-b9f3-5f51-9157-b1f7ea37969c"))
+      (tstamps "2ca1a23b-9643-5b2a-8a94-06cde39de0dc"))
     (comp
       (ref "FB4")
       (value "220R@100MHz")
@@ -1773,7 +1773,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "bXhE2QQSTQ")
+          (name "SKiDL Tag") "jcY3eozpRJ")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1783,7 +1783,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "01e8addc-6fc0-50f5-86de-38c70923481c"))
+      (tstamps "3b5ff793-9454-50bb-a0f5-4ed1e0a8c1a1"))
     (comp
       (ref "FB5")
       (value "220R@100MHz")
@@ -1799,7 +1799,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "dPs5b50W9R")
+          (name "SKiDL Tag") "LpK6dL2340")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1809,7 +1809,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "0f00b59d-669f-5901-94b5-12cbec7ae306"))
+      (tstamps "2176b885-61c4-5e0d-82cf-0f13e225a813"))
     (comp
       (ref "FB6")
       (value "220R@100MHz")
@@ -1825,7 +1825,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "V6jmusgBqW")
+          (name "SKiDL Tag") "R11zGqkYio")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1835,7 +1835,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "1b58d741-ec79-53aa-9406-7d80da861fe4"))
+      (tstamps "9329d3dc-92a4-5f59-8879-d74f89790c32"))
     (comp
       (ref "FB7")
       (value "220R@100MHz")
@@ -1851,7 +1851,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "WmrY3P5QOJ")
+          (name "SKiDL Tag") "kY1Bzrt53g")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1861,7 +1861,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "51615f09-1f2e-5182-a2fb-c386b41862bc"))
+      (tstamps "d9a0d6d0-0492-5a04-9510-ec66a495affa"))
     (comp
       (ref "H1")
       (value "MountingHole_Pad")
@@ -1877,9 +1877,9 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "rdHzwVrXuM")
+          (name "SKiDL Tag") "HheWPemzPS")
         (field
-          (name "SKiDL Line") "kilnmonitor_s3.py:475"))
+          (name "SKiDL Line") "kilnmonitor_s3.py:481"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole_Pad"))
@@ -1887,7 +1887,7 @@
         (names "/mounting1/")
         (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/"))
       (component_classes)
-      (tstamps "c47c5c90-b3ac-5c0f-ab3c-ad95db25f812"))
+      (tstamps "c552658d-bca6-5811-b1de-be5a265b939d"))
     (comp
       (ref "H2")
       (value "MountingHole_Pad")
@@ -1903,9 +1903,9 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "HIvmvmDtDu")
+          (name "SKiDL Tag") "9cvzPDiUQz")
         (field
-          (name "SKiDL Line") "kilnmonitor_s3.py:475"))
+          (name "SKiDL Line") "kilnmonitor_s3.py:481"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole_Pad"))
@@ -1913,7 +1913,7 @@
         (names "/mounting1/")
         (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/"))
       (component_classes)
-      (tstamps "b12206a7-207c-55cb-b7b4-7322854bac0c"))
+      (tstamps "6f55ce4d-b80e-5eea-a01d-816db855fe21"))
     (comp
       (ref "H3")
       (value "MountingHole_Pad")
@@ -1929,9 +1929,9 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "lAOzaBOrgb")
+          (name "SKiDL Tag") "DgsVxgwbCZ")
         (field
-          (name "SKiDL Line") "kilnmonitor_s3.py:475"))
+          (name "SKiDL Line") "kilnmonitor_s3.py:481"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole_Pad"))
@@ -1939,7 +1939,7 @@
         (names "/mounting1/")
         (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/"))
       (component_classes)
-      (tstamps "79327983-0268-5217-9d9a-5e74703ac16e"))
+      (tstamps "059876e0-0f6a-5ae6-890c-c18cb3f9f280"))
     (comp
       (ref "H4")
       (value "MountingHole_Pad")
@@ -1955,9 +1955,9 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "e6thwTFgD3")
+          (name "SKiDL Tag") "0BMJWPKMr2")
         (field
-          (name "SKiDL Line") "kilnmonitor_s3.py:475"))
+          (name "SKiDL Line") "kilnmonitor_s3.py:481"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole_Pad"))
@@ -1965,7 +1965,7 @@
         (names "/mounting1/")
         (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/"))
       (component_classes)
-      (tstamps "09832e58-6d8b-57d2-9174-88289c503cac"))
+      (tstamps "9fcff2dc-8cdb-5f8f-8f7f-ed453de437db"))
     (comp
       (ref "J1")
       (value "USB_C_Receptacle_USB2.0_16P")
@@ -1981,7 +1981,7 @@
         (field
           (name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
         (field
-          (name "SKiDL Tag") "VxBUb64ATl")
+          (name "SKiDL Tag") "hg6Ytm6lTr")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -1991,7 +1991,7 @@
         (names "/usb1/")
         (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/"))
       (component_classes)
-      (tstamps "c0370786-489b-5e5e-95a7-d35dc313754b"))
+      (tstamps "28b326ec-265f-503c-9089-18ae23051c03"))
     (comp
       (ref "J2")
       (value "EXPANSION")
@@ -2007,7 +2007,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "ACLFIWvSNc")
+          (name "SKiDL Tag") "6X2Za5ZnTU")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -2017,7 +2017,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "ebfa3858-289a-5149-a73f-c60c1fdbc5ca"))
+      (tstamps "0311a123-ff65-5d4d-848d-e9290b89b25e"))
     (comp
       (ref "J3")
       (value "DISPLAY")
@@ -2033,7 +2033,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "ieZgpHRq5z")
+          (name "SKiDL Tag") "LHKNg57sM8")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -2043,7 +2043,7 @@
         (names "/display1/")
         (tstamps "/1cc0e0bf-9968-5bd4-a360-87c1f78a194b/"))
       (component_classes)
-      (tstamps "08ec91e7-9116-51df-991b-757eca3efea7"))
+      (tstamps "6f272505-3af7-5747-ba56-490cd5dd704a"))
     (comp
       (ref "J4")
       (value "TC1 Type K")
@@ -2061,7 +2061,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "wPNG4bIkT0")
+          (name "SKiDL Tag") "aMMoeEvNya")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -2071,7 +2071,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "e4b1e994-1da8-5c40-91e0-28d374942454"))
+      (tstamps "563e4729-5cc2-5352-a204-0263a667afef"))
     (comp
       (ref "J5")
       (value "TC2 Type K")
@@ -2089,7 +2089,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "BBKrlioYqR")
+          (name "SKiDL Tag") "7XzFij4c4T")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -2099,7 +2099,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "7fac99e1-cbd7-5b15-9f76-39333bd69138"))
+      (tstamps "df0e346c-cfe9-58a3-b75c-3fc0191e76f1"))
     (comp
       (ref "J6")
       (value "TC3 Type K")
@@ -2117,7 +2117,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "C_uMPvRYPz")
+          (name "SKiDL Tag") "ubpffulvG3")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -2127,7 +2127,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "6dc6f92f-eab1-5ad6-9fdb-d617b9457094"))
+      (tstamps "a1d72c10-95c5-51fb-a2f4-b7da6041186a"))
     (comp
       (ref "J7")
       (value "O2 SENSOR")
@@ -2143,7 +2143,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "6Z9ZkC7mN9")
+          (name "SKiDL Tag") "_rQfA9mdiA")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -2153,7 +2153,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "077ac927-88fc-5e8b-93a3-530433e37e9f"))
+      (tstamps "c691405c-4c3d-5c85-92db-baaca6bb0925"))
     (comp
       (ref "L1")
       (value "4.7uH 3.3A")
@@ -2169,7 +2169,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "QqR4kwLRa5")
+          (name "SKiDL Tag") "UrGVZNW_vk")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -2179,7 +2179,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "1b817cb9-6d27-5506-b2ce-9a39b23451ed"))
+      (tstamps "56bcdbf8-264e-5da6-a582-38c34c17911e"))
     (comp
       (ref "Q1")
       (value "AO4407A")
@@ -2195,7 +2195,7 @@
         (field
           (name "Datasheet") "http://www.infineon.com/dgdl/irf7404.pdf?fileId=5546d462533600a4015355fa2b5b1b9e")
         (field
-          (name "SKiDL Tag") "OMkH0BSyQw")
+          (name "SKiDL Tag") "SpvgAM4w35")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -2205,7 +2205,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "7ff6d8b6-7b99-5e0c-8d93-870ca8925552"))
+      (tstamps "92b5a515-7ac5-5ed4-93e6-bf45ef8ef708"))
     (comp
       (ref "Q2")
       (value "AO3400A")
@@ -2221,7 +2221,7 @@
         (field
           (name "Datasheet") "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf")
         (field
-          (name "SKiDL Tag") "97hXJnz5RD")
+          (name "SKiDL Tag") "paHbfr3cQr")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -2231,7 +2231,7 @@
         (names "/buzzer1/")
         (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/"))
       (component_classes)
-      (tstamps "75dde3fa-2d50-5ad9-a5a3-b67fa25e32d8"))
+      (tstamps "fccdee16-6ec8-5a24-bad5-93657370a918"))
     (comp
       (ref "Q3")
       (value "AO4406A")
@@ -2247,7 +2247,7 @@
         (field
           (name "Datasheet") "http://www.irf.com/product-info/datasheets/data/irf8721pbf-1.pdf")
         (field
-          (name "SKiDL Tag") "vxbRKaRAqQ")
+          (name "SKiDL Tag") "yTYCLy7tJ9")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -2257,7 +2257,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "1b21a094-288e-5c0f-8b70-2e9b99540e32"))
+      (tstamps "fea899af-b486-532a-a30f-913bbff1f99c"))
     (comp
       (ref "R1")
       (value "10k")
@@ -2273,7 +2273,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "GiAAxwji3E")
+          (name "SKiDL Tag") "uOnn91_0oX")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2283,7 +2283,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "fea42f73-c00a-5d62-bb57-55b9a2a37f5a"))
+      (tstamps "7fc47ea6-397d-5928-b82b-118bf7f578d8"))
     (comp
       (ref "R10")
       (value "1k")
@@ -2299,7 +2299,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "eQK5hDibj9")
+          (name "SKiDL Tag") "_OrJqpYE23")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2309,7 +2309,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "31e5cb94-103d-5cdb-9dab-de61cc89d9f4"))
+      (tstamps "f1267ba7-0f47-5e97-bf1a-e3bdea3855a2"))
     (comp
       (ref "R11")
       (value "100k")
@@ -2325,7 +2325,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "LLKq42wC8f")
+          (name "SKiDL Tag") "5s0iU5Pohb")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2335,7 +2335,7 @@
         (names "/buzzer1/")
         (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/"))
       (component_classes)
-      (tstamps "f513fb23-448b-5e63-83f1-4317eefcd920"))
+      (tstamps "4574bdad-0fc6-5fcd-9abf-f76809fd9dff"))
     (comp
       (ref "R14")
       (value "10k")
@@ -2351,7 +2351,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "B_HEVmxXr4")
+          (name "SKiDL Tag") "oSY2WaEmZ3")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2361,7 +2361,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "b5a8a4f0-bd76-571f-b925-41ff6ff25e9f"))
+      (tstamps "1adb3db6-70b7-54e2-80be-857ffaa4bf8c"))
     (comp
       (ref "R15")
       (value "100")
@@ -2377,7 +2377,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "T4a1qAJ14C")
+          (name "SKiDL Tag") "u6zqv95Jc3")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2387,7 +2387,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "5a2ecb0c-e81e-5d92-8e38-83e5e7b8c5d4"))
+      (tstamps "d425fa7e-783f-5fd2-bb0b-a270e218fab1"))
     (comp
       (ref "R16")
       (value "100")
@@ -2403,7 +2403,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "b8sP1RxPEV")
+          (name "SKiDL Tag") "8HOYJj2diO")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2413,7 +2413,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "d347ef11-7646-5075-8d92-25127250a79d"))
+      (tstamps "c840c763-c142-5bd6-a1d4-e9820b8aaa9c"))
     (comp
       (ref "R17")
       (value "0")
@@ -2431,7 +2431,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "fN91DCy_ud")
+          (name "SKiDL Tag") "T3wtpm1yge")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2441,7 +2441,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "ea7039ef-de0c-5329-97d4-cb2fa3a584b6"))
+      (tstamps "2e4fdf55-024a-54aa-a1dc-60a0473a54f2"))
     (comp
       (ref "R18")
       (value "2M")
@@ -2459,7 +2459,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "5fN8kN_Jrn")
+          (name "SKiDL Tag") "I3hQGuUcQd")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2469,7 +2469,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "100dbae1-856d-5647-b351-7af5da1e2099"))
+      (tstamps "1211a0fa-adeb-55d9-9916-87ac9104360a"))
     (comp
       (ref "R19")
       (value "2.49M")
@@ -2487,7 +2487,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "3ka93bZacU")
+          (name "SKiDL Tag") "nBHLtJS3L7")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2497,7 +2497,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "f62a0892-30e7-5d2e-a9bd-758f7d5b9bda"))
+      (tstamps "ed578287-636f-5165-886b-26dd3d633f73"))
     (comp
       (ref "R2")
       (value "1k")
@@ -2513,7 +2513,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "_ms6l7J0FX")
+          (name "SKiDL Tag") "Rfn9e2eS_2")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2523,7 +2523,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "a06826f3-c053-5677-aadc-c0c729358a3b"))
+      (tstamps "0cb8ab17-01c6-57b5-8f7f-c76f38f0238a"))
     (comp
       (ref "R20")
       (value "487k")
@@ -2541,7 +2541,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "7WlMeNmZ_m")
+          (name "SKiDL Tag") "hEZPztTpmq")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2551,7 +2551,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "372e43bb-74ce-548a-a88c-de7370460c77"))
+      (tstamps "0deaedca-107b-5b66-92e5-c34eef38d984"))
     (comp
       (ref "R21")
       (value "10k")
@@ -2567,7 +2567,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "SV_OrDim97")
+          (name "SKiDL Tag") "9wcUpdD1Kd")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2577,7 +2577,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "90907f10-f469-5386-b4f9-92b8413d81c6"))
+      (tstamps "97def8ca-a673-5cd6-a6b7-6e35b8e22884"))
     (comp
       (ref "R22")
       (value "47k")
@@ -2593,7 +2593,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "YhSMuNz9yu")
+          (name "SKiDL Tag") "3L5EOsjppA")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2603,7 +2603,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "234d81dd-dd4b-561e-bcbe-0f76fb6e4690"))
+      (tstamps "1af51907-986b-54d0-b77e-e0c5a10797d0"))
     (comp
       (ref "R23")
       (value "100")
@@ -2619,7 +2619,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "EnQBv_Oha1")
+          (name "SKiDL Tag") "BdegrDiTQJ")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2629,7 +2629,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "d9dc63bb-b33b-5a6c-878c-ad47c149d2d3"))
+      (tstamps "4e5a15a3-1ede-5281-ae41-26f0df0bfdf2"))
     (comp
       (ref "R24")
       (value "100")
@@ -2645,7 +2645,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "iAw3tMpckH")
+          (name "SKiDL Tag") "uEcIcyXtYH")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2655,7 +2655,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "7f36c22f-be17-5d9c-bb58-c5fc01cfacb9"))
+      (tstamps "e135b588-53a9-57e0-9f82-b88c71fa5a04"))
     (comp
       (ref "R25")
       (value "0")
@@ -2673,7 +2673,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "fcpYore32p")
+          (name "SKiDL Tag") "Upiq9bmSxu")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2683,7 +2683,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "61e3cd5b-6ecd-54a4-ada8-3a1b49e2a610"))
+      (tstamps "4083716b-3e89-54b3-8234-5a6367415f32"))
     (comp
       (ref "R26")
       (value "2M")
@@ -2701,7 +2701,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "HvFwI2G5kg")
+          (name "SKiDL Tag") "gaMkjCEFUJ")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2711,7 +2711,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "5bf4bc98-b8cc-587b-bdbf-0c20394a1236"))
+      (tstamps "66dd34a2-c4a1-5654-a94f-c1cc055dc5c4"))
     (comp
       (ref "R27")
       (value "2.49M")
@@ -2729,7 +2729,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "Tulbg5RQHl")
+          (name "SKiDL Tag") "SihCaLEsVf")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2739,7 +2739,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "b1578c47-aa0b-5a2c-89b7-6fdb84017272"))
+      (tstamps "1db0e318-7636-5b38-8c35-b6ad4f1234e1"))
     (comp
       (ref "R28")
       (value "487k")
@@ -2757,7 +2757,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "sPy8R_z3Ri")
+          (name "SKiDL Tag") "syZOcb3tr6")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2767,7 +2767,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "490c2bfd-7817-5858-aed5-25e045479164"))
+      (tstamps "3b2b6995-88ac-5620-85aa-975092242754"))
     (comp
       (ref "R29")
       (value "10k")
@@ -2783,7 +2783,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "FVnI9AzlQb")
+          (name "SKiDL Tag") "rjLFaITWvv")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2793,7 +2793,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "46ec0726-ab18-5c4f-8881-12c90588edb3"))
+      (tstamps "9d595097-c196-5680-b8a9-4ac0c4286a43"))
     (comp
       (ref "R3")
       (value "5.1k")
@@ -2809,7 +2809,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "RYg7ouOsrU")
+          (name "SKiDL Tag") "vtos1XA5_7")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2819,7 +2819,7 @@
         (names "/usb1/")
         (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/"))
       (component_classes)
-      (tstamps "73ac7ebb-1a4b-5adc-8386-f37d48acbef5"))
+      (tstamps "b4ac4177-cf9e-5bb1-9459-fa9bb7e052b2"))
     (comp
       (ref "R30")
       (value "22k")
@@ -2835,7 +2835,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "1gwxfJnPVf")
+          (name "SKiDL Tag") "UEk5kOUuGD")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2845,7 +2845,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "3ce3ba39-26c3-5f7e-8d8d-abdce3178c05"))
+      (tstamps "77187b06-8ee8-5ad9-8885-c0a0ae99c452"))
     (comp
       (ref "R31")
       (value "100")
@@ -2861,7 +2861,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "zBU4Oa9Mk7")
+          (name "SKiDL Tag") "VofbfjrPvR")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2871,7 +2871,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "9fe98590-c3bb-5347-b28b-55778a210957"))
+      (tstamps "35adad5c-9960-58d0-a74a-ac7b6e0a0ca6"))
     (comp
       (ref "R32")
       (value "100")
@@ -2887,7 +2887,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "rBvMSYVEQQ")
+          (name "SKiDL Tag") "C8bxtvTjt3")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2897,7 +2897,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "43f795bf-4594-518d-a499-d86e3f65894a"))
+      (tstamps "881ddac9-bed5-54a4-a1ae-e9847a4a5cfb"))
     (comp
       (ref "R33")
       (value "0")
@@ -2915,7 +2915,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "RkjXHpLfZm")
+          (name "SKiDL Tag") "4le86fRdg5")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2925,7 +2925,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "d415008a-0936-5670-9264-8e287fa07cb5"))
+      (tstamps "661c9329-fd65-576f-9cde-177ffd2be282"))
     (comp
       (ref "R34")
       (value "2M")
@@ -2943,7 +2943,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "W0R2Bop7zq")
+          (name "SKiDL Tag") "WcT_WEYZOV")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2953,7 +2953,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "eaee87bf-a252-5345-91cc-c71ab7b539ed"))
+      (tstamps "f977261c-4dd8-54e4-a5a2-d735e3d5e18d"))
     (comp
       (ref "R35")
       (value "2.49M")
@@ -2971,7 +2971,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "rXAS4mCmqa")
+          (name "SKiDL Tag") "4iY__wUHM5")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -2981,7 +2981,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "f1747282-c941-512f-aef1-2dd8d22bd853"))
+      (tstamps "b395bf51-8f5c-5570-80bf-c036b532b4e8"))
     (comp
       (ref "R36")
       (value "487k")
@@ -2999,7 +2999,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "CTlBy3q1Nu")
+          (name "SKiDL Tag") "XmZ79M43bU")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3009,7 +3009,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "49e06079-1321-55b7-9d82-0b776fcf44a1"))
+      (tstamps "22b9a012-7a3a-57df-8c7e-783a43b64276"))
     (comp
       (ref "R37")
       (value "100")
@@ -3025,7 +3025,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "Uv4g27fVqS")
+          (name "SKiDL Tag") "XKMAAt8O2r")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3035,7 +3035,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "53b91ebf-5e8e-5a89-8967-c813e6362222"))
+      (tstamps "05f60ca2-8d4a-5eea-a7f0-5c51fdab0515"))
     (comp
       (ref "R38")
       (value "10k")
@@ -3051,7 +3051,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "tG2BOKg8pZ")
+          (name "SKiDL Tag") "p1TjizdHpz")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3061,7 +3061,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "567bce38-171d-5b5a-bda5-3b58405bebe6"))
+      (tstamps "01c69539-c983-56cc-b7ab-5201496dfce9"))
     (comp
       (ref "R39")
       (value "20m 3W")
@@ -3077,7 +3077,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "u2KYWRwE2I")
+          (name "SKiDL Tag") "mk8HVaEvay")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3087,7 +3087,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "94f03590-6f80-5b76-b040-16f288cba4b0"))
+      (tstamps "2cb02283-8925-5586-8cea-52ed6e471be4"))
     (comp
       (ref "R4")
       (value "5.1k")
@@ -3103,7 +3103,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "hTpdz5eNbd")
+          (name "SKiDL Tag") "wqkUsGFOoZ")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3113,7 +3113,7 @@
         (names "/usb1/")
         (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/"))
       (component_classes)
-      (tstamps "a7a1d714-3135-5bc5-a343-a8204ec4c893"))
+      (tstamps "5768dfb9-580d-588d-b97e-661dc86bdfee"))
     (comp
       (ref "R40")
       (value "56k")
@@ -3129,7 +3129,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "boIJzW40yy")
+          (name "SKiDL Tag") "C4y2RVwqjx")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3139,7 +3139,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "c68b0876-0279-525e-8805-1d42e2598364"))
+      (tstamps "4abbeef1-fd4b-5392-ad7c-44524339ff71"))
     (comp
       (ref "R41")
       (value "10k")
@@ -3155,7 +3155,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "tLi6tb4yCg")
+          (name "SKiDL Tag") "Fr5UYmVK6f")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3165,7 +3165,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "c38cd293-0ccd-5740-9ed7-b8bb68737941"))
+      (tstamps "c1d81d0b-5f39-5514-9ca7-a5efc4da2a38"))
     (comp
       (ref "R42")
       (value "100")
@@ -3181,7 +3181,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "zc0UxbUshb")
+          (name "SKiDL Tag") "WvCsXU_wJX")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3191,7 +3191,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "ac3c59b5-3424-52a9-a8e0-9a532d51412c"))
+      (tstamps "a3034891-7e52-5f2b-9c65-39a458968203"))
     (comp
       (ref "R43")
       (value "10k")
@@ -3207,7 +3207,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "aw5a_jYjVY")
+          (name "SKiDL Tag") "UcnaPOH4d7")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3217,7 +3217,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "07c60f62-810d-5c09-ba75-ca678917b56a"))
+      (tstamps "f56e5e58-6be3-536e-a85c-3f1682831d31"))
     (comp
       (ref "R44")
       (value "10M")
@@ -3233,7 +3233,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "PuyDEl2_Ov")
+          (name "SKiDL Tag") "GSHHPOgok0")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3243,7 +3243,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "b844b235-2d22-5361-b389-b006f4a11cb9"))
+      (tstamps "4e0c3222-dcc3-54e8-b138-6137ba66fd1a"))
     (comp
       (ref "R45")
       (value "100")
@@ -3259,7 +3259,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "Zi_QrzckBk")
+          (name "SKiDL Tag") "Yds2UnzF2R")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3269,7 +3269,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "d66445b1-51d4-59a1-a8b6-b37cdc8d45c4"))
+      (tstamps "29617c92-0ef6-57d0-b936-005dea26d224"))
     (comp
       (ref "R46")
       (value "100")
@@ -3285,7 +3285,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "sOSHjpIrSv")
+          (name "SKiDL Tag") "2E0ZnWbwUV")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3295,7 +3295,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "34f2503e-58b8-5918-9847-47769c5bbc54"))
+      (tstamps "e3b1163e-eb60-5c3a-8f63-fbbfbb6f6709"))
     (comp
       (ref "R47")
       (value "1k")
@@ -3311,7 +3311,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "rqbaBkQ3n_")
+          (name "SKiDL Tag") "vSqUEbm4zo")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3321,7 +3321,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "b9bec2bf-bc2c-54b6-b2e1-acbf853a3991"))
+      (tstamps "3ab2d63c-503e-5262-a047-e44ae5f7e280"))
     (comp
       (ref "R48")
       (value "100k")
@@ -3337,7 +3337,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "pOn1RgROc6")
+          (name "SKiDL Tag") "Ad2qtbqyDd")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3347,7 +3347,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "7b5e87b5-3761-53d4-9fa6-54d03129c7bf"))
+      (tstamps "42f4d891-5c80-5fc5-91b9-b6e2c390e2dc"))
     (comp
       (ref "R49")
       (value "10k")
@@ -3363,7 +3363,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "DPVlwTNczx")
+          (name "SKiDL Tag") "nHpJKiPylY")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3373,7 +3373,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "c768e008-ef41-5846-9f17-f1e3cd145b51"))
+      (tstamps "3d2f98e6-68b0-5b7e-8f35-3e987948f32c"))
     (comp
       (ref "R5")
       (value "10k")
@@ -3389,7 +3389,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "gRqkhFoMal")
+          (name "SKiDL Tag") "j2_wxNOmZO")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3399,7 +3399,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "f1343c42-17a6-586b-8c60-6ebfe19a4619"))
+      (tstamps "a0d02e73-cd94-55f8-b5a7-aebf549a58e7"))
     (comp
       (ref "R6")
       (value "10k")
@@ -3415,7 +3415,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "sY5f5wiTzd")
+          (name "SKiDL Tag") "3BzUA_2RAx")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3425,7 +3425,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "f7774d45-5b0c-50db-b699-c873cca30315"))
+      (tstamps "c34b3bc3-1439-5388-b9a2-2a8b4521d799"))
     (comp
       (ref "R7")
       (value "4.7k")
@@ -3441,7 +3441,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "X8a6A9z_GM")
+          (name "SKiDL Tag") "6i8esrQcJD")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3451,7 +3451,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "d11ad995-1d8d-5776-877e-891bcea029ae"))
+      (tstamps "3db0ec5e-3a31-5219-8b8c-fd15be43f513"))
     (comp
       (ref "R8")
       (value "4.7k")
@@ -3467,7 +3467,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "BfnCF3Bxv8")
+          (name "SKiDL Tag") "5yEbLZMfTO")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3477,7 +3477,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "63b765a5-a5f6-510f-8a2d-a8022ad7ba34"))
+      (tstamps "1eb6ca13-c66c-501b-a510-e9e5086ff0b4"))
     (comp
       (ref "R9")
       (value "10k")
@@ -3493,7 +3493,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "8KriRjNWUS")
+          (name "SKiDL Tag") "ZnzRQWszpO")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3503,7 +3503,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "3b79fb8f-cf11-5967-8496-fdfefb265614"))
+      (tstamps "51dbeead-834c-511e-82ea-1919e789923c"))
     (comp
       (ref "R_DVCC3")
       (value "0")
@@ -3521,7 +3521,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "_Q8YYF7pO6")
+          (name "SKiDL Tag") "nx1Q5SzboY")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3531,7 +3531,7 @@
         (names "/display1/")
         (tstamps "/1cc0e0bf-9968-5bd4-a360-87c1f78a194b/"))
       (component_classes)
-      (tstamps "5ace6c85-b220-5b33-83e1-8d0063eef9fd"))
+      (tstamps "0893dc0b-126e-52d0-8bdc-a4823f945590"))
     (comp
       (ref "R_DVCC5")
       (value "0")
@@ -3547,7 +3547,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "snxlqE_RbJ")
+          (name "SKiDL Tag") "EBdG3WNHow")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:56"))
       (libsource
@@ -3557,7 +3557,7 @@
         (names "/display1/")
         (tstamps "/1cc0e0bf-9968-5bd4-a360-87c1f78a194b/"))
       (component_classes)
-      (tstamps "3b46d592-e60a-56c3-a5bf-6b1095f71496"))
+      (tstamps "6299ccf8-173f-5c9f-9ce9-7d4488327e48"))
     (comp
       (ref "SW1")
       (value "RESET")
@@ -3573,7 +3573,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "Zj9wnGRL8s")
+          (name "SKiDL Tag") "yl_KRQuruW")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3583,7 +3583,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "d0e2d784-1ee4-55a9-aba7-462bb8d74a2a"))
+      (tstamps "0d4037e0-3f4a-5892-92b9-b9f5a2a0083a"))
     (comp
       (ref "SW2")
       (value "BOOT")
@@ -3599,7 +3599,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "TBJ8MU_QDm")
+          (name "SKiDL Tag") "KFun7LkQji")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3609,7 +3609,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "ec76de02-27a9-52cf-ab06-27e9439863d3"))
+      (tstamps "b93b5fec-bf96-51b6-a657-df330858e957"))
     (comp
       (ref "U1")
       (value "AP63205WU")
@@ -3625,7 +3625,7 @@
         (field
           (name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf")
         (field
-          (name "SKiDL Tag") "oB6gdB1q65")
+          (name "SKiDL Tag") "GUKILykn1p")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3635,7 +3635,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "8bbfaa6c-9b67-55d0-b59d-11e490246d25"))
+      (tstamps "c4a40097-a731-5c2d-a99a-b949d1a39301"))
     (comp
       (ref "U2")
       (value "AP7361C-33E")
@@ -3651,7 +3651,7 @@
         (field
           (name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP7361C.pdf")
         (field
-          (name "SKiDL Tag") "godNYeN2tK")
+          (name "SKiDL Tag") "avLs91FPty")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3661,7 +3661,7 @@
         (names "/power1/")
         (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
       (component_classes)
-      (tstamps "1102f3d8-f180-54ff-a79c-a3dde3b2c6ad"))
+      (tstamps "cdc0690a-aa96-5e86-b15f-80d5eb41069e"))
     (comp
       (ref "U3")
       (value "USBLC6-2SC6")
@@ -3677,7 +3677,7 @@
         (field
           (name "Datasheet") "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
         (field
-          (name "SKiDL Tag") "BCWS9cdFXQ")
+          (name "SKiDL Tag") "XUnSHlmU9x")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3687,7 +3687,7 @@
         (names "/usb1/")
         (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/"))
       (component_classes)
-      (tstamps "f0404b33-d980-52bf-82f4-c334723bfdc1"))
+      (tstamps "d4c73564-9fdd-586c-a183-bc1e167164d6"))
     (comp
       (ref "U4")
       (value "ESP32-S3-WROOM-1-N16R8")
@@ -3703,7 +3703,7 @@
         (field
           (name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
         (field
-          (name "SKiDL Tag") "PMcqhv0d0u")
+          (name "SKiDL Tag") "AL4l6Q4FR6")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3713,7 +3713,7 @@
         (names "/mcu1/")
         (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
       (component_classes)
-      (tstamps "6fef93ca-11ab-533c-8f88-b85256f6c94c"))
+      (tstamps "ae14d13e-7834-5a87-b305-e0101356ff74"))
     (comp
       (ref "U5")
       (value "MCP9600-E/MX")
@@ -3729,7 +3729,7 @@
         (field
           (name "Datasheet") "https://www.microchip.com/en-us/product/MCP9600")
         (field
-          (name "SKiDL Tag") "UXMZesMlSg")
+          (name "SKiDL Tag") "ZWlnxLXjFf")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3739,7 +3739,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "4f0c01ba-0b27-5584-84e7-e11e89115c06"))
+      (tstamps "f0ba755d-754b-58cb-a515-a6485ced55ba"))
     (comp
       (ref "U6")
       (value "MCP9600-E/MX")
@@ -3755,7 +3755,7 @@
         (field
           (name "Datasheet") "https://www.microchip.com/en-us/product/MCP9600")
         (field
-          (name "SKiDL Tag") "Hg_Fj8vN5J")
+          (name "SKiDL Tag") "kpthUmdmnl")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3765,7 +3765,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "7fc8ba26-66e0-5e9b-bdd0-734c517e68a9"))
+      (tstamps "2e68655d-bbd9-525e-ba43-f3d53994e3bb"))
     (comp
       (ref "U7")
       (value "MCP9600-E/MX")
@@ -3781,7 +3781,7 @@
         (field
           (name "Datasheet") "https://www.microchip.com/en-us/product/MCP9600")
         (field
-          (name "SKiDL Tag") "RM0RTh9tue")
+          (name "SKiDL Tag") "ufp5_5FrhA")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3791,7 +3791,7 @@
         (names "/thermocouples1/")
         (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
       (component_classes)
-      (tstamps "9fb70d7d-832c-5cb5-9658-01094a4f431f"))
+      (tstamps "42b84b16-45d5-577e-8706-3e04dde5d335"))
     (comp
       (ref "U8")
       (value "MCP6002T-I/SN")
@@ -3807,7 +3807,7 @@
         (field
           (name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf")
         (field
-          (name "SKiDL Tag") "ONTkjpJAeG")
+          (name "SKiDL Tag") "2UtT_9ApFX")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3817,7 +3817,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "1f1cb7b0-0acc-5de8-ab15-ea95762aeb2c"))
+      (tstamps "3fe6f86c-8e65-5d71-bd35-3ffa0c84ce8f"))
     (comp
       (ref "U9")
       (value "ADS1115IDGSR")
@@ -3833,7 +3833,7 @@
         (field
           (name "Datasheet") "http://www.ti.com/lit/ds/symlink/ads1113.pdf")
         (field
-          (name "SKiDL Tag") "NU3fur8_QS")
+          (name "SKiDL Tag") "kSNCifsRS0")
         (field
           (name "SKiDL Line") "kilnmonitor_s3.py:82"))
       (libsource
@@ -3843,7 +3843,7 @@
         (names "/o2_sensor1/")
         (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
       (component_classes)
-      (tstamps "d9f402e6-b03a-52f3-a513-a69b0046df84")))
+      (tstamps "b6da164d-eccc-5350-978b-0a270c907109")))
   (nets
     (net
       (code 1)
@@ -4614,6 +4614,10 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
+        (ref "R17")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
         (ref "R19")
         (pin "2")
         (pintype "PASSIVE"))
@@ -4623,6 +4627,10 @@
         (pintype "PASSIVE"))
       (node
         (ref "R22")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R25")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -4639,6 +4647,10 @@
         (pintype "PASSIVE"))
       (node
         (ref "R30")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R33")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -4734,6 +4746,18 @@
         (pin "5")
         (pintype "POWER-IN"))
       (node
+        (ref "U5")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "7")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
         (ref "U6")
         (pin "1")
         (pintype "POWER-IN"))
@@ -4766,6 +4790,18 @@
         (pin "5")
         (pintype "POWER-IN"))
       (node
+        (ref "U6")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U6")
+        (pin "7")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U6")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
         (ref "U7")
         (pin "1")
         (pintype "POWER-IN"))
@@ -4797,6 +4833,18 @@
         (ref "U7")
         (pin "5")
         (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U7")
+        (pin "7")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U7")
+        (pin "9")
+        (pintype "PASSIVE"))
       (node
         (ref "U8")
         (pin "4")
@@ -5111,42 +5159,6 @@
         (pintype "PASSIVE")))
     (net
       (code 44)
-      (name "N$4")
-      (class "Default")
-      (node
-        (ref "R17")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "U5")
-        (pin "6")
-        (pintype "PASSIVE")))
-    (net
-      (code 45)
-      (name "N$5")
-      (class "Default")
-      (node
-        (ref "R25")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "U6")
-        (pin "6")
-        (pintype "PASSIVE")))
-    (net
-      (code 46)
-      (name "N$6")
-      (class "Default")
-      (node
-        (ref "R33")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "U7")
-        (pin "6")
-        (pintype "PASSIVE")))
-    (net
-      (code 47)
       (name "O2_BUF")
       (class "Default")
       (node
@@ -5162,7 +5174,7 @@
         (pin "2")
         (pintype "INPUT")))
     (net
-      (code 48)
+      (code 45)
       (name "O2_SGND")
       (class "Default")
       (node
@@ -5194,7 +5206,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 49)
+      (code 46)
       (name "O2_SIG")
       (class "Default")
       (node
@@ -5210,7 +5222,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 50)
+      (code 47)
       (name "O2_SIG_F")
       (class "Default")
       (node
@@ -5230,7 +5242,7 @@
         (pin "3")
         (pintype "INPUT")))
     (net
-      (code 51)
+      (code 48)
       (name "SD_CS")
       (class "Default")
       (node
@@ -5242,7 +5254,7 @@
         (pin "8")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 52)
+      (code 49)
       (name "TC1_ADDR")
       (class "Default")
       (node
@@ -5254,7 +5266,7 @@
         (pin "16")
         (pintype "INPUT")))
     (net
-      (code 53)
+      (code 50)
       (name "TC1_N")
       (class "Default")
       (node
@@ -5266,7 +5278,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 54)
+      (code 51)
       (name "TC1_NF")
       (class "Default")
       (node
@@ -5282,7 +5294,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 55)
+      (code 52)
       (name "TC1_P")
       (class "Default")
       (node
@@ -5294,7 +5306,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 56)
+      (code 53)
       (name "TC1_PF")
       (class "Default")
       (node
@@ -5318,7 +5330,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 57)
+      (code 54)
       (name "TC1_VINN")
       (class "Default")
       (node
@@ -5334,7 +5346,7 @@
         (pin "4")
         (pintype "PASSIVE")))
     (net
-      (code 58)
+      (code 55)
       (name "TC1_VINP")
       (class "Default")
       (node
@@ -5350,7 +5362,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 59)
+      (code 56)
       (name "TC2_ADDR")
       (class "Default")
       (node
@@ -5366,7 +5378,7 @@
         (pin "16")
         (pintype "INPUT")))
     (net
-      (code 60)
+      (code 57)
       (name "TC2_N")
       (class "Default")
       (node
@@ -5378,7 +5390,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 61)
+      (code 58)
       (name "TC2_NF")
       (class "Default")
       (node
@@ -5394,7 +5406,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 62)
+      (code 59)
       (name "TC2_P")
       (class "Default")
       (node
@@ -5406,7 +5418,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 63)
+      (code 60)
       (name "TC2_PF")
       (class "Default")
       (node
@@ -5430,7 +5442,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 64)
+      (code 61)
       (name "TC2_VINN")
       (class "Default")
       (node
@@ -5446,7 +5458,7 @@
         (pin "4")
         (pintype "PASSIVE")))
     (net
-      (code 65)
+      (code 62)
       (name "TC2_VINP")
       (class "Default")
       (node
@@ -5462,7 +5474,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 66)
+      (code 63)
       (name "TC3_ADDR")
       (class "Default")
       (node
@@ -5478,7 +5490,7 @@
         (pin "16")
         (pintype "INPUT")))
     (net
-      (code 67)
+      (code 64)
       (name "TC3_N")
       (class "Default")
       (node
@@ -5490,7 +5502,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 68)
+      (code 65)
       (name "TC3_NF")
       (class "Default")
       (node
@@ -5506,7 +5518,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 69)
+      (code 66)
       (name "TC3_P")
       (class "Default")
       (node
@@ -5518,7 +5530,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 70)
+      (code 67)
       (name "TC3_PF")
       (class "Default")
       (node
@@ -5542,7 +5554,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 71)
+      (code 68)
       (name "TC3_VINN")
       (class "Default")
       (node
@@ -5558,7 +5570,7 @@
         (pin "4")
         (pintype "PASSIVE")))
     (net
-      (code 72)
+      (code 69)
       (name "TC3_VINP")
       (class "Default")
       (node
@@ -5574,7 +5586,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 73)
+      (code 70)
       (name "TP_INT")
       (class "Default")
       (node
@@ -5586,7 +5598,7 @@
         (pin "7")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 74)
+      (code 71)
       (name "TP_RST")
       (class "Default")
       (node
@@ -5598,7 +5610,7 @@
         (pin "6")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 75)
+      (code 72)
       (name "TXD0")
       (class "Default")
       (node
@@ -5610,7 +5622,7 @@
         (pin "37")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 76)
+      (code 73)
       (name "USB_DN")
       (class "Default")
       (node
@@ -5622,7 +5634,7 @@
         (pin "13")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 77)
+      (code 74)
       (name "USB_DN_CONN")
       (class "Default")
       (node
@@ -5638,7 +5650,7 @@
         (pin "3")
         (pintype "PASSIVE")))
     (net
-      (code 78)
+      (code 75)
       (name "USB_DP")
       (class "Default")
       (node
@@ -5650,7 +5662,7 @@
         (pin "14")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 79)
+      (code 76)
       (name "USB_DP_CONN")
       (class "Default")
       (node
@@ -5666,7 +5678,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 80)
+      (code 77)
       (name "VBUS")
       (class "Default")
       (node
@@ -5702,7 +5714,7 @@
         (pin "5")
         (pintype "PASSIVE")))
     (net
-      (code 81)
+      (code 78)
       (name "VIN_F")
       (class "Default")
       (node
@@ -5726,7 +5738,7 @@
         (pin "8")
         (pintype "PASSIVE")))
     (net
-      (code 82)
+      (code 79)
       (name "VIN_RAW")
       (class "Default")
       (node
@@ -5738,7 +5750,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 83)
+      (code 80)
       (name "VREF_DIV")
       (class "Default")
       (node
@@ -5758,7 +5770,7 @@
         (pin "5")
         (pintype "INPUT")))
     (net
-      (code 84)
+      (code 81)
       (name "VREF_OUT")
       (class "Default")
       (node

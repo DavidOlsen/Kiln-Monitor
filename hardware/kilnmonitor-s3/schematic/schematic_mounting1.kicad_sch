@@ -345,8 +345,8 @@
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid aeaa8459-1ac9-5b92-af28-63b4e6f52c11)
-    (property "Reference" "#PWR133"
+    (uuid 648b8290-6190-5b2f-9e76-c0ce3a990a68)
+    (property "Reference" "#PWR145"
       (at 127 81.28 0)
       (effects
         (font
@@ -370,11 +370,11 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid 9fe5d88f-f883-5592-a2cf-b02183a3b843))
+      (uuid 04b827fc-c89e-5eb9-a6e6-baf47107ebd2))
     (instances
       (project "schematic"
         (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/c8c35b5c-5786-5c45-8b1c-997adb77ca52"
-          (reference "#PWR133")
+          (reference "#PWR145")
           (unit 1)))))
   (symbol
     (lib_id "power:GND")
@@ -385,8 +385,8 @@
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid 25c235e0-654f-5588-b682-66a3ce7799db)
-    (property "Reference" "#PWR134"
+    (uuid e1e0a6bb-6e83-5da1-9dc1-8b01a04848d6)
+    (property "Reference" "#PWR146"
       (at 151.13 81.28 0)
       (effects
         (font
@@ -410,11 +410,11 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid 08ed0b4f-9cea-5646-999f-379ea9f3f82c))
+      (uuid 9a855f6d-0b6b-5f1f-9fb1-c3052ad2213e))
     (instances
       (project "schematic"
         (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/c8c35b5c-5786-5c45-8b1c-997adb77ca52"
-          (reference "#PWR134")
+          (reference "#PWR146")
           (unit 1)))))
   (symbol
     (lib_id "power:GND")
@@ -425,8 +425,8 @@
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid db16dbad-3b89-520e-b9c1-145e8fb4e0d2)
-    (property "Reference" "#PWR135"
+    (uuid def9d970-af33-5533-bc4d-5c31ea1a13fb)
+    (property "Reference" "#PWR147"
       (at 175.26 81.28 0)
       (effects
         (font
@@ -450,11 +450,11 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid 98cc499e-0aa8-5801-a385-595148507ff4))
+      (uuid c0742b25-6665-5172-9021-8b9e43e46530))
     (instances
       (project "schematic"
         (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/c8c35b5c-5786-5c45-8b1c-997adb77ca52"
-          (reference "#PWR135")
+          (reference "#PWR147")
           (unit 1)))))
   (symbol
     (lib_id "power:GND")
@@ -465,8 +465,8 @@
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid d3cd3a4d-d5b6-55ca-b90c-2c14ea38dce8)
-    (property "Reference" "#PWR136"
+    (uuid ea671e0f-57f6-5498-8604-68c823014196)
+    (property "Reference" "#PWR148"
       (at 127 97.79 0)
       (effects
         (font
@@ -490,9 +490,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid e502bde3-4ab3-5d19-b372-7f5375e37607))
+      (uuid 543136ea-a3ea-500b-832e-d949614713bf))
     (instances
       (project "schematic"
         (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/c8c35b5c-5786-5c45-8b1c-997adb77ca52"
-          (reference "#PWR136")
+          (reference "#PWR148")
           (unit 1))))))

@@ -20,10 +20,11 @@ def prop(k, v, x, y, hide=False):
     h = " (hide yes)" if hide else ""
     return f'\t\t(property "{k}" "{v}" (at {x} {y} 0){h} (effects (font (size 1.27 1.27))))'
 
-# MCP960x, MQFN-20 + EP. Pins 6/7/9 are VSENSE/SC_ALERT/OC_ALERT on MCP9601 and GND on MCP9600.
+# MCP960x, MQFN-20 + EP. Pins 6/7/9 are VSENSE/SC_ALERT/OC_ALERT on MCP9601; on MCP9600
+# they "must be tied to Ground" (DS20005426F Table 3-1), so they are passive here.
 left  = [("passive","VIN+",2),("passive","VIN-",4),("passive","VSENSE/GND(9600)",6),("input","ADDR",16)]
 right = [("bidirectional","SDA",20),("input","SCL",19),("open_collector","ALRT1",11),("open_collector","ALRT2",12),
-         ("open_collector","ALRT3",14),("open_collector","ALRT4",15),("open_collector","SC_ALRT/GND(9600)",7),("open_collector","OC_ALRT/GND(9600)",9)]
+         ("open_collector","ALRT3",14),("open_collector","ALRT4",15),("passive","SC_ALRT/GND(9600)",7),("passive","OC_ALRT/GND(9600)",9)]
 gnds  = [1,3,5,10,13,17,18,21]
 pins = [pin("power_in",0,15.24,270,"VDD",8)]
 for i,(k,n,num) in enumerate(left):  pins.append(pin(k,-15.24,7.62-i*5.08,0,n,num))

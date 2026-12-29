@@ -1048,7 +1048,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 40031dba-f565-5090-95aa-f3eada2faa32))
+    (uuid 6cd9f556-755a-53e1-a4d5-383673926c7a))
   (symbol
     (lib_id "power:GND")
     (at 153.67 82.55 270)
@@ -1105,7 +1105,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid c635d92c-fc31-5aec-af1a-25a8610cd03f))
+    (uuid f1ba5ddb-506c-5637-9398-75f0ee8e5b5e))
   (hierarchical_label "LCD_DC"
     (shape bidirectional)
     (at 153.67 90.17 180)
@@ -1121,7 +1121,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid bb48077e-74e7-5737-b262-08ca08fe3006))
+    (uuid 902d24ae-49f2-5652-ac91-41da5eadbf50))
   (hierarchical_label "LCD_SCK"
     (shape bidirectional)
     (at 153.67 95.25 180)
@@ -1137,7 +1137,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 18286e4b-2ce0-589f-a54e-1dd05d479625))
+    (uuid 651b6a79-a7a4-5899-866d-125cc7ef3cc1))
   (hierarchical_label "LCD_MISO"
     (shape bidirectional)
     (at 153.67 100.33 180)
@@ -1145,7 +1145,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid a05bc8fa-43f8-56b1-835d-6d2869ed7e4f))
+    (uuid 198aa9ac-fbd2-5a24-8398-b649d649e864))
   (global_label "I2C_SCL"
     (shape bidirectional)
     (at 153.67 102.87 180)
@@ -1161,7 +1161,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 69ae0b26-406d-5e0b-b609-dae994fac4f7))
+    (uuid da3eae6f-3717-5ce6-b903-88f8da253151))
   (global_label "I2C_SDA"
     (shape bidirectional)
     (at 153.67 107.95 180)
@@ -1177,7 +1177,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid b8c2fed2-2703-5f8c-a5f2-9af23335dca3))
+    (uuid 11c348e4-183d-5b20-a46b-736cef1e9e9b))
   (hierarchical_label "SD_CS"
     (shape bidirectional)
     (at 153.67 113.03 180)
@@ -1233,7 +1233,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 054d75c5-958a-58ea-aad3-dc5f2b70ffa3))
+    (uuid 3753c0a2-7ea9-57a9-bd73-920b0fada9e0))
   (symbol
     (lib_id "power:+5V")
     (at 139.7 71.12 0)

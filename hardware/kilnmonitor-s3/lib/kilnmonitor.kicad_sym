@@ -79,13 +79,13 @@
 				(name "ALRT4" (effects (font (size 1.27 1.27))))
 				(number "15" (effects (font (size 1.27 1.27))))
 			)
-			(pin open_collector line
+			(pin passive line
 				(at 15.24 -6.35 180)
 				(length 2.54)
 				(name "SC_ALRT/GND(9600)" (effects (font (size 1.27 1.27))))
 				(number "7" (effects (font (size 1.27 1.27))))
 			)
-			(pin open_collector line
+			(pin passive line
 				(at 15.24 -8.89 180)
 				(length 2.54)
 				(name "OC_ALRT/GND(9600)" (effects (font (size 1.27 1.27))))

@@ -14,7 +14,7 @@ Status: **schematic done, not yet laid out.** The circuit lives in
 | MCU | ESP32-S3-WROOM-1-N16R8 (16 MB flash, 8 MB octal PSRAM), PCB antenna |
 | Programming | USB-C, native S3 USB (no USB-serial bridge) |
 | Power in | 12 V, 5.5×2.1 mm barrel jack, adapter ≥ 3 A |
-| Thermocouples | 3× MCP9600 (MCP9601-compatible footprint), Type K only, mini TC jacks (hand-soldered, not JLC) |
+| Thermocouples | 3× MCP9600, Type K only, mini TC jacks (hand-soldered, not JLC) |
 | O2 sensor | 4-wire heated narrowband; MCP6002 + ADS1115 differential |
 | Heater | Low-side logic-level N-MOSFET, ~100 Hz PWM |
 | Display | Off-board, 14-pin 2.54 mm header (see below) |
@@ -28,9 +28,9 @@ Status: **schematic done, not yet laid out.** The circuit lives in
            │                                └─ buck 12→5V 2A ─┬─ 5V ── display header VCC (if module needs 5V)
  USB-C ──── VBUS ── Schottky ───────────────────────────────┘
            D+/D− ── ESD ── ESP32-S3 IO20/IO19            5V ── LDO 3.3V 1A ─┬─ 3V3 (digital: S3, display, touch)
-                                                                           └─ ferrite ── 3V3_A (MCP6002, ADS1115, MCP9601s)
+                                                                           └─ ferrite ── 3V3_A (MCP6002, ADS1115, MCP9600s)
 
- I2C (IO8/IO9) ── MCP9601 ×3 (0x65/66/67), ADS1115 (0x48), display touch (0x38)
+ I2C (IO8/IO9) ── MCP9600 ×3 (0x65/66/67), ADS1115 (0x48), display touch (0x38)
  SPI ── display header           IO4 ── heater MOSFET gate
 ```
 
@@ -101,14 +101,14 @@ ordering boards.**
 ## Layout rules (for whoever routes it)
 
 1. **Zones:** power/heater area on one edge, analog area (MCP6002, ADS1115, O2
-   connector) on another, MCP9601s + TC jacks on a third, the S3 module's antenna
+   connector) on another, MCP9600s + TC jacks on a third, the S3 module's antenna
    on the board edge with no copper on either layer under or around it.
 2. **Heater loop:** 12 V → connector → MOSFET → shunt → PGND kept short and wide
    (≥ 2 mm traces or pours), and not routed under the analog area.
 3. **Grounds:** a single ground pour, but heater return current reaches the input
    connector without crossing the analog or thermocouple areas. Star point at the
    power input.
-4. **MCP9601s:** right next to their TC jacks, away from the regulator, buck,
+4. **MCP9600s:** right next to their TC jacks, away from the regulator, buck,
    MOSFET and S3 module (their on-die cold-junction sensor reads board temperature).
    Thermal relief slots between them and hot parts are worth it.
 5. **USB:** D+/D− as a 90 Ω differential pair, short, ESD diode at the connector.
@@ -142,7 +142,7 @@ stock on 2026-12-23). Notable choices:
 | Ref | Part | LCSC | Note |
 |---|---|---|---|
 | U4 | ESP32-S3-WROOM-1-N16R8 | C2913202 | |
-| U5–U7 | MCP9600-E/MX | C220851 | MCP9601 had only 10 in stock. Same footprint; to use MCP9601, fit the DNP parts in each channel (0 Ω to VSENSE, 2 M, 2.49 M, 487 k) for hardware open/short detection |
+| U5–U7 | MCP9600-E/MX | C220851 | Pins 6/7/9 tied to GND, so MCP9601 can't be substituted. Optional (not fitted) 2 M / 2.49 M / 487 k bias resistors give open-circuit detection; never fit the 0 Ω R17/R25/R33 |
 | U9 | ADS1115IDGSR | C37593 | |
 | U8 | MCP6002T-I/SN | C7377 | |
 | U1 | AP63205WU-7 (12→5 V, 2 A) | C2071056 | L1 = SWPA6045S4R7MT 4.7 µH (C78804) |
@@ -203,12 +203,18 @@ python3 make_bom.py
    **The display connects by cable**, not plugged onto this board, and mounts in the
    enclosure. J3 stays a 1×14 female socket, so use a 14-wire male-to-female jumper ribbon
    (module pins → female end). Keep it short (≤ 15 cm) and run SPI at ≤ 27 MHz over it.
-3. **MCP9600 pinout and ADDR resistor values** come from Adafruit's open-source
-   breakouts, not the Microchip datasheet (blocked from download here). Check
-   against DS20005426, including the exposed-pad size (footprint uses 3.35 mm).
-4. **DC005 pin assignment** (pin 1 = centre +) — confirm on the LCSC datasheet.
-5. **AP63205 inductor/capacitor values** — check against the AP63205 datasheet's
-   recommended table.
+3. **MCP9600 checked against the datasheet** (DS20005426F): pinout matches; pins 6, 7
+   and 9 are now tied to GND as Table 3-1 requires (they were floating, following
+   Adafruit's MCP9601 layout); this retires the MCP9601 option. The VSENSE 0 Ω resistors
+   (R17, R25, R33) are kept on the board only to preserve reference numbers and must
+   never be fitted. Addresses: 0x67 = ADDR to VDD, 0x65 = 10 k/22 k (datasheet values),
+   0x66 = 10 k/47 k (datasheet suggests 43 k; 47 k gives 0.825·VDD, inside the
+   0.781–0.844·VDD window). Decoupling, 100 nF input capacitor, ferrites and the
+   3.35 mm exposed pad all match.
+4. **DC005 barrel jack checked** against its 3D model: pad 1 (rear) is the 2.0 mm centre
+   pin (+); pads 2 and 3 are the sleeve and switch, both GND.
+5. **AP63205 checked** against its datasheet (DS41326 Rev. 3-2, Table 3): 4.7 µH, ≥ 10 µF
+   in, 2 × 22 µF out, 100 nF bootstrap, FB to the output, EN to VIN — all match.
 6. **Routed (Freerouting + hand fixes), DRC clean:** 0 errors, 0 unconnected; only
    silkscreen warnings and item 7 remain. Still to do: tidy silkscreen, then generate
    Gerbers, drill files, BOM and the JLC CPL/position file. `build_pcb.py` must not be
