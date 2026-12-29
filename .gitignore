@@ -4,3 +4,19 @@
 # Ignore personal credentials
 src/secrets.h
 .DS_Store
+
+# KiCad / SKiDL
+hardware/**/.venv/
+hardware/**/*-backups/
+hardware/**/fp-info-cache
+hardware/**/*_lib_sklib.py
+hardware/**/*.erc
+hardware/**/*.log
+hardware/**/schematic-erc.rpt
+hardware/**/schematic-export.net
+hardware/**/__pycache__/
+hardware/**/*_sklib.py
+hardware/**/*.kicad_prl
+hardware/**/*.dsn
+hardware/**/*.ses
+hardware/**/*.rules

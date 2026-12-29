@@ -1,0 +1,6202 @@
+(kicad_sch
+  (version 20250114)
+  (generator "skidl")
+  (generator_version "0.3.0")
+  (uuid f30367ed-9079-5dfc-acf9-bc5e0e2fb507)
+  (paper "A3")
+  (title_block
+    (title "KilnMonitor S3")
+    (date "2026-12-29")
+    (company "")
+    (comment 1 "Generated with SKiDL")
+    (comment 2 "")
+    (comment 3 "")
+    (comment 4 ""))
+  (lib_symbols
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "C"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:FerriteBead_Small"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "FB"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "FerriteBead_Small"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Ferrite bead, small symbol"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "FerriteBead_Small_0_1"
+        (polyline
+          (pts
+            (xy -1.8288 0.2794)
+            (xy -1.1176 1.4986)
+            (xy 1.8288 -0.2032)
+            (xy 1.1176 -1.4224)
+            (xy -1.8288 0.2794))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0.889)
+            (xy 0 1.2954))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.27)
+            (xy 0 -0.7874))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "FerriteBead_Small_1_1"
+        (polyline
+          (pts
+            (xy -1.8288 0.2794)
+            (xy -1.1176 1.4986)
+            (xy 1.8288 -0.2032)
+            (xy 1.1176 -1.4224)
+            (xy -1.8288 0.2794))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0.889)
+            (xy 0 1.2954))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.27)
+            (xy 0 -0.7874))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at 0 2.54 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -2.54 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Connector_Generic:Conn_01x02"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x02"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Conn_01x02_1_1"
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "kilnmonitor:MCP960x"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.508))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "MCP960x"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "https://www.microchip.com/en-us/product/MCP9600"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Thermocouple EMF to temperature converter, I2C. Fits MCP9600 or MCP9601 (MQFN-20 5x5)."
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "MCP960x_0_1"
+        (rectangle
+          (start -12.7 12.7)
+          (end 12.7 -12.7)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "MCP960x_1_1"
+        (rectangle
+          (start -12.7 12.7)
+          (end 12.7 -12.7)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin power_in line
+          (at 0 15.24 270)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -15.24 7.62 0)
+          (length 2.54)
+          (name "VIN+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -15.24 2.54 0)
+          (length 2.54)
+          (name "VIN-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -15.24 -2.54 0)
+          (length 2.54)
+          (name "VSENSE/GND(9600)"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -15.24 -7.62 0)
+          (length 2.54)
+          (name "ADDR"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "16"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 8.89 180)
+          (length 2.54)
+          (name "SDA"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "20"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at 15.24 6.3500000000000005 180)
+          (length 2.54)
+          (name "SCL"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "19"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 3.810000000000001 180)
+          (length 2.54)
+          (name "ALRT1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 1.2700000000000005 180)
+          (length 2.54)
+          (name "ALRT2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 -1.2699999999999996 180)
+          (length 2.54)
+          (name "ALRT3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 -3.8099999999999983 180)
+          (length 2.54)
+          (name "ALRT4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "15"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 15.24 -6.35 180)
+          (length 2.54)
+          (name "SC_ALRT/GND(9600)"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 15.24 -8.89 180)
+          (length 2.54)
+          (name "OC_ALRT/GND(9600)"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -8.89 -15.24 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -6.3500000000000005 -15.24 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -3.810000000000001 -15.24 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -1.2700000000000005 -15.24 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 1.2699999999999996 -15.24 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "13"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 3.8099999999999983 -15.24 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "17"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 6.35 -15.24 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "18"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 8.89 -15.24 90)
+          (length 2.54)
+          (name "EP"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "21"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "power:GND"
+      (power)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (symbol
+    (lib_id "Device:C")
+    (at 168.91 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 5ddaeff2-1d1f-5955-ab7c-cfc68752acc0)
+    (property "Reference" "C19"
+      (at 165.98 57.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Value" "100nF"
+      (at 165.98 59.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 168.91 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 168.91 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 168.91 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 168.91 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 25382106-fa9a-5bce-800b-8e43758a3fd5))
+    (pin "2"
+      (uuid 1e7d8cc8-3859-5184-946a-9fa82ba4ce78))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "C19")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 201.93 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 5e2e4766-e912-521d-a7f5-bd63559f4ae6)
+    (property "Reference" "C20"
+      (at 204.86 57.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1uF"
+      (at 204.86 59.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 201.93 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 201.93 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 201.93 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C15849"
+      (at 201.93 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 0bf8c106-3cb5-5485-8c4a-fdf9639a82c4))
+    (pin "2"
+      (uuid 6d2e359a-05c8-5759-8035-72a8ce1ba484))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "C20")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 198.12 171.45 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid d07b1fcf-50ba-5741-8a29-a23f77ca39dd)
+    (property "Reference" "C21"
+      (at 201.05 170.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF"
+      (at 201.05 172.4 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 198.12 171.45 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 198.12 171.45 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 198.12 171.45 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 198.12 176.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 5b7daf29-2ddf-57e0-8b3b-c67ce03f1888))
+    (pin "2"
+      (uuid 34707104-feeb-52a7-8234-a220e83fe984))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "C21")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 179.07 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid bc4e02d4-fa87-5d9a-8574-9c2578e203fc)
+    (property "Reference" "C22"
+      (at 182 57.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF"
+      (at 182 59.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 179.07 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 179.07 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 179.07 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 179.07 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid faf80caf-e07c-5ddd-a958-9ed234b9fb8f))
+    (pin "2"
+      (uuid 6a0c8743-c580-5b24-aac4-12451a9c27d3))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "C22")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 212.09 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 604842a1-5ab2-505c-8491-475f21b3ba18)
+    (property "Reference" "C23"
+      (at 215.02 57.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1uF"
+      (at 215.02 59.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 212.09 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 212.09 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 212.09 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C15849"
+      (at 212.09 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d06eda2d-d21d-59b1-ad0d-0057ce4ccb9e))
+    (pin "2"
+      (uuid 8d34088d-39f9-5c2d-8d29-cb1983e06214))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "C23")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 198.12 153.67 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid deafc93e-da7d-5e26-b127-bc87b1015530)
+    (property "Reference" "C24"
+      (at 201.05 152.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF"
+      (at 201.05 154.62 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 198.12 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 198.12 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 198.12 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 198.12 158.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 1fb691e6-569e-550b-bab9-397b134f973d))
+    (pin "2"
+      (uuid 384cf630-6b1d-5199-a497-570f5e84c76b))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "C24")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 190.5 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 72a72c38-c408-5aeb-a924-91b5f3ce7d96)
+    (property "Reference" "C25"
+      (at 193.43 57.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF"
+      (at 193.43 59.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 190.5 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 190.5 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 190.5 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 190.5 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 9cab5e49-28e2-5101-b286-b1b1f048366c))
+    (pin "2"
+      (uuid 42b00fa6-fca0-56b9-bd02-38e5f6dbffca))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "C25")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 222.25 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 4dfc3117-511d-53fc-85fa-545685ace375)
+    (property "Reference" "C26"
+      (at 225.18 57.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1uF"
+      (at 225.18 59.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 222.25 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 222.25 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 222.25 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C15849"
+      (at 222.25 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 3ae9cd96-f5f6-5e98-86c0-3e0df091aa93))
+    (pin "2"
+      (uuid 221abb6d-7f69-5c97-ae8d-97c8e3518564))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "C26")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 214.63 96.52 270)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid f665e3d2-296f-5028-961e-5094583aa108)
+    (property "Reference" "C27"
+      (at 214.63 90.73 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "100nF"
+      (at 214.63 92.64 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 214.63 96.52 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 214.63 96.52 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 214.63 96.52 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 214.63 101.6 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid b4148115-2b28-5e1d-a347-45983a39b0e1))
+    (pin "2"
+      (uuid fcddb3af-143e-53d2-9993-5647dc49e993))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "C27")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:FerriteBead_Small")
+    (at 190.5 101.6 0)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 4e2986b8-4661-5197-8431-63efe32574b5)
+    (property "Reference" "FB2"
+      (at 194.42 97.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "220R@100MHz"
+      (at 194.42 105.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+      (at 190.5 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 190.5 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Ferrite bead, small symbol"
+      (at 190.5 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C80165"
+      (at 190.5 106.67999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid fa03a6b0-2a35-5dc6-bdd3-d576cd329878))
+    (pin "2"
+      (uuid 883215a8-8a8f-5e66-8538-4df8a672d11f))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "FB2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:FerriteBead_Small")
+    (at 190.5 132.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 936ebf15-12ee-535e-afd9-2801646aabb4)
+    (property "Reference" "FB3"
+      (at 201.08 131.13 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "220R@100MHz"
+      (at 201.08 133.03 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+      (at 190.5 132.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 190.5 132.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Ferrite bead, small symbol"
+      (at 190.5 132.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C80165"
+      (at 190.5 137.16000000000003 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 986d8b42-ce0c-53ef-847f-d0ef6cbf6c3b))
+    (pin "2"
+      (uuid 3f8b8774-20d1-5b00-9240-17012e04c6a8))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "FB3")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:FerriteBead_Small")
+    (at 185.42 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 7e9492a7-ee28-580d-8766-3bc857caa056)
+    (property "Reference" "FB4"
+      (at 196 116.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "220R@100MHz"
+      (at 196 118.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+      (at 185.42 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 185.42 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Ferrite bead, small symbol"
+      (at 185.42 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C80165"
+      (at 185.42 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 1b8ae4b6-59c6-554c-ad77-b965483685d3))
+    (pin "2"
+      (uuid df41dc7c-6c1b-52ea-9581-e1e8ac5d9ab4))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "FB4")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:FerriteBead_Small")
+    (at 175.26 127 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 86d3601c-24c5-5664-bffd-7fb1628263f0)
+    (property "Reference" "FB5"
+      (at 185.84 126.05 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "220R@100MHz"
+      (at 189.65 120.7 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+      (at 175.26 127 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 175.26 127 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Ferrite bead, small symbol"
+      (at 175.26 127 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C80165"
+      (at 175.26 132.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 0f5627ae-a0e7-5802-8c87-ab68d3972c7e))
+    (pin "2"
+      (uuid 12b97492-ad87-5825-98ec-af0603c7feb7))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "FB5")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:FerriteBead_Small")
+    (at 154.94 111.76 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 952a1749-bce8-57b9-866c-3c164fef04f4)
+    (property "Reference" "FB6"
+      (at 144.36 110.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "220R@100MHz"
+      (at 144.36 112.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+      (at 154.94 111.76 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 154.94 111.76 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Ferrite bead, small symbol"
+      (at 154.94 111.76 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C80165"
+      (at 154.94 116.84 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid c5e47526-52be-5b17-9740-af95ad87efbb))
+    (pin "2"
+      (uuid 1005d008-fc8e-57c9-a4e2-7252ee7c1386))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "FB6")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:FerriteBead_Small")
+    (at 187.96 142.24 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid cde0635e-2759-51e9-8e57-0d289ae9654b)
+    (property "Reference" "FB7"
+      (at 198.54 135.94 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "220R@100MHz"
+      (at 198.54 137.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+      (at 187.96 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 187.96 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Ferrite bead, small symbol"
+      (at 187.96 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C80165"
+      (at 187.96 147.32000000000002 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid ad36d729-2bb1-5b95-941f-600aa303e8de))
+    (pin "2"
+      (uuid 8628ecbd-d061-5549-bbbe-5181705c5785))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "FB7")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 195.58 88.9 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 163cbfc7-8459-58bc-b283-86c652598665)
+    (property "Reference" "J4"
+      (at 193.68 82.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "TC1 Type K"
+      (at 193.68 84.28 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "kilnmonitor:TC_Jack_Mini_PCB"
+      (at 195.58 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 195.58 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 195.58 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Note" "Hand-solder mini Type-K PCB jack (e.g. Omega PCC-SMP-K); not a JLC part"
+      (at 195.58 93.98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 7e948cd4-7023-55f5-9fd9-845e71f37563))
+    (pin "2"
+      (uuid 8c8be5db-6258-5ecd-bc7b-b231dd2984c5))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "J4")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 177.8 104.14 270)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid e16fafe0-b112-5ce9-a7e8-a9b673777b93)
+    (property "Reference" "J5"
+      (at 176.53 99.11 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "TC2 Type K"
+      (at 176.53 101.02 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "kilnmonitor:TC_Jack_Mini_PCB"
+      (at 177.8 104.14 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 177.8 104.14 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 177.8 104.14 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Note" "Hand-solder mini Type-K PCB jack (e.g. Omega PCC-SMP-K); not a JLC part"
+      (at 177.8 109.22 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid c39db68c-4b73-5f50-aa58-2b5cfd349fd4))
+    (pin "2"
+      (uuid 0ddb6ef2-6943-5659-a917-a6d005b4e82a))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "J5")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 177.8 144.78 90)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid edc6bf40-59fe-55f5-b67e-81bc31ba0728)
+    (property "Reference" "J6"
+      (at 184.01 135.94 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Value" "TC3 Type K"
+      (at 184.01 137.85 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" "kilnmonitor:TC_Jack_Mini_PCB"
+      (at 177.8 144.78 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 177.8 144.78 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 177.8 144.78 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Note" "Hand-solder mini Type-K PCB jack (e.g. Omega PCC-SMP-K); not a JLC part"
+      (at 177.8 149.86 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 18042b58-b170-5d6a-adef-01a96be36057))
+    (pin "2"
+      (uuid b81db8ac-f443-51d9-8f15-436d2c4ea4c5))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "J6")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 231.14 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid e02fc440-e27f-5802-9533-c386a0c48a9d)
+    (property "Reference" "R14"
+      (at 234.3 57.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 234.3 59.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 231.14 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 231.14 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 231.14 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C25804"
+      (at 231.14 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid b6d3e6b4-629d-5f94-a425-2bdb3b596a6c))
+    (pin "2"
+      (uuid b09aaf93-05ef-567e-89bf-48cbf192dcf5))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R14")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 190.5 163.83 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 76d048d4-32c9-54a0-b291-ae7a298b6f0b)
+    (property "Reference" "R15"
+      (at 191.12 158.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "100"
+      (at 191.12 169.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 190.5 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 190.5 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 190.5 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22775"
+      (at 190.5 168.91000000000003 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 45b18db0-3779-5cbe-90eb-38ed41b65dea))
+    (pin "2"
+      (uuid c051c298-43a0-56fb-8b21-f74a841179e5))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R15")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 194.31 194.31 90)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid cc510764-38d7-5f0e-b979-54e8b1d3cf9c)
+    (property "Reference" "R16"
+      (at 194.31 191.44 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "100"
+      (at 194.31 198.42 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 194.31 194.31 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 194.31 194.31 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 194.31 194.31 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22775"
+      (at 194.31 199.39000000000001 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d70b436b-859e-501f-ab5c-9ea47a6c6d24))
+    (pin "2"
+      (uuid 36d214be-844d-5953-a45b-9d246018584d))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R16")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 184.15 166.37 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 77aa48df-229d-5c40-9dc8-a351d9714e8b)
+    (property "Reference" "R17"
+      (at 187.31 165.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "0"
+      (at 187.31 167.32 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 184.15 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 184.15 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 184.15 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C21189"
+      (at 184.15 171.45000000000002 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 184.15 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid fbd2227e-19c2-5f76-bd1f-837e23eacc2f))
+    (pin "2"
+      (uuid 86ca98f5-1255-5b3a-abcc-96717da2997a))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R17")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 184.15 95.25 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid c6fdf8b7-d336-5891-ae69-b68280cf941e)
+    (property "Reference" "R18"
+      (at 180.99 94.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2M"
+      (at 180.99 96.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 184.15 95.25 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 184.15 95.25 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 184.15 95.25 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22976"
+      (at 184.15 100.33 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 184.15 101.6 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 54a38c25-1929-5e40-b920-e3c376d70438))
+    (pin "2"
+      (uuid 3b41f891-f023-5a5d-a7e8-aeeebfc1cc58))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R18")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 179.07 166.37 180)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid b38e2b9a-e234-558a-9d27-b67675f76e1c)
+    (property "Reference" "R19"
+      (at 175.91 172.03 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.49M"
+      (at 175.91 173.94 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 179.07 166.37 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 179.07 166.37 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 179.07 166.37 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C270940"
+      (at 179.07 171.45000000000002 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 179.07 172.72 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid f015a674-3de6-500e-aee4-efbfc5071031))
+    (pin "2"
+      (uuid 3d78e29c-8818-5c01-bd98-564175f5e3de))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R19")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 185.42 195.58 180)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid f4186802-ce32-5764-8c41-f903274d9b47)
+    (property "Reference" "R20"
+      (at 187.34 188.01 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Value" "487k"
+      (at 187.34 189.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 185.42 195.58 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 185.42 195.58 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 185.42 195.58 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C23183"
+      (at 185.42 200.66000000000003 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 185.42 201.93 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 91742850-fef0-57e9-913e-5663c18ae3ec))
+    (pin "2"
+      (uuid 057cae60-2a70-5030-a125-9ea2ad56e5a6))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R20")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 214.63 158.75 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 33b3c3ae-f811-5df6-a3b7-966b38a4a532)
+    (property "Reference" "R21"
+      (at 214.63 154.64 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "10k"
+      (at 214.63 161.62 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 214.63 158.75 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 214.63 158.75 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 214.63 158.75 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C25804"
+      (at 214.63 163.83 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 18be4173-ba9d-5ba8-a937-bebc4ce65414))
+    (pin "2"
+      (uuid 50dbaec1-eba6-5d4b-9605-e74ed8f4aec2))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R21")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 213.36 179.07 180)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 61eb2fda-0eb0-5a3d-8562-c27731b9b3e0)
+    (property "Reference" "R22"
+      (at 215.28 178.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Value" "47k"
+      (at 215.28 180.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 213.36 179.07 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 213.36 179.07 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 213.36 179.07 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C25819"
+      (at 213.36 184.15 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid aaffe37f-cf33-5e5b-90e6-ca4f9f8d09a0))
+    (pin "2"
+      (uuid e7fcac1e-1970-5172-94bb-4efc2d74e973))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R22")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 185.42 153.67 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 420d7b0c-3ac4-5037-9df3-bb03c39a6ba0)
+    (property "Reference" "R23"
+      (at 187.34 146.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Value" "100"
+      (at 191.15 146.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 185.42 153.67 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 185.42 153.67 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 185.42 153.67 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22775"
+      (at 185.42 158.75 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 7e517837-8907-5233-94d7-7546503ab674))
+    (pin "2"
+      (uuid d831d89d-46f4-56cd-b3e4-f51f040ad471))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R23")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 175.26 153.67 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid f19f3252-52a1-5499-aad5-7a2bbdac53f9)
+    (property "Reference" "R24"
+      (at 178.42 152.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100"
+      (at 178.42 154.62 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 175.26 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 175.26 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 175.26 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22775"
+      (at 175.26 158.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 1806264b-56f1-5fc5-9700-ddb772232d33))
+    (pin "2"
+      (uuid 072691bf-29e5-50cb-ab7c-e416fdfe5961))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R24")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 168.91 119.38 180)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid fcf9be30-3594-57b1-99cb-8001a5113b53)
+    (property "Reference" "R25"
+      (at 170.83 118.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Value" "0"
+      (at 170.83 120.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 168.91 119.38 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 168.91 119.38 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 168.91 119.38 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C21189"
+      (at 168.91 124.46 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 168.91 125.72999999999999 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 47005856-7f53-527c-bd5d-374177d9de9e))
+    (pin "2"
+      (uuid deda4a1f-158b-596a-9c76-471c830d39d8))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R25")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 168.91 106.68 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid f0b4c6fe-51ab-56c5-ac7e-f47328c77afa)
+    (property "Reference" "R26"
+      (at 170.83 112.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Value" "2M"
+      (at 170.83 114.25 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 168.91 106.68 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 168.91 106.68 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 168.91 106.68 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22976"
+      (at 168.91 111.76 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 168.91 113.03 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 6d142072-64dc-5f1e-91e6-1e0224ace55b))
+    (pin "2"
+      (uuid a1dec28f-6619-532c-94a7-68a56df3398b))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R26")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 168.91 161.29 180)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid d99ea3eb-6bf9-5385-a3a8-b4e8b3a902be)
+    (property "Reference" "R27"
+      (at 165.75 166.95 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.49M"
+      (at 165.75 168.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 168.91 161.29 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 168.91 161.29 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 168.91 161.29 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C270940"
+      (at 168.91 166.37 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 168.91 167.64 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 2ceb568c-8c3d-5611-8503-c246a2c75816))
+    (pin "2"
+      (uuid 6caaa641-166c-5054-8157-3717c6ab3f2e))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R27")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 162.56 133.35 180)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 99e910a4-6fb9-5b5b-89ea-60b30452315e)
+    (property "Reference" "R28"
+      (at 159.4 125.78 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "487k"
+      (at 159.4 127.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 162.56 133.35 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 162.56 133.35 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 162.56 133.35 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C23183"
+      (at 162.56 138.43 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 162.56 139.7 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 8143fccb-ba6a-582e-9dcb-d4864d895d12))
+    (pin "2"
+      (uuid 48386980-c3e8-55f8-8e33-1920716d4b64))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R28")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 214.63 111.76 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 62912890-e172-57bf-ba96-ce1e4cc57167)
+    (property "Reference" "R29"
+      (at 214.63 107.65 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "10k"
+      (at 214.63 114.63 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 214.63 111.76 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 214.63 111.76 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 214.63 111.76 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C25804"
+      (at 214.63 116.84 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid e4e1835f-692d-57be-9834-f6685509c6f6))
+    (pin "2"
+      (uuid 21491199-041e-5c97-a1be-b79cb86775ad))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R29")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 207.01 179.07 180)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid f0545076-9309-5837-8930-1cb86ea6bc2a)
+    (property "Reference" "R30"
+      (at 203.85 178.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "22k"
+      (at 203.85 180.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 207.01 179.07 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 207.01 179.07 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 207.01 179.07 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C31850"
+      (at 207.01 184.15 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 07a11141-07b9-52fb-a691-82cca0456b1a))
+    (pin "2"
+      (uuid 6afb1f18-051b-5db4-bde7-c8a952f8182b))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R30")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 162.56 100.33 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 08b6d9cd-bf2d-597d-8bde-a6f526f36475)
+    (property "Reference" "R31"
+      (at 159.4 92.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100"
+      (at 159.4 94.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 162.56 100.33 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 162.56 100.33 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 162.56 100.33 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22775"
+      (at 162.56 105.41 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid dd5a5b7c-c3b4-5c54-a413-bdc0d7c285e6))
+    (pin "2"
+      (uuid a5988697-3ce5-59a5-968d-718f355556d4))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R31")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 154.94 148.59 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 9c9b9c66-28f4-54cf-9365-d51ede45abf0)
+    (property "Reference" "R32"
+      (at 151.78 147.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100"
+      (at 151.78 149.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 154.94 148.59 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 154.94 148.59 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 154.94 148.59 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22775"
+      (at 154.94 153.67000000000002 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 49148ccc-7561-59a2-a4c5-5a1b5760821e))
+    (pin "2"
+      (uuid 9066959c-6c95-57d4-a82e-4f42eb773162))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R32")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 162.56 113.03 180)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid bc7a981b-70c5-5c74-a308-b8a01e6ade58)
+    (property "Reference" "R33"
+      (at 159.4 118.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "0"
+      (at 159.4 120.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 162.56 113.03 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 162.56 113.03 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 162.56 113.03 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C21189"
+      (at 162.56 118.11 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 162.56 119.38 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 92851b7a-3599-54ad-90dc-4aa76c8def25))
+    (pin "2"
+      (uuid ff3de0b4-8a12-5995-9555-c5f707fa6f8e))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R33")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 168.91 144.78 0)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 19357598-b852-5db4-8011-c86271842284)
+    (property "Reference" "R34"
+      (at 166.99 143.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Value" "2M"
+      (at 166.99 145.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 168.91 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 168.91 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 168.91 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22976"
+      (at 168.91 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 168.91 151.13 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid c988c345-d6af-52a9-8d69-75e25fb0ad1a))
+    (pin "2"
+      (uuid 753f206d-633e-5576-9a47-74bde2f0b6ed))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R34")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 162.56 152.4 180)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 7e5c6e1e-be0d-5b01-9a0a-179122ffdf9b)
+    (property "Reference" "R35"
+      (at 159.4 151.45 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.49M"
+      (at 161.94 158.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 162.56 152.4 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 162.56 152.4 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 162.56 152.4 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C270940"
+      (at 162.56 157.48000000000002 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 162.56 158.75 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid ba381e33-ae86-5a25-b8b0-ebac15be3611))
+    (pin "2"
+      (uuid b2c8ccd2-d3a7-55b2-a1ac-0268cfb56c55))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R35")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 154.94 161.29 180)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 111e3f67-699b-5041-9088-73ae938643b3)
+    (property "Reference" "R36"
+      (at 156.86 160.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Value" "487k"
+      (at 156.86 162.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 154.94 161.29 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 154.94 161.29 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 154.94 161.29 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C23183"
+      (at 154.94 166.37 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "DNP" "1"
+      (at 154.94 167.64 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 95a1a1be-9a23-514d-8301-1594c424b6c1))
+    (pin "2"
+      (uuid 20a4ad86-e8b0-5aaf-9793-db890106132b))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "R36")
+          (unit 1)))))
+  (symbol
+    (lib_id "kilnmonitor:MCP960x")
+    (at 240.03 196.85 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 16040ca1-bcbb-59b6-9958-de5ca6fbd8cf)
+    (property "Reference" "U5"
+      (at 256.17 195.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "MCP9600-E/MX"
+      (at 256.17 197.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm_ThermalVias"
+      (at 240.03 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://www.microchip.com/en-us/product/MCP9600"
+      (at 240.03 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Thermocouple EMF to temperature converter, I2C. Fits MCP9600 or MCP9601 (MQFN-20 5x5)."
+      (at 240.03 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C220851"
+      (at 240.03 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "8"
+      (uuid 35b7fb6c-1bb7-593c-b318-0f40ba57817b))
+    (pin "2"
+      (uuid d839e7aa-cab7-52d7-8548-4bf494613d87))
+    (pin "4"
+      (uuid 209bc086-5e86-5e55-a5aa-29dd463df2a6))
+    (pin "6"
+      (uuid 83e90051-285f-553d-8a36-88742c087187))
+    (pin "16"
+      (uuid c4270f6a-4343-54da-a934-d40471cff39b))
+    (pin "20"
+      (uuid f824b762-cb7a-5dee-bea0-0cf3d67be23a))
+    (pin "19"
+      (uuid 9f81cd4a-9c95-5e8d-b2b9-382a211523f7))
+    (pin "11"
+      (uuid 2512fffa-2ada-5907-889d-e2b84d643be0))
+    (pin "12"
+      (uuid af0a0d45-cb87-5c0f-b40b-4c3067f1686e))
+    (pin "14"
+      (uuid 42c541b2-0f7f-5576-bdbc-f9f1fbacc01c))
+    (pin "15"
+      (uuid 92cfab9f-f695-542c-9d31-b9e38168ea16))
+    (pin "7"
+      (uuid a0f68ff6-8b0c-5d51-ad59-290e659cd73f))
+    (pin "9"
+      (uuid e9aa4c3b-219f-5512-963c-e99914a1440e))
+    (pin "1"
+      (uuid 5ae38cb7-2ac2-54a6-9abc-4f28b7541848))
+    (pin "3"
+      (uuid 6bf8337a-30ae-5808-ad67-769eadbc9538))
+    (pin "5"
+      (uuid 99591877-0860-556c-85e3-d91a3fd6059b))
+    (pin "10"
+      (uuid 482e5cd8-0382-5877-a0fb-f090fb35659a))
+    (pin "13"
+      (uuid fd3a96b3-946f-5624-9f20-7e7477a4e253))
+    (pin "17"
+      (uuid d95cb6cf-819d-5124-94a8-e6074ea15811))
+    (pin "18"
+      (uuid bcf9c518-cd9e-5b83-98bc-f84aed9425a2))
+    (pin "21"
+      (uuid 65d360d0-2cfc-5d95-83ad-84502770bf2b))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "U5")
+          (unit 1)))))
+  (symbol
+    (lib_id "kilnmonitor:MCP960x")
+    (at 240.03 151.13 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 86cd8575-6c33-5534-a9bf-b7dc73395d1e)
+    (property "Reference" "U6"
+      (at 256.17 150.18 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "MCP9600-E/MX"
+      (at 256.17 152.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm_ThermalVias"
+      (at 240.03 151.13 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://www.microchip.com/en-us/product/MCP9600"
+      (at 240.03 151.13 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Thermocouple EMF to temperature converter, I2C. Fits MCP9600 or MCP9601 (MQFN-20 5x5)."
+      (at 240.03 151.13 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C220851"
+      (at 240.03 156.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "8"
+      (uuid 5cccdfbe-bd9f-5d60-9503-7b7ec8166259))
+    (pin "2"
+      (uuid 1fecf3a2-9183-5f10-80be-879c06930d6a))
+    (pin "4"
+      (uuid c9225153-4e1a-5043-9814-104bee671dde))
+    (pin "6"
+      (uuid 9d4bda2f-ba85-5957-b701-81136e1ac57c))
+    (pin "16"
+      (uuid dce9e226-460e-56a6-9bb8-af7b48ed026d))
+    (pin "20"
+      (uuid f0ef99c3-b238-5439-b70a-3030f0f28840))
+    (pin "19"
+      (uuid c195278a-6e7f-5d5e-bc2c-1d49d769ddae))
+    (pin "11"
+      (uuid 3dc81837-bea5-54fa-8d4f-9bd869ffd44b))
+    (pin "12"
+      (uuid 0ffa40e7-d5db-5837-a89a-2b4ce35a4d91))
+    (pin "14"
+      (uuid b0d5cdc2-9578-580e-8825-f6d30e41f0c9))
+    (pin "15"
+      (uuid 11b8eb24-6b13-5375-b09c-d58714dae93a))
+    (pin "7"
+      (uuid 373d3f4b-3d24-5dc8-9699-330cc7a121c2))
+    (pin "9"
+      (uuid a8cfce53-1f27-5c25-8a23-84588cffcf6b))
+    (pin "1"
+      (uuid 488e3326-a014-55c4-a410-090bd761c936))
+    (pin "3"
+      (uuid a29878f2-5611-5cf4-a7a2-1d1cf74aaa73))
+    (pin "5"
+      (uuid 6117666b-4c7f-572a-a130-d57109b25bbb))
+    (pin "10"
+      (uuid 9af76020-8344-5212-bf9f-a268abe56c2e))
+    (pin "13"
+      (uuid 6cfb4cea-6ea5-50de-b42d-0a8f47c184c3))
+    (pin "17"
+      (uuid d3cc4570-ee16-5ed0-aa36-27e42329613c))
+    (pin "18"
+      (uuid cd58df72-64c5-5f11-ab36-570601cedd64))
+    (pin "21"
+      (uuid 9f1a53a4-3812-561c-9c2d-8f272a2e2eb8))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "U6")
+          (unit 1)))))
+  (symbol
+    (lib_id "kilnmonitor:MCP960x")
+    (at 240.03 104.14 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 19ab6de8-d68f-574b-9a74-2a61147c4356)
+    (property "Reference" "U7"
+      (at 256.17 103.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "MCP9600-E/MX"
+      (at 256.17 105.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm_ThermalVias"
+      (at 240.03 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://www.microchip.com/en-us/product/MCP9600"
+      (at 240.03 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Thermocouple EMF to temperature converter, I2C. Fits MCP9600 or MCP9601 (MQFN-20 5x5)."
+      (at 240.03 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C220851"
+      (at 240.03 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "8"
+      (uuid 1d5d739f-74f8-5bc5-a8f0-caa527326cfe))
+    (pin "2"
+      (uuid 31336770-9cec-5697-a02b-98af3f1f9c13))
+    (pin "4"
+      (uuid fc69aebc-ec07-5ef5-985f-a873ea6c4f4d))
+    (pin "6"
+      (uuid f5435462-c2bc-53b9-88d0-674744da227d))
+    (pin "16"
+      (uuid 4fe3151a-1e25-58fe-94ab-25166a91a165))
+    (pin "20"
+      (uuid a8d7238d-5bf7-511e-ba52-c31c7c88d29b))
+    (pin "19"
+      (uuid 24440687-08cf-5ac0-9ece-3da500714585))
+    (pin "11"
+      (uuid 46909c0f-473e-5c2f-baba-3dd39890f94e))
+    (pin "12"
+      (uuid 086b87b4-05f3-5f5b-82c9-f7c09ae60e30))
+    (pin "14"
+      (uuid 0acb2c92-5022-5a17-a3fc-b9038739a379))
+    (pin "15"
+      (uuid 8dbc4a20-7a74-5f3c-a7f0-42cd3286ac8d))
+    (pin "7"
+      (uuid 26abb343-d206-540c-ad29-ae8c2203317d))
+    (pin "9"
+      (uuid 03cbd23b-69bc-513a-808c-1c3ca6af8b31))
+    (pin "1"
+      (uuid 8e720e23-ee48-5ea4-bf87-19d127502987))
+    (pin "3"
+      (uuid abb97df1-3489-5c14-acc1-4c5e6b821f4b))
+    (pin "5"
+      (uuid 524864e8-b2a5-5b9f-b2ab-c35e9b049664))
+    (pin "10"
+      (uuid b52754bc-346b-542e-a6cc-8ca0a49305be))
+    (pin "13"
+      (uuid 148b85df-3710-5731-9e53-029d3a144aa0))
+    (pin "17"
+      (uuid 92436188-819a-5199-af03-2c1c3a682bc6))
+    (pin "18"
+      (uuid d6b657ce-24a7-5361-b060-02e3038a2d22))
+    (pin "21"
+      (uuid 3ce89860-2f8e-54ca-b7ed-255bdcfca0d9))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "U7")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 198.12 194.31)
+      (xy 224.79 194.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f8d2e8e7-45d9-5d7e-99d0-1d0f3ccefd70))
+  (wire
+    (pts
+      (xy 198.12 194.31)
+      (xy 198.12 175.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 1c987430-960e-5626-be8e-c410c3212c95))
+  (wire
+    (pts
+      (xy 185.42 147.32)
+      (xy 198.12 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 330720f9-9792-546b-8ef6-85946b871961))
+  (wire
+    (pts
+      (xy 198.12 143.51)
+      (xy 224.79 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 5d8fc0c4-3f97-51fc-81d2-f55cb39a375f))
+  (wire
+    (pts
+      (xy 185.42 149.86)
+      (xy 185.42 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 8aad9999-ff62-52bc-bbef-c12b4d13ab80))
+  (wire
+    (pts
+      (xy 198.12 149.86)
+      (xy 198.12 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 61e5c798-0316-5b28-bb79-6d2d8c3fa7a2))
+  (wire
+    (pts
+      (xy 198.12 147.32)
+      (xy 198.12 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2892f142-643b-5b21-a114-91903eb190a2))
+  (wire
+    (pts
+      (xy 213.36 175.26)
+      (xy 218.44 175.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 7b5e427d-f63b-56b1-a890-e7397eb3061b))
+  (wire
+    (pts
+      (xy 218.44 158.75)
+      (xy 224.79 158.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 60d7aefb-f88e-56d7-9d1c-0621c730fdb0))
+  (wire
+    (pts
+      (xy 218.44 175.26)
+      (xy 218.44 158.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 6665667a-ae04-5461-ae42-04726edd6d62))
+  (wire
+    (pts
+      (xy 181.61 121.92)
+      (xy 190.5 121.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 84539520-125b-58c2-82c4-516349ec6102))
+  (wire
+    (pts
+      (xy 181.61 105.41)
+      (xy 186.69 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 886ea68f-6e73-5e52-902f-af68277d7bbd))
+  (wire
+    (pts
+      (xy 186.69 91.44)
+      (xy 190.5 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 0ea7a809-4dde-567d-b67d-b59c4d7cf7a8))
+  (wire
+    (pts
+      (xy 181.61 121.92)
+      (xy 181.61 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 9e94432d-a076-55a8-86f6-ab303725c625))
+  (wire
+    (pts
+      (xy 186.69 105.41)
+      (xy 186.69 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c61d4937-96de-503d-8181-17b37ca373ab))
+  (wire
+    (pts
+      (xy 190.5 129.54)
+      (xy 190.5 121.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 45a9d151-1abf-5364-941d-35c9b9228980))
+  (wire
+    (pts
+      (xy 187.96 104.14)
+      (xy 190.5 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 6c5f5980-5ec3-5692-a736-f1eca429bb01))
+  (wire
+    (pts
+      (xy 187.96 88.9)
+      (xy 190.5 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 1cfc999c-a90c-59fb-a43c-5606bd1d68cd))
+  (wire
+    (pts
+      (xy 187.96 104.14)
+      (xy 187.96 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 8f6c9865-bac4-574e-b302-9907e4159b17))
+  (wire
+    (pts
+      (xy 154.94 153.67)
+      (xy 160.02 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 007a9e3c-2860-5034-a7a2-31aedc349528))
+  (wire
+    (pts
+      (xy 160.02 147.32)
+      (xy 167.64 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid cbf07dfc-aeec-5218-af2e-c72ba7036fba))
+  (wire
+    (pts
+      (xy 171.45 147.32)
+      (xy 184.15 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2d7e8a97-0310-503b-876b-b0039a594301))
+  (wire
+    (pts
+      (xy 167.64 149.86)
+      (xy 171.45 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid cf11559a-1332-5fe5-b5c0-b93deab5107d))
+  (wire
+    (pts
+      (xy 184.15 144.78)
+      (xy 187.96 144.78))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid baa68c5f-ac8f-5ac8-bf06-a035b4fe498b))
+  (wire
+    (pts
+      (xy 154.94 157.48)
+      (xy 154.94 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 9192b803-0945-55b8-9f9f-6be21f05108e))
+  (wire
+    (pts
+      (xy 160.02 153.67)
+      (xy 160.02 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid be170ab5-b636-5396-ae2f-cc97f778e669))
+  (wire
+    (pts
+      (xy 167.64 149.86)
+      (xy 167.64 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c93f8e57-e6e4-54ca-8331-1fe598918c5e))
+  (wire
+    (pts
+      (xy 171.45 149.86)
+      (xy 171.45 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid dd40e8e5-9af5-58e4-9fb6-19c4fb087c89))
+  (wire
+    (pts
+      (xy 184.15 147.32)
+      (xy 184.15 144.78))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 805606c5-3ea5-512e-a35f-f19048e40bc2))
+  (wire
+    (pts
+      (xy 154.94 153.67)
+      (xy 154.94 152.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 122a06de-5232-5df5-a94e-fe3ab22ecf85))
+  (wire
+    (pts
+      (xy 162.56 129.54)
+      (xy 173.99 129.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 62ec00ff-3321-5593-ac7b-ef6b8a02e5c3))
+  (wire
+    (pts
+      (xy 173.99 149.86)
+      (xy 175.26 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 9b937ad5-4f23-5ef7-8066-de5d2431b920))
+  (wire
+    (pts
+      (xy 173.99 130.81)
+      (xy 175.26 130.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 493a1a73-38f5-5733-8318-c4ed5a9be74c))
+  (wire
+    (pts
+      (xy 173.99 149.86)
+      (xy 173.99 130.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b81caf9a-df2c-5afc-a481-623c8e598314))
+  (wire
+    (pts
+      (xy 175.26 130.81)
+      (xy 175.26 129.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 534fc365-ea54-55c3-a254-b98dc4f32694))
+  (wire
+    (pts
+      (xy 173.99 130.81)
+      (xy 173.99 129.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 47dea18c-3576-5fef-ba04-810e04c363d8))
+  (wire
+    (pts
+      (xy 154.94 123.19)
+      (xy 163.83 123.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3232a48e-b3f9-562f-8098-74db786259b9))
+  (wire
+    (pts
+      (xy 163.83 132.08)
+      (xy 177.8 132.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c4751981-e683-59d6-8dbb-cb52401f23aa))
+  (wire
+    (pts
+      (xy 154.94 123.19)
+      (xy 154.94 114.3))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 8ace7a22-dd52-5805-90d3-ec3f7bda0043))
+  (wire
+    (pts
+      (xy 163.83 132.08)
+      (xy 163.83 123.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2ea20893-dad2-580f-807d-7128065989bf))
+  (wire
+    (pts
+      (xy 177.8 139.7)
+      (xy 177.8 132.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 32f01e6a-54e7-5532-bcb0-2e848dbfad0b))
+  (wire
+    (pts
+      (xy 180.34 139.7)
+      (xy 187.96 139.7))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid e51ab86b-4508-5544-b044-bd20043f412b))
+  (wire
+    (pts
+      (xy 175.26 124.46)
+      (xy 175.26 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid fa5fe5f7-3a1c-5f7b-a897-dc323456a154))
+  (wire
+    (pts
+      (xy 177.8 109.22)
+      (xy 185.42 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 8077dab8-9225-52df-a132-099c8ba082da))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 168.91 54.61 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 06559a6e-7bac-5faf-918a-8bff51ef4572))
+  (symbol
+    (lib_id "power:GND")
+    (at 168.91 62.23 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 56eb37d5-60d2-5c52-81b3-0256f731a873)
+    (property "Reference" "#PWR077"
+      (at 168.91 60.959999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 168.91 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 168.91 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 168.91 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 0af35743-2666-5012-9aba-a02ae2eacdbe))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR077")
+          (unit 1)))))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 201.93 54.61 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 73134a6c-eccd-5aaf-ab04-7773831fe8ba))
+  (symbol
+    (lib_id "power:GND")
+    (at 201.93 62.23 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 9ee11644-2390-5e44-adfd-bcc821c3e224)
+    (property "Reference" "#PWR078"
+      (at 201.93 60.959999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 201.93 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 201.93 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 201.93 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 1e30bed7-84dc-5558-8569-b9c0f8a2f5b0))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR078")
+          (unit 1)))))
+  (global_label "TC1_VINP"
+    (shape bidirectional)
+    (at 198.12 167.64 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 7712cb44-da55-5917-bf23-48dddc4c11cd))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 179.07 54.61 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid ed5297c3-3e73-5789-a55f-b1cfa132f74c))
+  (symbol
+    (lib_id "power:GND")
+    (at 179.07 62.23 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 56cfe4df-72d8-53b0-8534-612d15ede81e)
+    (property "Reference" "#PWR079"
+      (at 179.07 60.959999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 179.07 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 179.07 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 179.07 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 814c94c9-22cc-51ef-8482-17a88b2d1f62))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR079")
+          (unit 1)))))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 212.09 54.61 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid af89fba9-1ae7-5122-88fd-0610d8e39360))
+  (symbol
+    (lib_id "power:GND")
+    (at 212.09 62.23 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid b7d22b8a-cd06-58c5-aca4-c57a23a9b799)
+    (property "Reference" "#PWR080"
+      (at 212.09 60.959999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 212.09 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 212.09 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 212.09 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 4e0b2e4c-796b-526c-9c4d-0b9804145406))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR080")
+          (unit 1)))))
+  (global_label "TC2_VINN"
+    (shape bidirectional)
+    (at 198.12 157.48 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 19b2e20f-2746-5cbd-856b-92e070fded48))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 190.5 54.61 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 053b2742-62d1-5c26-a5f7-d185a37278c9))
+  (symbol
+    (lib_id "power:GND")
+    (at 190.5 62.23 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid fd4b4b4b-403f-55e1-b49e-e98b23ae56fa)
+    (property "Reference" "#PWR081"
+      (at 190.5 60.959999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 190.5 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 190.5 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 190.5 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 200f2a90-bb92-5004-946b-91f9ba7e7bab))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR081")
+          (unit 1)))))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 222.25 54.61 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid c790cb67-9ede-5278-a06b-238f7e6fdb51))
+  (symbol
+    (lib_id "power:GND")
+    (at 222.25 62.23 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid a20abadd-9fb4-5439-9ec0-4e38832807e6)
+    (property "Reference" "#PWR082"
+      (at 222.25 60.959999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 222.25 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 222.25 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 222.25 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 76c175e0-03fb-5397-bc84-5e841bea1434))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR082")
+          (unit 1)))))
+  (global_label "TC3_VINP"
+    (shape bidirectional)
+    (at 218.44 96.52 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 7e2c6d3d-2b31-5bdc-8ace-0945c0febfa7))
+  (global_label "TC3_VINN"
+    (shape bidirectional)
+    (at 210.82 96.52 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 1522c68c-36a1-5e83-9261-1b29a63b4d94))
+  (global_label "TC1_PF"
+    (shape bidirectional)
+    (at 190.5 99.06 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 37540439-a32f-5f31-b397-02d8c8a5f681))
+  (global_label "TC1_NF"
+    (shape bidirectional)
+    (at 190.5 134.62 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 14e344bb-43d1-555f-9336-1ed708521bb5))
+  (global_label "TC2_PF"
+    (shape bidirectional)
+    (at 185.42 114.3 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid a8b64481-5016-5087-8b76-825d4dc18094))
+  (global_label "TC3_PF"
+    (shape bidirectional)
+    (at 154.94 109.22 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid b61e4d3e-e41b-57af-87ea-7934e7b92d46))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 231.14 54.61 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid e11d2456-c25f-50a2-942b-a79f264ff894))
+  (global_label "TC1_ADDR"
+    (shape bidirectional)
+    (at 231.14 62.23 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 170b6e40-47cc-5535-bbee-21f5552e289f))
+  (global_label "TC1_PF"
+    (shape bidirectional)
+    (at 190.5 160.02 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 80f547b5-bfcb-5e71-a67b-4267c2392670))
+  (global_label "TC1_VINP"
+    (shape bidirectional)
+    (at 190.5 167.64 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid e7c0f298-9814-5494-9b7f-e4ca9453f033))
+  (global_label "TC1_NF"
+    (shape bidirectional)
+    (at 190.5 194.31 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 8bcc1fcf-456b-5a8b-bc9b-0f120755c69c))
+  (global_label "TC1_PF"
+    (shape bidirectional)
+    (at 184.15 162.56 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 599c41c0-aa38-57e7-b124-cea051f7f000))
+  (symbol
+    (lib_id "power:GND")
+    (at 184.15 170.18 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 489e7731-432e-5631-9528-04efcde7e51f)
+    (property "Reference" "#PWR083"
+      (at 184.15 168.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 184.15 173.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 184.15 170.18 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 184.15 170.18 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 91ef5264-b119-589d-9163-2b168013e5ec))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR083")
+          (unit 1)))))
+  (global_label "TC1_PF"
+    (shape bidirectional)
+    (at 184.15 99.06 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid d9620638-8200-5e71-be8c-a2c5eeb8c627))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 184.15 91.44 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 47056b7a-cee0-5210-9c49-d84788b06d46))
+  (global_label "TC1_PF"
+    (shape bidirectional)
+    (at 179.07 162.56 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 551a7c6c-f024-5ff6-898d-633c4db7623f))
+  (symbol
+    (lib_id "power:GND")
+    (at 179.07 170.18 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid e54cd8cc-589d-59ec-94bb-e0b657ee1210)
+    (property "Reference" "#PWR084"
+      (at 179.07 168.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 179.07 173.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 179.07 170.18 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 179.07 170.18 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 4e5f6696-ff05-5bc9-8655-9d4fa8111987))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR084")
+          (unit 1)))))
+  (global_label "TC1_NF"
+    (shape bidirectional)
+    (at 185.42 191.77 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid d6f2cd9a-0641-52e7-89ea-8323c2165e6f))
+  (symbol
+    (lib_id "power:GND")
+    (at 185.42 199.39 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 43e54866-965e-5e6b-855f-8de862b502db)
+    (property "Reference" "#PWR085"
+      (at 185.42 198.11999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 185.42 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 185.42 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 185.42 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 0cc97510-37af-58cb-939e-5ed673b32996))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR085")
+          (unit 1)))))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 210.82 158.75 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 9200a5c3-d4a2-58e3-9afb-ef3f2ec03d41))
+  (symbol
+    (lib_id "power:GND")
+    (at 213.36 182.88 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid ea6e16f3-f721-5175-bd0a-e8f506138070)
+    (property "Reference" "#PWR086"
+      (at 213.36 181.60999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 213.36 186.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 213.36 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 213.36 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid b49cad34-e7a7-5afa-9b55-60dd2ef27185))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR086")
+          (unit 1)))))
+  (global_label "TC2_PF"
+    (shape bidirectional)
+    (at 185.42 157.48 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 24d06e8f-b695-5685-8e6f-0a821e8dd78d))
+  (global_label "TC2_VINN"
+    (shape bidirectional)
+    (at 175.26 157.48 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid a2110cfe-5a1b-5ff6-a2e1-34ff1606659e))
+  (global_label "TC2_PF"
+    (shape bidirectional)
+    (at 168.91 115.57 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid b1055ea2-0dc9-548c-936e-b336af848a78))
+  (symbol
+    (lib_id "power:GND")
+    (at 168.91 123.19 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid f340543c-4636-5a17-bba5-da19cc87f571)
+    (property "Reference" "#PWR087"
+      (at 168.91 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 168.91 127 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 168.91 123.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 168.91 123.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 6b4ed30b-e656-5599-83d8-02c373aac6c8))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR087")
+          (unit 1)))))
+  (global_label "TC2_PF"
+    (shape bidirectional)
+    (at 168.91 110.49 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid ede8d57d-d3f9-5112-a862-a861ce0b4a35))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 168.91 102.87 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 94bdf754-3d56-56b6-b069-bc55e67f35f1))
+  (global_label "TC2_PF"
+    (shape bidirectional)
+    (at 168.91 157.48 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 551dc0f3-01b4-5317-8f82-59b9b8dcf8a8))
+  (symbol
+    (lib_id "power:GND")
+    (at 168.91 165.1 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 98e7cb6a-b4d5-511f-8f13-ff1950cb4622)
+    (property "Reference" "#PWR088"
+      (at 168.91 163.82999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 168.91 168.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 168.91 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 168.91 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid f2826884-e741-5a25-a946-b7142dfaebcc))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR088")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 162.56 137.16 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 79807d89-f7d5-5343-8ce7-144053c738b6)
+    (property "Reference" "#PWR089"
+      (at 162.56 135.89 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 162.56 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 162.56 137.16 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 162.56 137.16 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid df106b05-28b1-59fe-9028-c8e5b1b14835))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR089")
+          (unit 1)))))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 210.82 111.76 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid f12d3220-2909-5e56-89d0-a5a590cfe426))
+  (global_label "TC3_ADDR"
+    (shape bidirectional)
+    (at 218.44 111.76 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 92eac78c-7c4d-5118-9603-c49b3f2b8cd0))
+  (global_label "TC3_ADDR"
+    (shape bidirectional)
+    (at 207.01 175.26 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 8632ed1f-e2ab-57d9-9706-87e7b709f5d4))
+  (symbol
+    (lib_id "power:GND")
+    (at 207.01 182.88 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid cfacf13c-f103-5f39-af2e-5bbcc0ed41c0)
+    (property "Reference" "#PWR090"
+      (at 207.01 181.60999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 207.01 186.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 207.01 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 207.01 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid b05b35dd-9b1d-5739-ae1f-59a0a1f4e1a4))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR090")
+          (unit 1)))))
+  (global_label "TC3_PF"
+    (shape bidirectional)
+    (at 162.56 104.14 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid e26a6cbd-26bd-5533-bdb9-655ba9681660))
+  (global_label "TC3_VINP"
+    (shape bidirectional)
+    (at 162.56 96.52 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 23ec364a-a414-552d-84e6-efd6ba1cc970))
+  (global_label "TC3_VINN"
+    (shape bidirectional)
+    (at 154.94 144.78 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 267342f3-ee6d-5383-8be4-7cc6c60e1de6))
+  (global_label "TC3_PF"
+    (shape bidirectional)
+    (at 162.56 109.22 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 8957f888-0a0c-52bc-8096-eb90b611c7c7))
+  (symbol
+    (lib_id "power:GND")
+    (at 162.56 116.84 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 9bf1a3a1-82b9-5e2b-9bde-38d8a272ee74)
+    (property "Reference" "#PWR091"
+      (at 162.56 115.57000000000001 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 162.56 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 162.56 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 162.56 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 7bd433f9-9cc5-5bf6-9cfb-9fb1191ecabc))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR091")
+          (unit 1)))))
+  (global_label "TC3_PF"
+    (shape bidirectional)
+    (at 168.91 148.59 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 504a2f94-ab34-52c8-a8ce-58cee0ebee2d))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 168.91 140.97 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid f746d4b4-2346-518a-9e52-bdaf75d4d0a4))
+  (global_label "TC3_PF"
+    (shape bidirectional)
+    (at 162.56 148.59 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 07ebf2e6-3f5b-5676-b8ac-b3c36e9b3b1f))
+  (symbol
+    (lib_id "power:GND")
+    (at 162.56 156.21 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid a6400cdf-0718-5ef2-9e4a-fac87c41a5b6)
+    (property "Reference" "#PWR092"
+      (at 162.56 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 162.56 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 162.56 156.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 162.56 156.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a9e279d6-8522-5ed2-a6bf-27833d6d5736))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR092")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 154.94 165.1 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid b202487c-af2d-532f-aab9-557e2a166044)
+    (property "Reference" "#PWR093"
+      (at 154.94 163.82999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 154.94 168.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 154.94 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a2a8d86d-bc79-53c6-9db6-187696a0a26e))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR093")
+          (unit 1)))))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 240.03 181.61 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 61e22380-3c16-5ef1-9eb9-8ae3c00b36da))
+  (global_label "TC1_VINP"
+    (shape bidirectional)
+    (at 224.79 189.23 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 698ec80c-d5d8-5a85-9321-98efcdf21d32))
+  (symbol
+    (lib_id "power:GND")
+    (at 224.79 199.39 270)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 04db94af-8511-54da-93d8-739d15745ef0)
+    (property "Reference" "#PWR094"
+      (at 224.79 198.11999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 220.98 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" ""
+      (at 224.79 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 224.79 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 97d78312-5add-5e57-a237-77ef25b2277d))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR094")
+          (unit 1)))))
+  (global_label "TC1_ADDR"
+    (shape bidirectional)
+    (at 224.79 204.47 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid effb494d-bf76-5742-bb51-7b2c0df8bad7))
+  (global_label "I2C_SDA"
+    (shape bidirectional)
+    (at 255.27 187.96 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid a8b87b58-f37f-5719-b37f-48f00c893031))
+  (global_label "I2C_SCL"
+    (shape bidirectional)
+    (at 255.27 190.5 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid d4159aa0-3ee0-5c06-a2df-65285a1923c8))
+  (symbol
+    (lib_id "power:GND")
+    (at 255.27 203.2 90)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 0c238582-b496-5b23-95ee-f3941a58352c)
+    (property "Reference" "#PWR095"
+      (at 255.27 201.92999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 259.08 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 255.27 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 255.27 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 84416744-a7c8-553a-ba29-cac972ab5a3e))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR095")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 255.27 205.74 90)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 1fa0487a-315d-5ec7-b338-b5e38d6767f3)
+    (property "Reference" "#PWR096"
+      (at 255.27 204.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 259.08 205.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 255.27 205.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 255.27 205.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d843ae98-74ba-5f8d-a20a-a1cf61b0cb58))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR096")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 231.14 212.09 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid e5370deb-923c-5165-b279-b489ab036a40)
+    (property "Reference" "#PWR097"
+      (at 231.14 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 231.14 217.1 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 231.14 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 231.14 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 3c38b18b-0f7f-5758-b503-c3cc746ed056))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR097")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 233.68 212.09 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 8e9ef7ff-44f1-5a3b-8853-652959bc27e7)
+    (property "Reference" "#PWR098"
+      (at 233.68 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 233.68 217.1 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 233.68 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 233.68 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 34bc7656-3086-58b3-b7f6-d7082abcb72d))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR098")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 236.22 212.09 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid ef4a6efc-a3e1-50b9-b7a9-e8fd30202f32)
+    (property "Reference" "#PWR099"
+      (at 236.22 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 236.22 217.1 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 236.22 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 236.22 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 98843c05-9f30-55ba-9fa8-fbdbc5c1e256))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR099")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 238.76 212.09 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 588768eb-0cd7-5489-b52d-e698db628b9c)
+    (property "Reference" "#PWR100"
+      (at 238.76 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 238.76 217.1 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 238.76 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 238.76 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 92a8dfc9-89eb-54d5-a592-c18b7f067d7c))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR100")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 241.3 212.09 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 4148bce8-6ee8-5e14-ac43-a8969b06719c)
+    (property "Reference" "#PWR101"
+      (at 241.3 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 241.3 217.1 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 241.3 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 241.3 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 744b497a-b78c-57b0-a3a2-971412357bb8))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR101")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 243.84 212.09 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 88299712-9948-5347-80aa-c57d5a98365d)
+    (property "Reference" "#PWR102"
+      (at 243.84 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 243.84 217.1 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 243.84 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 243.84 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 764467d8-13d5-5a39-8a1f-8075ef8a4f7c))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR102")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 246.38 212.09 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 6f82564d-b9df-50dd-9d67-75a5f4490216)
+    (property "Reference" "#PWR103"
+      (at 246.38 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 246.38 217.1 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 246.38 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 246.38 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 39269c3c-b6c7-5bc1-8b65-130ff4ce0bf2))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR103")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 248.92 212.09 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 6671c530-2cf0-5432-9d1e-9f38223bf531)
+    (property "Reference" "#PWR104"
+      (at 248.92 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 248.92 217.1 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 248.92 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 248.92 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 4e8f60b6-cd61-5089-980b-1e4ac6594b2d))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR104")
+          (unit 1)))))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 240.03 135.89 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid f5e6fdc4-3432-5ca6-8a9e-22554bc5c979))
+  (global_label "TC2_VINN"
+    (shape bidirectional)
+    (at 224.79 148.59 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid ba6602cf-439b-589e-8641-5a2e703786d4))
+  (symbol
+    (lib_id "power:GND")
+    (at 224.79 153.67 270)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid cb80ffac-c9cd-5e9b-b69a-603d1056c32e)
+    (property "Reference" "#PWR105"
+      (at 224.79 152.39999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 220.98 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" ""
+      (at 224.79 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 224.79 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 9b5223e0-14f4-5210-aeb9-f75c5ff47e5f))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR105")
+          (unit 1)))))
+  (global_label "I2C_SDA"
+    (shape bidirectional)
+    (at 255.27 142.24 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 8122d9b4-ca5f-568d-bdeb-32bc533e06df))
+  (global_label "I2C_SCL"
+    (shape bidirectional)
+    (at 255.27 144.78 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid b2e679cc-bd1f-5462-a16d-d15d26b36a21))
+  (symbol
+    (lib_id "power:GND")
+    (at 255.27 157.48 90)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid cadb3cdc-8613-56d6-8ac4-c624dccd54f5)
+    (property "Reference" "#PWR106"
+      (at 255.27 156.20999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 259.08 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 255.27 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 255.27 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d1e0c230-2e99-58f1-b151-3b60176aa3b8))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR106")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 255.27 160.02 90)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 33373190-aece-513d-95f7-98b271ae56a6)
+    (property "Reference" "#PWR107"
+      (at 255.27 158.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 259.08 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 255.27 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 255.27 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 62abca6b-2b9f-5ba0-8731-285fce56128f))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR107")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 231.14 166.37 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 3b36e182-2cf8-5212-9e3a-455ac8c9e1b5)
+    (property "Reference" "#PWR108"
+      (at 231.14 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 231.14 171.38 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 231.14 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 231.14 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d30cc5e2-9bf7-5f1d-a6fe-56dad0853089))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR108")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 233.68 166.37 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 2cac0df8-14f8-5a1d-a64e-0e890cbbe5a6)
+    (property "Reference" "#PWR109"
+      (at 233.68 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 233.68 171.38 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 233.68 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 233.68 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid f753650b-42d5-5933-90cb-7c9f0b1d9e81))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR109")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 236.22 166.37 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 1c42530f-0036-5ea2-87e2-c54f9272468f)
+    (property "Reference" "#PWR110"
+      (at 236.22 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 236.22 171.38 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 236.22 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 236.22 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid bc2fc596-1886-561a-a7bb-2f8e33d4d1e2))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR110")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 238.76 166.37 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid c50ca600-e197-530c-9e70-c6646fd4398f)
+    (property "Reference" "#PWR111"
+      (at 238.76 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 238.76 171.38 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 238.76 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 238.76 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 9cf67b75-bab1-5532-b833-8135b0f00d08))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR111")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 241.3 166.37 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 6cc37694-fa74-5e9e-91ad-1d17c0d7448a)
+    (property "Reference" "#PWR112"
+      (at 241.3 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 241.3 171.38 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 241.3 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 241.3 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d7b8fb57-d71f-5fc3-873e-e298879900fd))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR112")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 243.84 166.37 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 3aa44903-7d42-53a2-975f-4c1b96e8d093)
+    (property "Reference" "#PWR113"
+      (at 243.84 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 243.84 171.38 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 243.84 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 243.84 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 5557ead2-0cb3-5b85-ace3-102790408d61))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR113")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 246.38 166.37 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid d8e0d2c9-0cbf-5f86-831a-a50b095fc782)
+    (property "Reference" "#PWR114"
+      (at 246.38 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 246.38 171.38 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 246.38 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 246.38 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 6dbd2892-4d32-5fb6-81d9-d6bace6c574a))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR114")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 248.92 166.37 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 21a5d044-1be3-57b3-b74a-f1269e0454d3)
+    (property "Reference" "#PWR115"
+      (at 248.92 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 248.92 171.38 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 248.92 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 248.92 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid fe2e04f2-6cf9-5202-9a3b-7185a9b13ed3))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR115")
+          (unit 1)))))
+  (global_label "+3V3A"
+    (shape bidirectional)
+    (at 240.03 88.9 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid cdc4b77a-169f-558f-95c2-bf24900a3366))
+  (global_label "TC3_VINP"
+    (shape bidirectional)
+    (at 224.79 96.52 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 7ca62eae-8a1b-5ae4-9e28-9830300a2fbd))
+  (global_label "TC3_VINN"
+    (shape bidirectional)
+    (at 224.79 101.6 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 48839c23-4e7a-576a-bde7-4582b10fea58))
+  (symbol
+    (lib_id "power:GND")
+    (at 224.79 106.68 270)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid e2ef4c36-6576-575a-a6d6-0631037e2cde)
+    (property "Reference" "#PWR116"
+      (at 224.79 105.41000000000001 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 220.98 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" ""
+      (at 224.79 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 224.79 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 20e6ebb3-e9f4-5bde-9864-f6f9382f3f3a))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR116")
+          (unit 1)))))
+  (global_label "TC3_ADDR"
+    (shape bidirectional)
+    (at 224.79 111.76 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 6282a0aa-927b-5cfb-b6d0-b05073596a5c))
+  (global_label "I2C_SDA"
+    (shape bidirectional)
+    (at 255.27 95.25 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 66b29b0b-68c1-50d7-a48e-eb3a647a5e87))
+  (global_label "I2C_SCL"
+    (shape bidirectional)
+    (at 255.27 97.79 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 941b5cb4-6cef-5721-b48b-de0f15811376))
+  (symbol
+    (lib_id "power:GND")
+    (at 255.27 110.49 90)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid d68211d3-5b57-5e3b-b5a0-479772f1ac92)
+    (property "Reference" "#PWR117"
+      (at 255.27 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 259.08 110.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 255.27 110.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 255.27 110.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 8cabf77e-ab4e-55ca-af7e-3b64fee1a25d))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR117")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 255.27 113.03 90)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 69c449cd-b1a5-53dc-99cc-5a4ff6232ec5)
+    (property "Reference" "#PWR118"
+      (at 255.27 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 259.08 113.03 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 255.27 113.03 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 255.27 113.03 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 9e205149-abea-5610-ad1d-86416ef80448))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR118")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 231.14 119.38 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid d677fd69-9cb0-5cd0-8b5d-04d554effffd)
+    (property "Reference" "#PWR119"
+      (at 231.14 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 231.14 124.39 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 231.14 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 231.14 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid fbaf35f9-1bf4-5adb-bc3e-18c8789a971c))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR119")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 233.68 119.38 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 920393ee-4c77-5e18-af9e-6bc5c2d59263)
+    (property "Reference" "#PWR120"
+      (at 233.68 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 233.68 124.39 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 233.68 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 233.68 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 1d427da2-54dc-5410-a825-1bf0949e04bf))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR120")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 236.22 119.38 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 3c4edb99-95e8-56b0-8269-f3b1b6792f0b)
+    (property "Reference" "#PWR121"
+      (at 236.22 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 236.22 124.39 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 236.22 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 236.22 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid febc6869-6862-5578-b920-4f2bdf710428))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR121")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 238.76 119.38 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 8e290331-08ef-5620-90bf-f3065d5113ff)
+    (property "Reference" "#PWR122"
+      (at 238.76 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 238.76 124.39 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 238.76 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 238.76 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid c7cb77e1-423c-5a3b-b31a-43371f837320))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR122")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 241.3 119.38 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 06784a3e-db5e-54e1-ba6b-641272b32519)
+    (property "Reference" "#PWR123"
+      (at 241.3 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 241.3 124.39 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 241.3 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 241.3 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 140e3d2d-4f4a-539f-b077-aac26c533b92))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR123")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 243.84 119.38 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 1e9667c2-71ed-59ac-a87a-d9ec29b17b52)
+    (property "Reference" "#PWR124"
+      (at 243.84 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 243.84 124.39 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 243.84 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 243.84 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 610c92b7-fda1-5c0c-bd5f-6417cd74b9b6))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR124")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 246.38 119.38 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 1f066e85-74bd-596b-852f-25414812689f)
+    (property "Reference" "#PWR125"
+      (at 246.38 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 246.38 124.39 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 246.38 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 246.38 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 4f6f4a57-1a72-5f53-8b35-cb048fbae4b5))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR125")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 248.92 119.38 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 6e23d711-c144-564e-9aa3-6e91525a0a9a)
+    (property "Reference" "#PWR126"
+      (at 248.92 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 248.92 124.39 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 248.92 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 248.92 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid b10e3528-77d3-5655-abd4-232fb28105dc))
+    (instances
+      (project "schematic"
+        (path "/0c6f789b-3d7d-5685-9f97-75ecd9145b24/f30367ed-9079-5dfc-acf9-bc5e0e2fb507"
+          (reference "#PWR126")
+          (unit 1)))))
+  (no_connect
+    (at 255.27 193.04)
+    (uuid c785eba5-86b0-5c73-a641-20e5eda44e67))
+  (no_connect
+    (at 255.27 195.58)
+    (uuid 89555846-b5ee-5662-953c-fe5565ca7295))
+  (no_connect
+    (at 255.27 198.12)
+    (uuid 891c10fb-b64c-5015-942e-9028bc5ca190))
+  (no_connect
+    (at 255.27 200.66)
+    (uuid 34aaaafe-6f2a-5564-8888-41f03c5729bb))
+  (no_connect
+    (at 255.27 147.32)
+    (uuid 16a22775-3301-5df6-846f-d97b80f05713))
+  (no_connect
+    (at 255.27 149.86)
+    (uuid 6936315f-418f-5f2a-bf03-49140c05bf3a))
+  (no_connect
+    (at 255.27 152.4)
+    (uuid 48344c7d-9210-5e22-a2a2-7a4f1a077f06))
+  (no_connect
+    (at 255.27 154.94)
+    (uuid 4189bc76-07d9-59ec-ad21-924d2bb20b19))
+  (no_connect
+    (at 255.27 100.33)
+    (uuid b3d0feb2-204a-51dd-aa0a-3cf23d64dc25))
+  (no_connect
+    (at 255.27 102.87)
+    (uuid 14c75eac-35ae-59a1-9b8c-e678d00d35ad))
+  (no_connect
+    (at 255.27 105.41)
+    (uuid 2ca5df79-0bff-5cff-b1e9-5239b46a456b))
+  (no_connect
+    (at 255.27 107.95)
+    (uuid 2d6b1e3e-b963-53f5-b42a-37911126e6d1)))

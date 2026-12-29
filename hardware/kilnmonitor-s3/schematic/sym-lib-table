@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "kilnmonitor")(type "KiCad")(uri "${KIPRJMOD}/../lib/kilnmonitor.kicad_sym")(options "")(descr ""))
+  (lib (name "jlc")(type "KiCad")(uri "${KIPRJMOD}/../lib/jlc.kicad_sym")(options "")(descr ""))
+)
