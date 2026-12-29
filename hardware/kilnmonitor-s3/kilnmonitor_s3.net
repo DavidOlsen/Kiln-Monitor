@@ -1,0 +1,5775 @@
+(export 
+  (version "D")
+  (design
+    (source "kilnmonitor_s3.py")
+    (date "12/29/2026 10:01 AM")
+    (tool "SKiDL (3.1.0)")
+    (sheet
+      (number 1)
+      (name "/o2_sensor1/")
+      (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 2)
+      (name "/mcu1/")
+      (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 3)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 4)
+      (name "/buzzer1/")
+      (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 5)
+      (name "/thermocouples1/")
+      (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 6)
+      (name "/power1/")
+      (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 7)
+      (name "/mounting1/")
+      (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 8)
+      (name "/display1/")
+      (tstamps "/1cc0e0bf-9968-5bd4-a360-87c1f78a194b/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 9)
+      (name "/usb1/")
+      (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "kilnmonitor_s3.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "#FLG1")
+      (value "PWR_FLAG")
+      (description "Special symbol for telling ERC where power comes from")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "Special symbol for telling ERC where power comes from")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "uqCLJK_Cwu")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:185"))
+      (libsource
+        (lib "power")
+        (part "PWR_FLAG"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "505eb171-e0b8-561f-a529-420576451533"))
+    (comp
+      (ref "#FLG2")
+      (value "PWR_FLAG")
+      (description "Special symbol for telling ERC where power comes from")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "Special symbol for telling ERC where power comes from")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "A0SXXv8xRj")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:185"))
+      (libsource
+        (lib "power")
+        (part "PWR_FLAG"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "25678be5-ee80-5381-890a-a45911de4945"))
+    (comp
+      (ref "#FLG3")
+      (value "PWR_FLAG")
+      (description "Special symbol for telling ERC where power comes from")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "Special symbol for telling ERC where power comes from")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "nNUQE4Ktfi")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:185"))
+      (libsource
+        (lib "power")
+        (part "PWR_FLAG"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "72ebe326-7bb8-5694-9e05-f55b0e395acd"))
+    (comp
+      (ref "#FLG4")
+      (value "PWR_FLAG")
+      (description "Special symbol for telling ERC where power comes from")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "Special symbol for telling ERC where power comes from")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Tnz6YtnP5L")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:185"))
+      (libsource
+        (lib "power")
+        (part "PWR_FLAG"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "3a8d4a41-fa36-5ccb-b47b-ee92ffda37ee"))
+    (comp
+      (ref "#FLG5")
+      (value "PWR_FLAG")
+      (description "Special symbol for telling ERC where power comes from")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "Special symbol for telling ERC where power comes from")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "l7HUXzAi2_")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:185"))
+      (libsource
+        (lib "power")
+        (part "PWR_FLAG"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "8311ef94-8a55-5fed-b953-fb8394d73291"))
+    (comp
+      (ref "BUZZER1")
+      (value "MLT-5020")
+      (description "")
+      (footprint "jlc:BUZ-SMD_L5.0-W5.5-P4.60")
+      (fields
+        (field
+          (name "LCSC") "C94598")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "jlc:BUZ-SMD_L5.0-W5.5-P4.60")
+        (field
+          (name "Datasheet") "https://lcsc.com/product-detail/Buzzers_MLT-5020_C94598.html")
+        (field
+          (name "SKiDL Tag") "w4k_0FmB1u")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "jlc")
+        (part "MLT-5020"))
+      (sheetpath
+        (names "/buzzer1/")
+        (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/"))
+      (component_classes)
+      (tstamps "39722761-e5af-53ac-a1e2-fa7bf69f6d72"))
+    (comp
+      (ref "C1")
+      (value "22uF/25V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "LCSC") "C45783")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "8SC4c208Qa")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "703753b9-03ad-5870-823f-89318e77c7d6"))
+    (comp
+      (ref "C10")
+      (value "22uF/25V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "LCSC") "C45783")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "HtUUNsGlUK")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "397f8c70-6279-5224-a8e4-b7c9e8369c03"))
+    (comp
+      (ref "C11")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C19702")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "B1Zgl4N1Ku")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "e839e9b6-6266-5472-b19e-f7edab1f24a5"))
+    (comp
+      (ref "C12")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "2PCiLXLHfu")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "7ebbd51b-75e4-5029-baff-be6fb0b091bd"))
+    (comp
+      (ref "C13")
+      (value "1uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C15849")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "P_ihuBJ80j")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/usb1/")
+        (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/"))
+      (component_classes)
+      (tstamps "6cfa7bb5-6ccc-5f5b-bfe7-00363ab5cc67"))
+    (comp
+      (ref "C14")
+      (value "22uF/25V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "LCSC") "C45783")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "7ycE4gO04a")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "ec05b8f4-bf71-5d36-b27a-7770b0b7446d"))
+    (comp
+      (ref "C15")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C19702")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "0ugJ6UhEnZ")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "5c979119-a588-574e-998d-f9a0359c5902"))
+    (comp
+      (ref "C16")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "WpZpkxT8fq")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "87a544a7-2bb4-5eb1-ac75-ae69bf54eb92"))
+    (comp
+      (ref "C17")
+      (value "1uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C15849")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "T6KWFhN9OT")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "4562560c-b2c1-52d7-bdd9-396f5dd518e4"))
+    (comp
+      (ref "C18")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C19702")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "PjflSbqbtx")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/display1/")
+        (tstamps "/1cc0e0bf-9968-5bd4-a360-87c1f78a194b/"))
+      (component_classes)
+      (tstamps "14d571d9-4faa-5f74-99f8-045bcc62d6fb"))
+    (comp
+      (ref "C19")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ypga9ssPig")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "1846b78a-9620-5ac1-a57f-92c814ebfb30"))
+    (comp
+      (ref "C2")
+      (value "22uF/25V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "LCSC") "C45783")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "CgtKlsrRFc")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "19a8b5a8-35c9-5b82-9937-415b36d36099"))
+    (comp
+      (ref "C20")
+      (value "1uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C15849")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "sumWF6rCuT")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "6eb94d29-eb52-57b1-9edb-dc0177ac7e06"))
+    (comp
+      (ref "C21")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "hLrwP83wOi")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "a5c7c39d-7ecb-5304-a8a6-64ce3691fb5b"))
+    (comp
+      (ref "C22")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "BOokS8Hq3a")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "d4840843-1665-50d1-be69-1cc81e263b98"))
+    (comp
+      (ref "C23")
+      (value "1uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C15849")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "vEIBTPku3X")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "ece99817-e884-5030-a073-82badc30e861"))
+    (comp
+      (ref "C24")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "kT2GXFmdoN")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "a454d41a-a47d-5956-b283-bcdba68c0fee"))
+    (comp
+      (ref "C25")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "MHClGrSm0w")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "eebe2d28-6184-55dc-9928-ac0f403441c0"))
+    (comp
+      (ref "C26")
+      (value "1uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C15849")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "PIm_7E6CIP")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "f3f334cd-912f-5dc2-8c0e-930a9b12a1aa"))
+    (comp
+      (ref "C27")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "L8JeWF_5V9")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "7357c388-ab08-556f-a454-9d63e1e2ef8b"))
+    (comp
+      (ref "C28")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "RtYySwdtP6")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "876d4e4b-75b8-50da-b809-56ab057acf15"))
+    (comp
+      (ref "C29")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Z138TmnBEZ")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "12e906c1-2993-58fb-8c35-d8f193bc8881"))
+    (comp
+      (ref "C3")
+      (value "10uF/50V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_1206_3216Metric")
+      (fields
+        (field
+          (name "LCSC") "C13585")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "4Sj0TsctuD")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "756446ad-6918-5c86-a9e1-8bc520985c03"))
+    (comp
+      (ref "C30")
+      (value "1uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C15849")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "U0GnNH7sC_")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "12e1a39a-fe3c-5254-a9ce-bd26a19f5c26"))
+    (comp
+      (ref "C31")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "jsLsW61ML0")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "0e9ea368-108a-53ed-86f5-0bb33959548d"))
+    (comp
+      (ref "C32")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "eWHAGqvMbR")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "cf1c9220-b28d-5928-abd5-78c8fad494ff"))
+    (comp
+      (ref "C33")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "PAPUFbOMaT")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "1bfab72e-b080-5441-943f-0bd4e3513996"))
+    (comp
+      (ref "C34")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "vhJEBzz_MG")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "c4a8c736-a945-5bfb-87fb-8d25c37ecc0c"))
+    (comp
+      (ref "C35")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "UUnKBfnfoA")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "15c097fe-af17-5c80-9824-cec00437fd8d"))
+    (comp
+      (ref "C4")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "3FP6jNGVUB")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "ed5f9da5-47ce-5470-86f5-cbfbeccfe8c2"))
+    (comp
+      (ref "C5")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C14663")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Q6dSW1_Pw5")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "cf6e2553-928b-555d-83f8-935343c92fb4"))
+    (comp
+      (ref "C6")
+      (value "22uF/25V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "LCSC") "C45783")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "mYU2jySYgh")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "c6babef3-d1bb-5aea-a392-d7ca8a682573"))
+    (comp
+      (ref "C7")
+      (value "22uF/25V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "LCSC") "C45783")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "c2HghqPvsT")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "bebbe0cd-4e8d-52ef-969c-445383bb27d8"))
+    (comp
+      (ref "C8")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C19702")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "SHtb0ip0GB")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "189b7bf3-1fbd-5f0b-8d4b-937c80f9581d"))
+    (comp
+      (ref "C9")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C19702")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "JBgDQpVnUw")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:69"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "c4d4cfaa-f3b3-5853-af0c-0ed10569fa6a"))
+    (comp
+      (ref "D1")
+      (value "SMBJ15CA")
+      (description "Bidirectional transient-voltage-suppression diode")
+      (footprint "Diode_SMD:D_SMB")
+      (fields
+        (field
+          (name "LCSC") "C19077570")
+        (field
+          (name "Description") "Bidirectional transient-voltage-suppression diode")
+        (field
+          (name "Footprint") "Diode_SMD:D_SMB")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "D_7GOvoOhK")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "D_TVS"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "402010ce-8227-5b6d-8322-d1dcdf79c1a7"))
+    (comp
+      (ref "D2")
+      (value "SS34")
+      (description "Schottky diode")
+      (footprint "Diode_SMD:D_SMA")
+      (fields
+        (field
+          (name "LCSC") "C8678")
+        (field
+          (name "Description") "Schottky diode")
+        (field
+          (name "Footprint") "Diode_SMD:D_SMA")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "tOEH6whhFU")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "D_Schottky"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "3f9d57b5-3c3d-51ef-8c0f-4b67af07e73b"))
+    (comp
+      (ref "D3")
+      (value "SS34")
+      (description "Schottky diode")
+      (footprint "Diode_SMD:D_SMA")
+      (fields
+        (field
+          (name "LCSC") "C8678")
+        (field
+          (name "Description") "Schottky diode")
+        (field
+          (name "Footprint") "Diode_SMD:D_SMA")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Dpr9Je68cs")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "D_Schottky"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "2b1dea84-81fe-50fb-8a3e-592ca09541b1"))
+    (comp
+      (ref "D4")
+      (value "PWR")
+      (description "Light emitting diode")
+      (footprint "LED_SMD:LED_0805_2012Metric")
+      (fields
+        (field
+          (name "LCSC") "C2296")
+        (field
+          (name "Description") "Light emitting diode")
+        (field
+          (name "Footprint") "LED_SMD:LED_0805_2012Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "VD1mZ1E9LA")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "LED"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "15560ea9-4122-5b60-ae15-be0031e7e67a"))
+    (comp
+      (ref "D5")
+      (value "STATUS")
+      (description "Light emitting diode")
+      (footprint "LED_SMD:LED_0805_2012Metric")
+      (fields
+        (field
+          (name "LCSC") "C2296")
+        (field
+          (name "Description") "Light emitting diode")
+        (field
+          (name "Footprint") "LED_SMD:LED_0805_2012Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "9DSRZb8kIl")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "LED"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "d818d963-02d5-5a4d-b633-d79bc1ece20a"))
+    (comp
+      (ref "D6")
+      (value "1N4148W")
+      (description "Diode")
+      (footprint "Diode_SMD:D_SOD-123")
+      (fields
+        (field
+          (name "LCSC") "C81598")
+        (field
+          (name "Description") "Diode")
+        (field
+          (name "Footprint") "Diode_SMD:D_SOD-123")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "GRKfykL2CR")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "D"))
+      (sheetpath
+        (names "/buzzer1/")
+        (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/"))
+      (component_classes)
+      (tstamps "0be22154-37aa-5669-aa19-d3024a1124dd"))
+    (comp
+      (ref "D7")
+      (value "PESD5V0S1BA")
+      (description "Bidirectional transient-voltage-suppression diode")
+      (footprint "Diode_SMD:D_SOD-323")
+      (fields
+        (field
+          (name "LCSC") "C2827694")
+        (field
+          (name "Description") "Bidirectional transient-voltage-suppression diode")
+        (field
+          (name "Footprint") "Diode_SMD:D_SOD-323")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "uRagkhTkiw")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "D_TVS"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "f150533e-1403-5905-adf2-abf3106f8549"))
+    (comp
+      (ref "D8")
+      (value "PESD5V0S1BA")
+      (description "Bidirectional transient-voltage-suppression diode")
+      (footprint "Diode_SMD:D_SOD-323")
+      (fields
+        (field
+          (name "LCSC") "C2827694")
+        (field
+          (name "Description") "Bidirectional transient-voltage-suppression diode")
+        (field
+          (name "Footprint") "Diode_SMD:D_SOD-323")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "45jNle8N94")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "D_TVS"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "a442ca3a-c04c-53c4-b228-df0439b294fe"))
+    (comp
+      (ref "D9")
+      (value "SS34")
+      (description "Schottky diode")
+      (footprint "Diode_SMD:D_SMA")
+      (fields
+        (field
+          (name "LCSC") "C8678")
+        (field
+          (name "Description") "Schottky diode")
+        (field
+          (name "Footprint") "Diode_SMD:D_SMA")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "qyp7aCZ7HQ")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "D_Schottky"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "da56c59e-7b21-59d2-9558-799e74fb9812"))
+    (comp
+      (ref "DC1")
+      (value "DC005-T20 12V")
+      (description "")
+      (footprint "jlc:DC-IN-TH_DC005-T20")
+      (fields
+        (field
+          (name "LCSC") "C111567")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "jlc:DC-IN-TH_DC005-T20")
+        (field
+          (name "Datasheet") "https://lcsc.com/product-detail/DC-Connectors_DC005-2-0MM_C111567.html")
+        (field
+          (name "SKiDL Tag") "WCLvEPCQ7y")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "jlc")
+        (part "DC005-2.0MM"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "c900fac1-2cf7-53e2-8dc1-0e828b67a787"))
+    (comp
+      (ref "F1")
+      (value "3A hold 24V")
+      (description "Resettable fuse, polymeric positive temperature coefficient")
+      (footprint "Fuse:Fuse_1812_4532Metric")
+      (fields
+        (field
+          (name "LCSC") "C2892380")
+        (field
+          (name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+        (field
+          (name "Footprint") "Fuse:Fuse_1812_4532Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "DWo2xsDAgv")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "Polyfuse"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "fb299d3a-e176-5678-b4f4-ffa733a95141"))
+    (comp
+      (ref "FB1")
+      (value "220R@100MHz")
+      (description "Ferrite bead, small symbol")
+      (footprint "Inductor_SMD:L_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C80165")
+        (field
+          (name "Description") "Ferrite bead, small symbol")
+        (field
+          (name "Footprint") "Inductor_SMD:L_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "6NAMyGDAx6")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "FerriteBead_Small"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "6b390c7d-53ce-5d4d-9278-46f09dd817e1"))
+    (comp
+      (ref "FB2")
+      (value "220R@100MHz")
+      (description "Ferrite bead, small symbol")
+      (footprint "Inductor_SMD:L_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C80165")
+        (field
+          (name "Description") "Ferrite bead, small symbol")
+        (field
+          (name "Footprint") "Inductor_SMD:L_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "OEvraHFv6e")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "FerriteBead_Small"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "424e8af4-a1e1-52b7-be84-13eb7171e0ad"))
+    (comp
+      (ref "FB3")
+      (value "220R@100MHz")
+      (description "Ferrite bead, small symbol")
+      (footprint "Inductor_SMD:L_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C80165")
+        (field
+          (name "Description") "Ferrite bead, small symbol")
+        (field
+          (name "Footprint") "Inductor_SMD:L_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "B99em70pOK")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "FerriteBead_Small"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "4fe4cbbe-b9f3-5f51-9157-b1f7ea37969c"))
+    (comp
+      (ref "FB4")
+      (value "220R@100MHz")
+      (description "Ferrite bead, small symbol")
+      (footprint "Inductor_SMD:L_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C80165")
+        (field
+          (name "Description") "Ferrite bead, small symbol")
+        (field
+          (name "Footprint") "Inductor_SMD:L_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "bXhE2QQSTQ")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "FerriteBead_Small"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "01e8addc-6fc0-50f5-86de-38c70923481c"))
+    (comp
+      (ref "FB5")
+      (value "220R@100MHz")
+      (description "Ferrite bead, small symbol")
+      (footprint "Inductor_SMD:L_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C80165")
+        (field
+          (name "Description") "Ferrite bead, small symbol")
+        (field
+          (name "Footprint") "Inductor_SMD:L_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "dPs5b50W9R")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "FerriteBead_Small"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "0f00b59d-669f-5901-94b5-12cbec7ae306"))
+    (comp
+      (ref "FB6")
+      (value "220R@100MHz")
+      (description "Ferrite bead, small symbol")
+      (footprint "Inductor_SMD:L_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C80165")
+        (field
+          (name "Description") "Ferrite bead, small symbol")
+        (field
+          (name "Footprint") "Inductor_SMD:L_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "V6jmusgBqW")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "FerriteBead_Small"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "1b58d741-ec79-53aa-9406-7d80da861fe4"))
+    (comp
+      (ref "FB7")
+      (value "220R@100MHz")
+      (description "Ferrite bead, small symbol")
+      (footprint "Inductor_SMD:L_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C80165")
+        (field
+          (name "Description") "Ferrite bead, small symbol")
+        (field
+          (name "Footprint") "Inductor_SMD:L_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "WmrY3P5QOJ")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "FerriteBead_Small"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "51615f09-1f2e-5182-a2fb-c386b41862bc"))
+    (comp
+      (ref "H1")
+      (value "MountingHole_Pad")
+      (description "Mounting Hole with connection")
+      (footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+      (fields
+        (field
+          (name "LCSC"))
+        (field
+          (name "Description") "Mounting Hole with connection")
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "rdHzwVrXuM")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:475"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole_Pad"))
+      (sheetpath
+        (names "/mounting1/")
+        (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/"))
+      (component_classes)
+      (tstamps "c47c5c90-b3ac-5c0f-ab3c-ad95db25f812"))
+    (comp
+      (ref "H2")
+      (value "MountingHole_Pad")
+      (description "Mounting Hole with connection")
+      (footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+      (fields
+        (field
+          (name "LCSC"))
+        (field
+          (name "Description") "Mounting Hole with connection")
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "HIvmvmDtDu")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:475"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole_Pad"))
+      (sheetpath
+        (names "/mounting1/")
+        (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/"))
+      (component_classes)
+      (tstamps "b12206a7-207c-55cb-b7b4-7322854bac0c"))
+    (comp
+      (ref "H3")
+      (value "MountingHole_Pad")
+      (description "Mounting Hole with connection")
+      (footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+      (fields
+        (field
+          (name "LCSC"))
+        (field
+          (name "Description") "Mounting Hole with connection")
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "lAOzaBOrgb")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:475"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole_Pad"))
+      (sheetpath
+        (names "/mounting1/")
+        (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/"))
+      (component_classes)
+      (tstamps "79327983-0268-5217-9d9a-5e74703ac16e"))
+    (comp
+      (ref "H4")
+      (value "MountingHole_Pad")
+      (description "Mounting Hole with connection")
+      (footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+      (fields
+        (field
+          (name "LCSC"))
+        (field
+          (name "Description") "Mounting Hole with connection")
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "e6thwTFgD3")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:475"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole_Pad"))
+      (sheetpath
+        (names "/mounting1/")
+        (tstamps "/3ea5c8c5-c633-595a-8f85-fb2f9e77e4eb/"))
+      (component_classes)
+      (tstamps "09832e58-6d8b-57d2-9174-88289c503cac"))
+    (comp
+      (ref "J1")
+      (value "USB_C_Receptacle_USB2.0_16P")
+      (description "USB 2.0-only 16P Type-C Receptacle connector")
+      (footprint "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
+      (fields
+        (field
+          (name "LCSC") "C165948")
+        (field
+          (name "Description") "USB 2.0-only 16P Type-C Receptacle connector")
+        (field
+          (name "Footprint") "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
+        (field
+          (name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+        (field
+          (name "SKiDL Tag") "VxBUb64ATl")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Connector")
+        (part "USB_C_Receptacle_USB2.0_16P"))
+      (sheetpath
+        (names "/usb1/")
+        (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/"))
+      (component_classes)
+      (tstamps "c0370786-489b-5e5e-95a7-d35dc313754b"))
+    (comp
+      (ref "J2")
+      (value "EXPANSION")
+      (description "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "LCSC"))
+        (field
+          (name "Description") "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ACLFIWvSNc")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x10"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "ebfa3858-289a-5149-a73f-c60c1fdbc5ca"))
+    (comp
+      (ref "J3")
+      (value "DISPLAY")
+      (description "Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x14_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "LCSC") "C2905420")
+        (field
+          (name "Description") "Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x14_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ieZgpHRq5z")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x14"))
+      (sheetpath
+        (names "/display1/")
+        (tstamps "/1cc0e0bf-9968-5bd4-a360-87c1f78a194b/"))
+      (component_classes)
+      (tstamps "08ec91e7-9116-51df-991b-757eca3efea7"))
+    (comp
+      (ref "J4")
+      (value "TC1 Type K")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "kilnmonitor:TC_Jack_Mini_PCB")
+      (fields
+        (field
+          (name "LCSC"))
+        (field
+          (name "Note") "Hand-solder mini Type-K PCB jack (e.g. Omega PCC-SMP-K); not a JLC part")
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "kilnmonitor:TC_Jack_Mini_PCB")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "wPNG4bIkT0")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "e4b1e994-1da8-5c40-91e0-28d374942454"))
+    (comp
+      (ref "J5")
+      (value "TC2 Type K")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "kilnmonitor:TC_Jack_Mini_PCB")
+      (fields
+        (field
+          (name "LCSC"))
+        (field
+          (name "Note") "Hand-solder mini Type-K PCB jack (e.g. Omega PCC-SMP-K); not a JLC part")
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "kilnmonitor:TC_Jack_Mini_PCB")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "BBKrlioYqR")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "7fac99e1-cbd7-5b15-9f76-39333bd69138"))
+    (comp
+      (ref "J6")
+      (value "TC3 Type K")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "kilnmonitor:TC_Jack_Mini_PCB")
+      (fields
+        (field
+          (name "LCSC"))
+        (field
+          (name "Note") "Hand-solder mini Type-K PCB jack (e.g. Omega PCC-SMP-K); not a JLC part")
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "kilnmonitor:TC_Jack_Mini_PCB")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "C_uMPvRYPz")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "6dc6f92f-eab1-5ad6-9fdb-d617b9457094"))
+    (comp
+      (ref "J7")
+      (value "O2 SENSOR")
+      (description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+      (fields
+        (field
+          (name "LCSC") "C144395")
+        (field
+          (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "6Z9ZkC7mN9")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x04"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "077ac927-88fc-5e8b-93a3-530433e37e9f"))
+    (comp
+      (ref "L1")
+      (value "4.7uH 3.3A")
+      (description "Inductor")
+      (footprint "Inductor_SMD:L_Sunlord_SWPA6045S")
+      (fields
+        (field
+          (name "LCSC") "C78804")
+        (field
+          (name "Description") "Inductor")
+        (field
+          (name "Footprint") "Inductor_SMD:L_Sunlord_SWPA6045S")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "QqR4kwLRa5")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "L"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "1b817cb9-6d27-5506-b2ce-9a39b23451ed"))
+    (comp
+      (ref "Q1")
+      (value "AO4407A")
+      (description "-6.7A Id, -20V Vds, P-Channel HEXFET Power MOSFET, SO-8")
+      (footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+      (fields
+        (field
+          (name "LCSC") "C2841482")
+        (field
+          (name "Description") "-6.7A Id, -20V Vds, P-Channel HEXFET Power MOSFET, SO-8")
+        (field
+          (name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+        (field
+          (name "Datasheet") "http://www.infineon.com/dgdl/irf7404.pdf?fileId=5546d462533600a4015355fa2b5b1b9e")
+        (field
+          (name "SKiDL Tag") "OMkH0BSyQw")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Transistor_FET")
+        (part "IRF7404"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "7ff6d8b6-7b99-5e0c-8d93-870ca8925552"))
+    (comp
+      (ref "Q2")
+      (value "AO3400A")
+      (description "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+      (footprint "Package_TO_SOT_SMD:SOT-23")
+      (fields
+        (field
+          (name "LCSC") "C20917")
+        (field
+          (name "Description") "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+        (field
+          (name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+        (field
+          (name "Datasheet") "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf")
+        (field
+          (name "SKiDL Tag") "97hXJnz5RD")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Transistor_FET")
+        (part "AO3400A"))
+      (sheetpath
+        (names "/buzzer1/")
+        (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/"))
+      (component_classes)
+      (tstamps "75dde3fa-2d50-5ad9-a5a3-b67fa25e32d8"))
+    (comp
+      (ref "Q3")
+      (value "AO4406A")
+      (description "14A Id, 30V Vds, HEXFET N-Channel MOSFET, SO-8")
+      (footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+      (fields
+        (field
+          (name "LCSC") "C5155213")
+        (field
+          (name "Description") "14A Id, 30V Vds, HEXFET N-Channel MOSFET, SO-8")
+        (field
+          (name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+        (field
+          (name "Datasheet") "http://www.irf.com/product-info/datasheets/data/irf8721pbf-1.pdf")
+        (field
+          (name "SKiDL Tag") "vxbRKaRAqQ")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Transistor_FET")
+        (part "IRF8721PBF-1"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "1b21a094-288e-5c0f-8b70-2e9b99540e32"))
+    (comp
+      (ref "R1")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "GiAAxwji3E")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "fea42f73-c00a-5d62-bb57-55b9a2a37f5a"))
+    (comp
+      (ref "R10")
+      (value "1k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C21190")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "eQK5hDibj9")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "31e5cb94-103d-5cdb-9dab-de61cc89d9f4"))
+    (comp
+      (ref "R11")
+      (value "100k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25803")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "LLKq42wC8f")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/buzzer1/")
+        (tstamps "/1cd5dfa5-e88b-54e9-bbd4-faf297737f8b/"))
+      (component_classes)
+      (tstamps "f513fb23-448b-5e63-83f1-4317eefcd920"))
+    (comp
+      (ref "R14")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "B_HEVmxXr4")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "b5a8a4f0-bd76-571f-b925-41ff6ff25e9f"))
+    (comp
+      (ref "R15")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22775")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "T4a1qAJ14C")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "5a2ecb0c-e81e-5d92-8e38-83e5e7b8c5d4"))
+    (comp
+      (ref "R16")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22775")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "b8sP1RxPEV")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "d347ef11-7646-5075-8d92-25127250a79d"))
+    (comp
+      (ref "R17")
+      (value "0")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C21189")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "fN91DCy_ud")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "ea7039ef-de0c-5329-97d4-cb2fa3a584b6"))
+    (comp
+      (ref "R18")
+      (value "2M")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22976")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "5fN8kN_Jrn")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "100dbae1-856d-5647-b351-7af5da1e2099"))
+    (comp
+      (ref "R19")
+      (value "2.49M")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C270940")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "3ka93bZacU")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "f62a0892-30e7-5d2e-a9bd-758f7d5b9bda"))
+    (comp
+      (ref "R2")
+      (value "1k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C21190")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "_ms6l7J0FX")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "a06826f3-c053-5677-aadc-c0c729358a3b"))
+    (comp
+      (ref "R20")
+      (value "487k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C23183")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "7WlMeNmZ_m")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "372e43bb-74ce-548a-a88c-de7370460c77"))
+    (comp
+      (ref "R21")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "SV_OrDim97")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "90907f10-f469-5386-b4f9-92b8413d81c6"))
+    (comp
+      (ref "R22")
+      (value "47k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25819")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "YhSMuNz9yu")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "234d81dd-dd4b-561e-bcbe-0f76fb6e4690"))
+    (comp
+      (ref "R23")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22775")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "EnQBv_Oha1")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "d9dc63bb-b33b-5a6c-878c-ad47c149d2d3"))
+    (comp
+      (ref "R24")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22775")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "iAw3tMpckH")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "7f36c22f-be17-5d9c-bb58-c5fc01cfacb9"))
+    (comp
+      (ref "R25")
+      (value "0")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C21189")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "fcpYore32p")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "61e3cd5b-6ecd-54a4-ada8-3a1b49e2a610"))
+    (comp
+      (ref "R26")
+      (value "2M")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22976")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "HvFwI2G5kg")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "5bf4bc98-b8cc-587b-bdbf-0c20394a1236"))
+    (comp
+      (ref "R27")
+      (value "2.49M")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C270940")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Tulbg5RQHl")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "b1578c47-aa0b-5a2c-89b7-6fdb84017272"))
+    (comp
+      (ref "R28")
+      (value "487k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C23183")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "sPy8R_z3Ri")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "490c2bfd-7817-5858-aed5-25e045479164"))
+    (comp
+      (ref "R29")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "FVnI9AzlQb")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "46ec0726-ab18-5c4f-8881-12c90588edb3"))
+    (comp
+      (ref "R3")
+      (value "5.1k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C23186")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "RYg7ouOsrU")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/usb1/")
+        (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/"))
+      (component_classes)
+      (tstamps "73ac7ebb-1a4b-5adc-8386-f37d48acbef5"))
+    (comp
+      (ref "R30")
+      (value "22k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C31850")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "1gwxfJnPVf")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "3ce3ba39-26c3-5f7e-8d8d-abdce3178c05"))
+    (comp
+      (ref "R31")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22775")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "zBU4Oa9Mk7")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "9fe98590-c3bb-5347-b28b-55778a210957"))
+    (comp
+      (ref "R32")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22775")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "rBvMSYVEQQ")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "43f795bf-4594-518d-a499-d86e3f65894a"))
+    (comp
+      (ref "R33")
+      (value "0")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C21189")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "RkjXHpLfZm")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "d415008a-0936-5670-9264-8e287fa07cb5"))
+    (comp
+      (ref "R34")
+      (value "2M")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22976")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "W0R2Bop7zq")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "eaee87bf-a252-5345-91cc-c71ab7b539ed"))
+    (comp
+      (ref "R35")
+      (value "2.49M")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C270940")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "rXAS4mCmqa")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "f1747282-c941-512f-aef1-2dd8d22bd853"))
+    (comp
+      (ref "R36")
+      (value "487k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C23183")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "CTlBy3q1Nu")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "49e06079-1321-55b7-9d82-0b776fcf44a1"))
+    (comp
+      (ref "R37")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22775")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Uv4g27fVqS")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "53b91ebf-5e8e-5a89-8967-c813e6362222"))
+    (comp
+      (ref "R38")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "tG2BOKg8pZ")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "567bce38-171d-5b5a-bda5-3b58405bebe6"))
+    (comp
+      (ref "R39")
+      (value "20m 3W")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_2512_6332Metric")
+      (fields
+        (field
+          (name "LCSC") "C5375467")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_2512_6332Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "u2KYWRwE2I")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "94f03590-6f80-5b76-b040-16f288cba4b0"))
+    (comp
+      (ref "R4")
+      (value "5.1k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C23186")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "hTpdz5eNbd")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/usb1/")
+        (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/"))
+      (component_classes)
+      (tstamps "a7a1d714-3135-5bc5-a343-a8204ec4c893"))
+    (comp
+      (ref "R40")
+      (value "56k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C23206")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "boIJzW40yy")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "c68b0876-0279-525e-8805-1d42e2598364"))
+    (comp
+      (ref "R41")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "tLi6tb4yCg")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "c38cd293-0ccd-5740-9ed7-b8bb68737941"))
+    (comp
+      (ref "R42")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22775")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "zc0UxbUshb")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "ac3c59b5-3424-52a9-a8e0-9a532d51412c"))
+    (comp
+      (ref "R43")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "aw5a_jYjVY")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "07c60f62-810d-5c09-ba75-ca678917b56a"))
+    (comp
+      (ref "R44")
+      (value "10M")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C7250")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "PuyDEl2_Ov")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "b844b235-2d22-5361-b389-b006f4a11cb9"))
+    (comp
+      (ref "R45")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22775")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Zi_QrzckBk")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "d66445b1-51d4-59a1-a8b6-b37cdc8d45c4"))
+    (comp
+      (ref "R46")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C22775")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "sOSHjpIrSv")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "34f2503e-58b8-5918-9847-47769c5bbc54"))
+    (comp
+      (ref "R47")
+      (value "1k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C21190")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "rqbaBkQ3n_")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "b9bec2bf-bc2c-54b6-b2e1-acbf853a3991"))
+    (comp
+      (ref "R48")
+      (value "100k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25803")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "pOn1RgROc6")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "7b5e87b5-3761-53d4-9fa6-54d03129c7bf"))
+    (comp
+      (ref "R49")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "DPVlwTNczx")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "c768e008-ef41-5846-9f17-f1e3cd145b51"))
+    (comp
+      (ref "R5")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "gRqkhFoMal")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "f1343c42-17a6-586b-8c60-6ebfe19a4619"))
+    (comp
+      (ref "R6")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "sY5f5wiTzd")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "f7774d45-5b0c-50db-b699-c873cca30315"))
+    (comp
+      (ref "R7")
+      (value "4.7k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C23162")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "X8a6A9z_GM")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "d11ad995-1d8d-5776-877e-891bcea029ae"))
+    (comp
+      (ref "R8")
+      (value "4.7k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C23162")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "BfnCF3Bxv8")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "63b765a5-a5f6-510f-8a2d-a8022ad7ba34"))
+    (comp
+      (ref "R9")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C25804")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "8KriRjNWUS")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "3b79fb8f-cf11-5967-8496-fdfefb265614"))
+    (comp
+      (ref "R_DVCC3")
+      (value "0")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C21189")
+        (field
+          (name "DNP") "1")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "_Q8YYF7pO6")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/display1/")
+        (tstamps "/1cc0e0bf-9968-5bd4-a360-87c1f78a194b/"))
+      (component_classes)
+      (tstamps "5ace6c85-b220-5b33-83e1-8d0063eef9fd"))
+    (comp
+      (ref "R_DVCC5")
+      (value "0")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C21189")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "snxlqE_RbJ")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:56"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/display1/")
+        (tstamps "/1cc0e0bf-9968-5bd4-a360-87c1f78a194b/"))
+      (component_classes)
+      (tstamps "3b46d592-e60a-56c3-a5bf-6b1095f71496"))
+    (comp
+      (ref "SW1")
+      (value "RESET")
+      (description "Push button switch, generic, two pins")
+      (footprint "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
+      (fields
+        (field
+          (name "LCSC") "C318884")
+        (field
+          (name "Description") "Push button switch, generic, two pins")
+        (field
+          (name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Zj9wnGRL8s")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Switch")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "d0e2d784-1ee4-55a9-aba7-462bb8d74a2a"))
+    (comp
+      (ref "SW2")
+      (value "BOOT")
+      (description "Push button switch, generic, two pins")
+      (footprint "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
+      (fields
+        (field
+          (name "LCSC") "C318884")
+        (field
+          (name "Description") "Push button switch, generic, two pins")
+        (field
+          (name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "TBJ8MU_QDm")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Switch")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "ec76de02-27a9-52cf-ab06-27e9439863d3"))
+    (comp
+      (ref "U1")
+      (value "AP63205WU")
+      (description "2A, 1.1MHz Buck DC/DC Converter, fixed 5.0V output voltage, TSOT-23-6")
+      (footprint "Package_TO_SOT_SMD:TSOT-23-6")
+      (fields
+        (field
+          (name "LCSC") "C2071056")
+        (field
+          (name "Description") "2A, 1.1MHz Buck DC/DC Converter, fixed 5.0V output voltage, TSOT-23-6")
+        (field
+          (name "Footprint") "Package_TO_SOT_SMD:TSOT-23-6")
+        (field
+          (name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf")
+        (field
+          (name "SKiDL Tag") "oB6gdB1q65")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Regulator_Switching")
+        (part "AP63205WU"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "8bbfaa6c-9b67-55d0-b59d-11e490246d25"))
+    (comp
+      (ref "U2")
+      (value "AP7361C-33E")
+      (description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+      (footprint "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
+      (fields
+        (field
+          (name "LCSC") "C500795")
+        (field
+          (name "Description") "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+        (field
+          (name "Footprint") "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
+        (field
+          (name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP7361C.pdf")
+        (field
+          (name "SKiDL Tag") "godNYeN2tK")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Regulator_Linear")
+        (part "AP7361C-33E"))
+      (sheetpath
+        (names "/power1/")
+        (tstamps "/1c71258b-4a63-53c3-96a6-ba5ec56f90dd/"))
+      (component_classes)
+      (tstamps "1102f3d8-f180-54ff-a79c-a3dde3b2c6ad"))
+    (comp
+      (ref "U3")
+      (value "USBLC6-2SC6")
+      (description "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+      (footprint "Package_TO_SOT_SMD:SOT-23-6")
+      (fields
+        (field
+          (name "LCSC") "C2827654")
+        (field
+          (name "Description") "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+        (field
+          (name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+        (field
+          (name "Datasheet") "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+        (field
+          (name "SKiDL Tag") "BCWS9cdFXQ")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Power_Protection")
+        (part "USBLC6-2SC6"))
+      (sheetpath
+        (names "/usb1/")
+        (tstamps "/10a0a898-a74e-574d-a65e-c847788aa0b3/"))
+      (component_classes)
+      (tstamps "f0404b33-d980-52bf-82f4-c334723bfdc1"))
+    (comp
+      (ref "U4")
+      (value "ESP32-S3-WROOM-1-N16R8")
+      (description "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+      (footprint "RF_Module:ESP32-S3-WROOM-1")
+      (fields
+        (field
+          (name "LCSC") "C2913202")
+        (field
+          (name "Description") "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+        (field
+          (name "Footprint") "RF_Module:ESP32-S3-WROOM-1")
+        (field
+          (name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+        (field
+          (name "SKiDL Tag") "PMcqhv0d0u")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "RF_Module")
+        (part "ESP32-S3-WROOM-1"))
+      (sheetpath
+        (names "/mcu1/")
+        (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/"))
+      (component_classes)
+      (tstamps "6fef93ca-11ab-533c-8f88-b85256f6c94c"))
+    (comp
+      (ref "U5")
+      (value "MCP9600-E/MX")
+      (description "Thermocouple EMF to temperature converter, I2C. Fits MCP9600 or MCP9601 (MQFN-20 5x5).")
+      (footprint "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm_ThermalVias")
+      (fields
+        (field
+          (name "LCSC") "C220851")
+        (field
+          (name "Description") "Thermocouple EMF to temperature converter, I2C. Fits MCP9600 or MCP9601 (MQFN-20 5x5).")
+        (field
+          (name "Footprint") "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm_ThermalVias")
+        (field
+          (name "Datasheet") "https://www.microchip.com/en-us/product/MCP9600")
+        (field
+          (name "SKiDL Tag") "UXMZesMlSg")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "kilnmonitor")
+        (part "MCP960x"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "4f0c01ba-0b27-5584-84e7-e11e89115c06"))
+    (comp
+      (ref "U6")
+      (value "MCP9600-E/MX")
+      (description "Thermocouple EMF to temperature converter, I2C. Fits MCP9600 or MCP9601 (MQFN-20 5x5).")
+      (footprint "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm_ThermalVias")
+      (fields
+        (field
+          (name "LCSC") "C220851")
+        (field
+          (name "Description") "Thermocouple EMF to temperature converter, I2C. Fits MCP9600 or MCP9601 (MQFN-20 5x5).")
+        (field
+          (name "Footprint") "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm_ThermalVias")
+        (field
+          (name "Datasheet") "https://www.microchip.com/en-us/product/MCP9600")
+        (field
+          (name "SKiDL Tag") "Hg_Fj8vN5J")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "kilnmonitor")
+        (part "MCP960x"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "7fc8ba26-66e0-5e9b-bdd0-734c517e68a9"))
+    (comp
+      (ref "U7")
+      (value "MCP9600-E/MX")
+      (description "Thermocouple EMF to temperature converter, I2C. Fits MCP9600 or MCP9601 (MQFN-20 5x5).")
+      (footprint "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm_ThermalVias")
+      (fields
+        (field
+          (name "LCSC") "C220851")
+        (field
+          (name "Description") "Thermocouple EMF to temperature converter, I2C. Fits MCP9600 or MCP9601 (MQFN-20 5x5).")
+        (field
+          (name "Footprint") "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm_ThermalVias")
+        (field
+          (name "Datasheet") "https://www.microchip.com/en-us/product/MCP9600")
+        (field
+          (name "SKiDL Tag") "RM0RTh9tue")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "kilnmonitor")
+        (part "MCP960x"))
+      (sheetpath
+        (names "/thermocouples1/")
+        (tstamps "/6caeffee-72d5-530c-9cbc-008177ae1728/"))
+      (component_classes)
+      (tstamps "9fb70d7d-832c-5cb5-9658-01094a4f431f"))
+    (comp
+      (ref "U8")
+      (value "MCP6002T-I/SN")
+      (description "1MHz, Low-Power Op Amp, SOIC-8")
+      (footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+      (fields
+        (field
+          (name "LCSC") "C7377")
+        (field
+          (name "Description") "1MHz, Low-Power Op Amp, SOIC-8")
+        (field
+          (name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+        (field
+          (name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf")
+        (field
+          (name "SKiDL Tag") "ONTkjpJAeG")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Amplifier_Operational")
+        (part "MCP6002-xSN"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "1f1cb7b0-0acc-5de8-ab15-ea95762aeb2c"))
+    (comp
+      (ref "U9")
+      (value "ADS1115IDGSR")
+      (description "Ultra-Small, Low-Power, I2C-Compatible, 860-SPS, 16-Bit ADCs With Internal Reference, Oscillator, and Programmable Comparator, VSSOP-10")
+      (footprint "Package_SO:TSSOP-10_3x3mm_P0.5mm")
+      (fields
+        (field
+          (name "LCSC") "C37593")
+        (field
+          (name "Description") "Ultra-Small, Low-Power, I2C-Compatible, 860-SPS, 16-Bit ADCs With Internal Reference, Oscillator, and Programmable Comparator, VSSOP-10")
+        (field
+          (name "Footprint") "Package_SO:TSSOP-10_3x3mm_P0.5mm")
+        (field
+          (name "Datasheet") "http://www.ti.com/lit/ds/symlink/ads1113.pdf")
+        (field
+          (name "SKiDL Tag") "NU3fur8_QS")
+        (field
+          (name "SKiDL Line") "kilnmonitor_s3.py:82"))
+      (libsource
+        (lib "Analog_ADC")
+        (part "ADS1115IDGS"))
+      (sheetpath
+        (names "/o2_sensor1/")
+        (tstamps "/35c40d98-84f0-56e3-ae40-31196f11462a/"))
+      (component_classes)
+      (tstamps "d9f402e6-b03a-52f3-a513-a69b0046df84")))
+  (nets
+    (net
+      (code 1)
+      (name "+12V")
+      (class "Default")
+      (node
+        (ref "#FLG2")
+        (pin "1")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "C1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D9")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R48")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "2")
+        (pintype "INPUT"))
+      (node
+        (ref "U1")
+        (pin "3")
+        (pintype "POWER-IN")))
+    (net
+      (code 2)
+      (name "+3V3")
+      (class "Default")
+      (node
+        (ref "BUZZER1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C10")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C14")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C15")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C16")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "FB1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R8")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R9")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DVCC3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U2")
+        (pin "3")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "U4")
+        (pin "2")
+        (pintype "POWER-IN")))
+    (net
+      (code 3)
+      (name "+3V3A")
+      (class "Default")
+      (node
+        (ref "#FLG4")
+        (pin "1")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "C11")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C12")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C19")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C20")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C22")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C23")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C25")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C26")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C28")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C32")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "FB1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R14")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R18")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R21")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R26")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R29")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R34")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R40")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "8")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "8")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "8")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U8")
+        (pin "8")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U9")
+        (pin "8")
+        (pintype "POWER-IN")))
+    (net
+      (code 4)
+      (name "+5V")
+      (class "Default")
+      (node
+        (ref "#FLG3")
+        (pin "1")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "C8")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C9")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DVCC5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U2")
+        (pin "1")
+        (pintype "POWER-IN")))
+    (net
+      (code 5)
+      (name "+5V_BUCK")
+      (class "Default")
+      (node
+        (ref "C6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "L1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "1")
+        (pintype "INPUT")))
+    (net
+      (code 6)
+      (name "ADS_AIN0")
+      (class "Default")
+      (node
+        (ref "C33")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R45")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U9")
+        (pin "4")
+        (pintype "INPUT")))
+    (net
+      (code 7)
+      (name "ADS_AIN1")
+      (class "Default")
+      (node
+        (ref "C33")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R46")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U9")
+        (pin "5")
+        (pintype "INPUT")))
+    (net
+      (code 8)
+      (name "ADS_AIN2")
+      (class "Default")
+      (node
+        (ref "C34")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R47")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U9")
+        (pin "6")
+        (pintype "INPUT")))
+    (net
+      (code 9)
+      (name "ADS_AIN3")
+      (class "Default")
+      (node
+        (ref "C35")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R48")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R49")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U9")
+        (pin "7")
+        (pintype "INPUT")))
+    (net
+      (code 10)
+      (name "ADS_RDY")
+      (class "Default")
+      (node
+        (ref "R9")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "5")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U9")
+        (pin "2")
+        (pintype "OUTPUT")))
+    (net
+      (code 11)
+      (name "BOOT_IO0")
+      (class "Default")
+      (node
+        (ref "R6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "SW2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "27")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 12)
+      (name "BUCK_BST")
+      (class "Default")
+      (node
+        (ref "C5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 13)
+      (name "BUCK_SW")
+      (class "Default")
+      (node
+        (ref "C5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "L1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "5")
+        (pintype "OUTPUT")))
+    (net
+      (code 14)
+      (name "BUZZER")
+      (class "Default")
+      (node
+        (ref "Q2")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "R11")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "38")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 15)
+      (name "BUZZER_N")
+      (class "Default")
+      (node
+        (ref "BUZZER1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q2")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 16)
+      (name "DISP_VCC")
+      (class "Default")
+      (node
+        (ref "C18")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DVCC3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DVCC5")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 17)
+      (name "EN")
+      (class "Default")
+      (node
+        (ref "C17")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "SW1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 18)
+      (name "EXP_IO1")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "39")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 19)
+      (name "EXP_IO16")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "9")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 20)
+      (name "EXP_IO17")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "7")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "10")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 21)
+      (name "EXP_IO18")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "8")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "11")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 22)
+      (name "EXP_IO38")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "31")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 23)
+      (name "EXP_IO39")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "10")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "32")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 24)
+      (name "GND")
+      (class "Default")
+      (node
+        (ref "#FLG1")
+        (pin "1")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "C1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C10")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C11")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C12")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C13")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C14")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C15")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C16")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C17")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C18")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C19")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C20")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C22")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C23")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C25")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C26")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C28")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C29")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C30")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C32")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C34")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C35")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C8")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C9")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D8")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "DC1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "DC1")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "H1")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "H2")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "H3")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "H4")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "J1")
+        (pin "A1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J1")
+        (pin "A12")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J1")
+        (pin "B1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J1")
+        (pin "B12")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J1")
+        (pin "SH")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R11")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R19")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R20")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R22")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R27")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R28")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R30")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R35")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R36")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R38")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R39")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R41")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R49")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "SW1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "SW2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U2")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U4")
+        (pin "40")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "41")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "10")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "13")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "17")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "18")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "21")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "3")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "10")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "13")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "17")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "18")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "21")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "3")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "10")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "13")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "17")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "18")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "21")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "3")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U8")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U9")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "U9")
+        (pin "3")
+        (pintype "POWER-IN")))
+    (net
+      (code 25)
+      (name "HEATER_GATE")
+      (class "Default")
+      (node
+        (ref "Q3")
+        (pin "4")
+        (pintype "INPUT"))
+      (node
+        (ref "R37")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R38")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 26)
+      (name "HEATER_N")
+      (class "Default")
+      (node
+        (ref "D9")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q3")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q3")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q3")
+        (pin "7")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q3")
+        (pin "8")
+        (pintype "PASSIVE")))
+    (net
+      (code 27)
+      (name "HEATER_PWM")
+      (class "Default")
+      (node
+        (ref "R37")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "4")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 28)
+      (name "HEATER_SHUNT")
+      (class "Default")
+      (node
+        (ref "Q3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q3")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R39")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R47")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 29)
+      (name "I2C_SCL")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "10")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R8")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "17")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U5")
+        (pin "19")
+        (pintype "INPUT"))
+      (node
+        (ref "U6")
+        (pin "19")
+        (pintype "INPUT"))
+      (node
+        (ref "U7")
+        (pin "19")
+        (pintype "INPUT"))
+      (node
+        (ref "U9")
+        (pin "10")
+        (pintype "INPUT")))
+    (net
+      (code 30)
+      (name "I2C_SDA")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "12")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "12")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U5")
+        (pin "20")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U6")
+        (pin "20")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U7")
+        (pin "20")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U9")
+        (pin "9")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 31)
+      (name "LCD_BL")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "8")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "24")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 32)
+      (name "LCD_CS")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "18")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 33)
+      (name "LCD_DC")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "22")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 34)
+      (name "LCD_MISO")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "21")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 35)
+      (name "LCD_MOSI")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "19")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 36)
+      (name "LCD_RST")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "23")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 37)
+      (name "LCD_SCK")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "7")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "20")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 38)
+      (name "LED_PWR")
+      (class "Default")
+      (node
+        (ref "D4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R2")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 39)
+      (name "LED_STATUS")
+      (class "Default")
+      (node
+        (ref "R10")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "25")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 40)
+      (name "LED_STATUS_A")
+      (class "Default")
+      (node
+        (ref "D5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R10")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 41)
+      (name "N$1")
+      (class "Default")
+      (node
+        (ref "Q1")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R1")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 42)
+      (name "N$2")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "A5")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "R3")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 43)
+      (name "N$3")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "B5")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "R4")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 44)
+      (name "N$4")
+      (class "Default")
+      (node
+        (ref "R17")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 45)
+      (name "N$5")
+      (class "Default")
+      (node
+        (ref "R25")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U6")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 46)
+      (name "N$6")
+      (class "Default")
+      (node
+        (ref "R33")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U7")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 47)
+      (name "O2_BUF")
+      (class "Default")
+      (node
+        (ref "R45")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U8")
+        (pin "1")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U8")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 48)
+      (name "O2_SGND")
+      (class "Default")
+      (node
+        (ref "C30")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C31")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D8")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J7")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R42")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R44")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R46")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 49)
+      (name "O2_SIG")
+      (class "Default")
+      (node
+        (ref "D7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J7")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R43")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 50)
+      (name "O2_SIG_F")
+      (class "Default")
+      (node
+        (ref "C31")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R43")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R44")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U8")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 51)
+      (name "SD_CS")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "14")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "8")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 52)
+      (name "TC1_ADDR")
+      (class "Default")
+      (node
+        (ref "R14")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "16")
+        (pintype "INPUT")))
+    (net
+      (code 53)
+      (name "TC1_N")
+      (class "Default")
+      (node
+        (ref "FB3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J4")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 54)
+      (name "TC1_NF")
+      (class "Default")
+      (node
+        (ref "FB3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R16")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R20")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 55)
+      (name "TC1_P")
+      (class "Default")
+      (node
+        (ref "FB2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J4")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 56)
+      (name "TC1_PF")
+      (class "Default")
+      (node
+        (ref "FB2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R15")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R17")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R18")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R19")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 57)
+      (name "TC1_VINN")
+      (class "Default")
+      (node
+        (ref "C21")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R16")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 58)
+      (name "TC1_VINP")
+      (class "Default")
+      (node
+        (ref "C21")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R15")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 59)
+      (name "TC2_ADDR")
+      (class "Default")
+      (node
+        (ref "R21")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R22")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U6")
+        (pin "16")
+        (pintype "INPUT")))
+    (net
+      (code 60)
+      (name "TC2_N")
+      (class "Default")
+      (node
+        (ref "FB5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J5")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 61)
+      (name "TC2_NF")
+      (class "Default")
+      (node
+        (ref "FB5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R24")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R28")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 62)
+      (name "TC2_P")
+      (class "Default")
+      (node
+        (ref "FB4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J5")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 63)
+      (name "TC2_PF")
+      (class "Default")
+      (node
+        (ref "FB4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R23")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R25")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R26")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R27")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 64)
+      (name "TC2_VINN")
+      (class "Default")
+      (node
+        (ref "C24")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R24")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U6")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 65)
+      (name "TC2_VINP")
+      (class "Default")
+      (node
+        (ref "C24")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R23")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U6")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 66)
+      (name "TC3_ADDR")
+      (class "Default")
+      (node
+        (ref "R29")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R30")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U7")
+        (pin "16")
+        (pintype "INPUT")))
+    (net
+      (code 67)
+      (name "TC3_N")
+      (class "Default")
+      (node
+        (ref "FB7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J6")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 68)
+      (name "TC3_NF")
+      (class "Default")
+      (node
+        (ref "FB7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R32")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R36")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 69)
+      (name "TC3_P")
+      (class "Default")
+      (node
+        (ref "FB6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J6")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 70)
+      (name "TC3_PF")
+      (class "Default")
+      (node
+        (ref "FB6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R31")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R33")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R34")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R35")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 71)
+      (name "TC3_VINN")
+      (class "Default")
+      (node
+        (ref "C27")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R32")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U7")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 72)
+      (name "TC3_VINP")
+      (class "Default")
+      (node
+        (ref "C27")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R31")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U7")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 73)
+      (name "TP_INT")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "13")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "7")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 74)
+      (name "TP_RST")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "11")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "6")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 75)
+      (name "TXD0")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "37")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 76)
+      (name "USB_DN")
+      (class "Default")
+      (node
+        (ref "U3")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "13")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 77)
+      (name "USB_DN_CONN")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "A7")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "J1")
+        (pin "B7")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U3")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 78)
+      (name "USB_DP")
+      (class "Default")
+      (node
+        (ref "U3")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "14")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 79)
+      (name "USB_DP_CONN")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "A6")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "J1")
+        (pin "B6")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U3")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 80)
+      (name "VBUS")
+      (class "Default")
+      (node
+        (ref "#FLG5")
+        (pin "1")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "C13")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J1")
+        (pin "A4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J1")
+        (pin "A9")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J1")
+        (pin "B4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J1")
+        (pin "B9")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U3")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 81)
+      (name "VIN_F")
+      (class "Default")
+      (node
+        (ref "F1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "7")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "8")
+        (pintype "PASSIVE")))
+    (net
+      (code 82)
+      (name "VIN_RAW")
+      (class "Default")
+      (node
+        (ref "DC1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "F1")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 83)
+      (name "VREF_DIV")
+      (class "Default")
+      (node
+        (ref "C29")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R40")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R41")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U8")
+        (pin "5")
+        (pintype "INPUT")))
+    (net
+      (code 84)
+      (name "VREF_OUT")
+      (class "Default")
+      (node
+        (ref "R42")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U8")
+        (pin "6")
+        (pintype "INPUT"))
+      (node
+        (ref "U8")
+        (pin "7")
+        (pintype "OUTPUT")))))

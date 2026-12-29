@@ -1,0 +1,673 @@
+(kicad_sch
+  (version 20250114)
+  (generator "skidl")
+  (generator_version "0.3.0")
+  (uuid 0c6f789b-3d7d-5685-9f97-75ecd9145b24)
+  (paper "A3")
+  (title_block
+    (title "KilnMonitor S3")
+    (date "2026-12-29")
+    (company "")
+    (comment 1 "Generated with SKiDL")
+    (comment 2 "")
+    (comment 3 "")
+    (comment 4 ""))
+  (lib_symbols)
+  (sheet
+    (at 192.15 44.45)
+    (size 34.8 17.78)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid 818fbebb-2eeb-5f44-8419-8ff160c87ce5)
+    (property "Sheetname" "power1"
+      (at 192.15 43.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "schematic_power1.kicad_sch"
+      (at 192.15 62.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top))))
+  (sheet
+    (at 197.29 90.17)
+    (size 35.94 17.78)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid a7eb38b6-be24-5035-b4ec-2811749f84ab)
+    (property "Sheetname" "buzzer1"
+      (at 197.29 89.46 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "schematic_buzzer1.kicad_sch"
+      (at 197.29 108.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (pin "BUZZER" bidirectional
+      (at 197.29 92.71 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid db80a903-2b8d-56ad-ae1e-740ed719c166)))
+  (global_label "BUZZER"
+    (shape bidirectional)
+    (at 197.29 92.71 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid ddf0b844-7e72-5329-9b10-acf1b6155b76))
+  (sheet
+    (at 199.01 67.31)
+    (size 32.51 17.78)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid a8e84c81-fe9d-57cc-a865-f6786e47559d)
+    (property "Sheetname" "usb1"
+      (at 199.01 66.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "schematic_usb1.kicad_sch"
+      (at 199.01 85.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (pin "USB_DN" bidirectional
+      (at 199.01 69.85 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 294844de-d4b8-5a91-bbdd-2aefb954dd6c))
+    (pin "USB_DP" bidirectional
+      (at 199.01 72.39 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 0290fdab-6efa-5d0f-8456-49b780e8e7d8)))
+  (global_label "USB_DN"
+    (shape bidirectional)
+    (at 199.01 69.85 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 0cf88b60-913a-5b24-b39a-9c37a839c53f))
+  (global_label "USB_DP"
+    (shape bidirectional)
+    (at 199.01 72.39 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 447933e1-feeb-5916-a4c6-35c7728ff602))
+  (sheet
+    (at 200.91 196.85)
+    (size 32.51 45.72)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid 7ca05fd4-6df6-5cb9-9a75-67a53c846837)
+    (property "Sheetname" "mcu1"
+      (at 200.91 196.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "schematic_mcu1.kicad_sch"
+      (at 200.91 243.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (pin "ADS_RDY" bidirectional
+      (at 200.91 199.39 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid b3058cf1-8004-5efb-bf93-324a40af9f1a))
+    (pin "HEATER_PWM" bidirectional
+      (at 200.91 201.93 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 17de89b4-35fa-5361-8d31-1d746c99c1b1))
+    (pin "TP_RST" bidirectional
+      (at 200.91 204.47 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 6eec9b25-2c4d-5c48-a131-9cac1671de0d))
+    (pin "TP_INT" bidirectional
+      (at 200.91 207.01 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid dc9db82f-ff4b-5bf6-904c-272aab845aa4))
+    (pin "SD_CS" bidirectional
+      (at 200.91 209.55 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid cf8e2466-de73-57f0-a24f-9904956498a5))
+    (pin "USB_DN" bidirectional
+      (at 200.91 212.09 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid a5b24a23-ee79-5570-8ac1-d9f6793436cc))
+    (pin "USB_DP" bidirectional
+      (at 200.91 214.63 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 3600b31a-4ac6-5150-8e23-d7ccfcbef9de))
+    (pin "LCD_CS" bidirectional
+      (at 200.91 217.17 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid e0081ac5-1e6f-535d-a31b-b55096ac9a44))
+    (pin "LCD_MOSI" bidirectional
+      (at 200.91 219.71 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid acc60ff8-5461-5a02-b65a-c4f599e11d1f))
+    (pin "LCD_SCK" bidirectional
+      (at 200.91 222.25 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid b79b48ba-a4b0-580b-922e-be6cc9afd919))
+    (pin "LCD_MISO" bidirectional
+      (at 200.91 224.79 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 6476148d-ff56-560d-9691-313df2112bda))
+    (pin "LCD_DC" bidirectional
+      (at 200.91 227.33 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid bb8a863b-4573-5b15-ab75-852bc3f310ec))
+    (pin "LCD_RST" bidirectional
+      (at 200.91 229.87 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid c51dc4c4-86dd-5aef-b41d-b1342e05fa86))
+    (pin "LCD_BL" bidirectional
+      (at 200.91 232.41 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 9c7ff10a-e8bf-5174-b01c-4e409797c462))
+    (pin "BUZZER" bidirectional
+      (at 200.91 234.95 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 8f9eb4d9-1a3c-5058-b755-7fda56472587)))
+  (global_label "ADS_RDY"
+    (shape bidirectional)
+    (at 200.91 199.39 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 630c61dd-758a-5493-bb7d-80b949c6884a))
+  (global_label "HEATER_PWM"
+    (shape bidirectional)
+    (at 200.91 201.93 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 6a5b01a8-d7ed-5fdb-b512-9862aca437da))
+  (global_label "TP_RST"
+    (shape bidirectional)
+    (at 200.91 204.47 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid d99e569f-ad68-5953-92ad-60ccd520b0cc))
+  (global_label "TP_INT"
+    (shape bidirectional)
+    (at 200.91 207.01 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid d98cca70-23b5-53ed-8729-4ca2465cda0d))
+  (global_label "SD_CS"
+    (shape bidirectional)
+    (at 200.91 209.55 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 9e002418-116e-5c4b-bfa8-348a738ef723))
+  (global_label "USB_DN"
+    (shape bidirectional)
+    (at 200.91 212.09 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid f5184c48-e013-5c1b-9662-6b3174e80e39))
+  (global_label "USB_DP"
+    (shape bidirectional)
+    (at 200.91 214.63 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid e7218d4a-fead-5217-b853-f561040ee0ed))
+  (global_label "LCD_CS"
+    (shape bidirectional)
+    (at 200.91 217.17 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 602fd5ca-7d1e-5675-a647-d16840665099))
+  (global_label "LCD_MOSI"
+    (shape bidirectional)
+    (at 200.91 219.71 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 91e919c0-e660-51ea-bcfe-104424b6c455))
+  (global_label "LCD_SCK"
+    (shape bidirectional)
+    (at 200.91 222.25 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 3a725a16-1aaf-57b5-8f35-3f5677fba253))
+  (global_label "LCD_MISO"
+    (shape bidirectional)
+    (at 200.91 224.79 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 72a80f5b-12cd-50a7-b521-51a57c704034))
+  (global_label "LCD_DC"
+    (shape bidirectional)
+    (at 200.91 227.33 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid f7fb64c1-1e7c-55bd-8f4a-294b529a6e92))
+  (global_label "LCD_RST"
+    (shape bidirectional)
+    (at 200.91 229.87 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 63182caa-c354-51c7-b179-4b4f2aed6ac4))
+  (global_label "LCD_BL"
+    (shape bidirectional)
+    (at 200.91 232.41 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid b243a1e3-6261-59ed-bae9-0da074d88443))
+  (global_label "BUZZER"
+    (shape bidirectional)
+    (at 200.91 234.95 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 5a84438b-3f5d-56d5-a813-8a545f19d1e5))
+  (sheet
+    (at 197.99 113.03)
+    (size 37.08 33.02)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid 0efec1b1-ef29-5bf2-95cb-22dc5fd148df)
+    (property "Sheetname" "display1"
+      (at 197.99 112.32 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "schematic_display1.kicad_sch"
+      (at 197.99 146.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (pin "LCD_CS" bidirectional
+      (at 197.99 115.57 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid cc113153-015d-5358-8e78-e8ed5bcb5970))
+    (pin "LCD_RST" bidirectional
+      (at 197.99 118.11 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 71347a0e-1d02-570d-ac1a-7a28f144b6d7))
+    (pin "LCD_DC" bidirectional
+      (at 197.99 120.65 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 1b897e1c-1411-5d0c-ac9e-902b6973a8ee))
+    (pin "LCD_MOSI" bidirectional
+      (at 197.99 123.19 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 547c1307-61f3-58ab-bdd7-768ce5d373ce))
+    (pin "LCD_SCK" bidirectional
+      (at 197.99 125.73 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 0af9d630-6c2d-5684-b4b3-4d55667219c5))
+    (pin "LCD_BL" bidirectional
+      (at 197.99 128.27 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 04d8a627-22c5-56e9-b0f1-d47a07a38e72))
+    (pin "LCD_MISO" bidirectional
+      (at 197.99 130.81 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 2d7e075b-3aa0-5b8a-8c3f-dcd342404893))
+    (pin "TP_RST" bidirectional
+      (at 197.99 133.35 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 8d2d7ea8-edd8-511c-87d5-691cf9c580e6))
+    (pin "TP_INT" bidirectional
+      (at 197.99 135.89 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid abb66e7c-4da6-53f9-a511-0211bea48ca5))
+    (pin "SD_CS" bidirectional
+      (at 197.99 138.43 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 33304058-2a65-53e1-9ba4-073585a32b76)))
+  (global_label "LCD_CS"
+    (shape bidirectional)
+    (at 197.99 115.57 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 381665dc-6eba-546f-93e7-4fd57068e969))
+  (global_label "LCD_RST"
+    (shape bidirectional)
+    (at 197.99 118.11 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 74f5fce2-eeb1-5153-b24a-cabe7e776d6e))
+  (global_label "LCD_DC"
+    (shape bidirectional)
+    (at 197.99 120.65 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 0da80b57-bc42-56cd-8340-b3715b7d095a))
+  (global_label "LCD_MOSI"
+    (shape bidirectional)
+    (at 197.99 123.19 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 8bc3485b-255f-5768-88f9-035cfa9fb9b7))
+  (global_label "LCD_SCK"
+    (shape bidirectional)
+    (at 197.99 125.73 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 9a826b77-e7e8-513f-84a6-8b8d2a75ca21))
+  (global_label "LCD_BL"
+    (shape bidirectional)
+    (at 197.99 128.27 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid c027c9e8-af77-56bf-9eca-f5a91633c260))
+  (global_label "LCD_MISO"
+    (shape bidirectional)
+    (at 197.99 130.81 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 4d044422-6229-55a5-9cf3-110d8a178289))
+  (global_label "TP_RST"
+    (shape bidirectional)
+    (at 197.99 133.35 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 2f0eb7d0-7083-5229-b677-085f83646d98))
+  (global_label "TP_INT"
+    (shape bidirectional)
+    (at 197.99 135.89 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 49521c6f-75d4-57d0-b3df-43d509a0f3f8))
+  (global_label "SD_CS"
+    (shape bidirectional)
+    (at 197.99 138.43 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 51114eb8-ddaf-5fb9-b123-88e84c345514))
+  (sheet
+    (at 193.93 173.99)
+    (size 43.94 17.78)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid f30367ed-9079-5dfc-acf9-bc5e0e2fb507)
+    (property "Sheetname" "thermocouples1"
+      (at 193.93 173.28 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "schematic_thermocouples1.kicad_sch"
+      (at 193.93 192.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top))))
+  (sheet
+    (at 197.48 151.13)
+    (size 39.37 17.78)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid 4673721e-c701-5249-93eb-721365526a34)
+    (property "Sheetname" "o2_sensor1"
+      (at 197.48 150.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "schematic_o2_sensor1.kicad_sch"
+      (at 197.48 169.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (pin "HEATER_PWM" bidirectional
+      (at 197.48 153.67 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 554ca67e-fbec-57d2-be0f-4e6bd135dde1))
+    (pin "ADS_RDY" bidirectional
+      (at 197.48 156.21 180)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left))
+      (uuid 1961df85-aee8-5653-b7d0-4082477ddb69)))
+  (global_label "HEATER_PWM"
+    (shape bidirectional)
+    (at 197.48 153.67 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 6fd10350-4019-52ea-b7e9-d19e5e2f4cdf))
+  (global_label "ADS_RDY"
+    (shape bidirectional)
+    (at 197.48 156.21 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 87e3a4da-060d-5722-afed-32e18e4c8862))
+  (sheet
+    (at 190.44 21.59)
+    (size 38.23 17.78)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid c8c35b5c-5786-5c45-8b1c-997adb77ca52)
+    (property "Sheetname" "mounting1"
+      (at 190.44 20.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "schematic_mounting1.kicad_sch"
+      (at 190.44 39.95 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))))

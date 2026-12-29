@@ -1,0 +1,22 @@
+Designator,Value,Footprint,LCSC,Reason
+H1,MountingHole_Pad,MountingHole_3.2mm_M3_Pad_Via,,no LCSC / hand-fit
+H2,MountingHole_Pad,MountingHole_3.2mm_M3_Pad_Via,,no LCSC / hand-fit
+H3,MountingHole_Pad,MountingHole_3.2mm_M3_Pad_Via,,no LCSC / hand-fit
+H4,MountingHole_Pad,MountingHole_3.2mm_M3_Pad_Via,,no LCSC / hand-fit
+J2,EXPANSION,PinHeader_1x10_P2.54mm_Vertical,,no LCSC / hand-fit
+J4,TC1 Type K,TC_Jack_Mini_PCB,,no LCSC / hand-fit
+J5,TC2 Type K,TC_Jack_Mini_PCB,,no LCSC / hand-fit
+J6,TC3 Type K,TC_Jack_Mini_PCB,,no LCSC / hand-fit
+R17,0,R_0603_1608Metric,C21189,DNP
+R18,2M,R_0603_1608Metric,C22976,DNP
+R19,2.49M,R_0603_1608Metric,C270940,DNP
+R20,487k,R_0603_1608Metric,C23183,DNP
+R25,0,R_0603_1608Metric,C21189,DNP
+R26,2M,R_0603_1608Metric,C22976,DNP
+R27,2.49M,R_0603_1608Metric,C270940,DNP
+R28,487k,R_0603_1608Metric,C23183,DNP
+R33,0,R_0603_1608Metric,C21189,DNP
+R34,2M,R_0603_1608Metric,C22976,DNP
+R35,2.49M,R_0603_1608Metric,C270940,DNP
+R36,487k,R_0603_1608Metric,C23183,DNP
+R_DVCC3,0,R_0603_1608Metric,C21189,DNP
